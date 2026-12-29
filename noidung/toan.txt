@@ -1,0 +1,592 @@
+# cap1|Cấp 1|Lớp 1 đến lớp 5: con số, bốn phép tính, phân số, đo đạc
+= Số và phép tính
+## Số và hàng
+Ta chỉ có mười **chữ số**: 0, 1, 2, ..., 9. Mọi số đều ghép từ chúng. Chữ số đứng ở đâu thì có giá trị theo chỗ đó.
+v 352 = 3 trăm + 5 chục + 2 đơn vị = 300 + 50 + 2.
+- Các hàng từ phải sang trái: đơn vị, chục, trăm, nghìn, chục nghìn, trăm nghìn, triệu. Mỗi hàng gấp 10 lần hàng bên phải nó.
+- **So sánh:** số nào nhiều chữ số hơn thì lớn hơn. Bằng nhau thì so từng hàng từ trái sang.
+- **Số chẵn** tận cùng là 0, 2, 4, 6, 8. **Số lẻ** tận cùng là 1, 3, 5, 7, 9.
+- **Làm tròn:** nhìn chữ số ngay bên phải hàng cần làm tròn. Từ 5 trở lên thì tăng 1, dưới 5 thì giữ nguyên.
+b Làm tròn 3 472 đến hàng trăm. || 3 500, vì chữ số hàng chục là 7.
+## Cộng và trừ
+**Cộng** là gộp lại, **trừ** là bớt đi. Trừ làm ngược lại phép cộng.
+- Đặt tính: viết thẳng hàng rồi tính từ phải sang trái.
+- **Nhớ khi cộng:** 8 + 7 = 15, viết 5 nhớ 1 sang hàng bên trái.
+- **Mượn khi trừ:** 2 không trừ được 7 thì mượn 1 chục thành 12 − 7 = 5, rồi trả 1 ở hàng bên trái.
+f $a + b = b + a$
+f $(a + b) + c = a + (b + c)$
+v 48 + 27: lấy 8 + 7 = 15 viết 5 nhớ 1; 4 + 2 + 1 = 7. Kết quả 75.
+v 52 − 27: lấy 12 − 7 = 5; 5 − 2 − 1 = 2. Kết quả 25.
+b Tính 63 − 38. || 25.
+## Nhân và chia
+**Nhân** là cộng lặp lại: 4 × 3 = 3 + 3 + 3 + 3 = 12. **Chia** là tách thành các phần bằng nhau: 12 : 4 = 3.
+s bangnhan
+f $a \times b = b \times a$
+f $a \times (b + c) = a \times b + a \times c$
+- Chia là nhân ngược: muốn tính 56 : 7, hỏi "7 nhân mấy bằng 56?". Đáp án là 8.
+- **Chia có dư:** 17 : 5 = 3 dư 2. Số dư luôn nhỏ hơn số chia.
+f Số bị chia = số chia × thương + số dư
+n Không bao giờ chia được cho 0.
+b Có 38 cái kẹo, mỗi túi 6 cái. Được mấy túi, thừa mấy cái? || 6 túi, thừa 2 cái.
+## Thứ tự tính
+- Bước 1: trong ngoặc.
+- Bước 2: nhân và chia, từ trái sang phải.
+- Bước 3: cộng và trừ, từ trái sang phải.
+v 20 − (2 + 4) × 3 = 20 − 6 × 3 = 20 − 18 = 2.
+n 2 + 4 × 3 = 14, không phải 18. Hai cái kẹo lẻ cộng bốn túi ba cái thì phải tính túi trước.
+b Tính 30 − 12 : 4 × 2. || 30 − 3 × 2 = 30 − 6 = 24.
+## Phân số
+Cắt bánh thành 4 phần bằng nhau, lấy 3 phần, được $\frac34$. Số dưới là **mẫu số** (cắt mấy phần), số trên là **tử số** (lấy mấy phần).
+f Bằng nhau: $\frac{a}{b} = \frac{a \times m}{b \times m}$ ($m$ khác 0)
+f Cùng mẫu: $\frac{a}{m} + \frac{b}{m} = \frac{a+b}{m}$
+f Nhân: $\frac{a}{b} \times \frac{c}{d} = \frac{a \times c}{b \times d}$
+f Chia: $\frac{a}{b} : \frac{c}{d} = \frac{a}{b} \times \frac{d}{c}$
+v Khác mẫu thì quy đồng trước: $\frac12 + \frac13 = \frac36 + \frac26 = \frac56$.
+n Không cộng mẫu với mẫu. Nếu $\frac12 + \frac12 = \frac24$ thì hai nửa cái bánh vẫn chỉ là nửa cái, vô lý.
+b Tính $\frac34 - \frac16$. || $\frac{9}{12} - \frac{2}{12} = \frac{7}{12}$.
+## Số thập phân
+**Số thập phân** là cách viết khác của phân số có mẫu 10, 100, 1000... Ví dụ 0,7 = $\frac{7}{10}$ và 2,35 = 2 + $\frac{35}{100}$.
+- Cộng trừ: đặt dấu phẩy thẳng cột.
+- Nhân: nhân như số thường, rồi đếm tổng số chữ số sau dấu phẩy ở hai thừa số để đặt lại dấu phẩy.
+- Chia: dời dấu phẩy của cả hai số sang phải như nhau cho số chia hết dấu phẩy.
+- Nhân với 10, 100 thì dời phẩy sang phải 1, 2 chữ số. Chia thì dời sang trái.
+v 1,2 × 0,3 = 0,36 (12 × 3 = 36, có hai chữ số sau dấu phẩy).
+n 0,5 lớn hơn 0,35, vì 0,5 = 0,50.
+b Tính 4,5 : 0,9. || 45 : 9 = 5.
+## Tỉ số và phần trăm
+**Phần trăm** là số phần trong 100 phần: 25% = $\frac{25}{100}$ = 0,25.
+t Cần tìm | Cách tính | Ví dụ
+t 20% của 300 | nhân | 300 × 20 : 100 = 60
+t 15 là mấy % của 60 | chia rồi nhân 100 | 15 : 60 × 100 = 25%
+t Số có 20% là 40 | chia ngược | 40 : 20 × 100 = 200
+v Giày 500 nghìn giảm 20%, còn trả 80%: 500 × 80 : 100 = 400 nghìn.
+b Áo 300 nghìn giảm 15%, còn bao nhiêu? || 300 × 85 : 100 = 255 nghìn.
+## Các dạng toán đố quen thuộc
+f Trung bình cộng = tổng các số : số các số
+f Tổng − hiệu: số lớn = (tổng + hiệu) : 2, số bé = (tổng − hiệu) : 2
+f Tổng − tỉ: giá trị một phần = tổng : tổng số phần
+f Hiệu − tỉ: giá trị một phần = hiệu : hiệu số phần
+v Hai số có tổng 30, hiệu 6: số lớn = 36 : 2 = 18, số bé = 24 : 2 = 12.
+v Tổng 40, số bé bằng $\frac35$ số lớn: tổng 3 + 5 = 8 phần, mỗi phần 5. Hai số là 15 và 25.
+b Mẹ hơn con 24 tuổi, tuổi mẹ gấp 4 lần tuổi con. Con mấy tuổi? || Hiệu 3 phần là 24, một phần là 8. Con 8 tuổi, mẹ 32 tuổi.
+## Đơn vị đo và chuyển động
+- Dài: 1 km = 1000 m, 1 m = 10 dm = 100 cm = 1000 mm.
+- Nặng: 1 tấn = 10 tạ = 100 yến = 1000 kg, 1 kg = 1000 g.
+- Diện tích: 1 m² = 100 dm² = 10 000 cm², 1 ha = 10 000 m².
+- Thể tích: 1 m³ = 1000 dm³, 1 dm³ = 1 lít.
+- Thời gian: 1 giờ = 60 phút, 1 phút = 60 giây.
+f Quãng đường = vận tốc × thời gian: $s = v \times t$
+f $v = s : t$ và $t = s : v$
+v Đi 90 km trong 2 giờ thì vận tốc là 45 km/giờ.
+n 1 giờ 30 phút là 1,5 giờ, không phải 1,3 giờ.
+b Xe chạy 40 km/giờ trong 1 giờ 15 phút. Đi được bao xa? || 1,25 giờ × 40 = 50 km.
+= Hình học
+## Điểm, đường và góc
+**Đoạn thẳng** có hai đầu, **tia** có một đầu, **đường thẳng** kéo dài mãi hai phía. Hai tia chung gốc tạo thành một **góc**, đo bằng độ (°).
+s goc
+- Góc nhọn: bé hơn 90°. Góc vuông: 90°. Góc tù: từ trên 90° đến dưới 180°. Góc bẹt: 180°.
+- **Song song:** hai đường thẳng cùng nằm trên mặt phẳng và không bao giờ gặp nhau. **Vuông góc:** cắt nhau tạo góc 90°.
+b Góc 120° là góc gì? || Góc tù.
+## Chu vi và diện tích
+**Chu vi** là độ dài đi một vòng quanh hình. **Diện tích** là số ô vuông lấp đầy hình.
+s dientich
+t Hình | Chu vi | Diện tích
+t Vuông cạnh a | a × 4 | a × a
+t Chữ nhật a, b | (a + b) × 2 | a × b
+t Bình hành đáy a, cao h | cộng bốn cạnh | a × h
+t Thoi, đường chéo m, n | cạnh × 4 | m × n : 2
+t Tam giác đáy a, cao h | cộng ba cạnh | a × h : 2
+t Thang đáy a, b, cao h | cộng bốn cạnh | (a + b) × h : 2
+t Tròn bán kính r | 2 × 3,14 × r | 3,14 × r × r
+n Tam giác chia 2 vì hai tam giác giống nhau ghép lại thành một hình bình hành.
+b Hình thang có đáy 6 cm và 10 cm, cao 5 cm. Tính diện tích. || (6 + 10) × 5 : 2 = 40 cm².
+## Hình hộp và hình lập phương
+s hop
+f Thể tích hộp chữ nhật: $V = a \times b \times c$
+f Diện tích xung quanh: $(a + b) \times 2 \times c$
+f Diện tích toàn phần = xung quanh + $2 \times a \times b$
+f Lập phương cạnh $a$: $V = a \times a \times a$, toàn phần $= a \times a \times 6$
+v Bể dài 5 dm, rộng 4 dm, cao 3 dm chứa được 60 dm³, tức 60 lít nước.
+b Hình lập phương cạnh 3 cm có thể tích và diện tích toàn phần bao nhiêu? || 27 cm³ và 54 cm².
+# cap2|Cấp 2|Lớp 6 đến lớp 9: số âm, chữ x, phương trình, tam giác, đường tròn
+= Số và đại số
+## Tập hợp và lũy thừa
+**Tập hợp** là một nhóm các đối tượng: A = {1; 2; 3}. Viết $2 \in A$ là 2 thuộc A, $5 \notin A$ là 5 không thuộc A.
+**Lũy thừa** là nhân lặp lại: $2^3 = 2 \cdot 2 \cdot 2 = 8$. Số 2 là cơ số, 3 là số mũ.
+f $a^m \cdot a^n = a^{m+n}$
+f $a^m : a^n = a^{m-n}$ ($a \ne 0$)
+f $(a^m)^n = a^{m \cdot n}$
+f $(ab)^n = a^n b^n$, $a^0 = 1$ ($a \ne 0$)
+n $2^3$ không phải $2 \cdot 3$. Và $-3^2 = -9$, còn $(-3)^2 = 9$.
+b Viết gọn $5^4 \cdot 5^3 : 5^5$. || $5^{4+3-5} = 5^2 = 25$.
+## Chia hết, số nguyên tố, ƯCLN, BCNN
+- Chia hết cho 2: tận cùng chẵn. Cho 5: tận cùng 0 hoặc 5.
+- Chia hết cho 3: tổng các chữ số chia hết cho 3. Cho 9: tổng chia hết cho 9.
+- **Số nguyên tố** lớn hơn 1 và chỉ có hai ước là 1 và chính nó: 2, 3, 5, 7, 11, 13... Số 1 không phải số nguyên tố.
+- **ƯCLN:** phân tích ra thừa số nguyên tố, lấy thừa số chung với số mũ nhỏ nhất.
+- **BCNN:** lấy thừa số chung và riêng với số mũ lớn nhất.
+v $12 = 2^2 \cdot 3$ và $18 = 2 \cdot 3^2$. ƯCLN $= 2 \cdot 3 = 6$, BCNN $= 2^2 \cdot 3^2 = 36$.
+b Chia đều 24 bút và 36 vở thành nhiều phần quà như nhau nhất. Được mấy phần? || ƯCLN(24; 36) = 12 phần, mỗi phần 2 bút và 3 vở.
+## Số nguyên (có số âm)
+Số âm giống tiền nợ: −2 là nợ 2 nghìn. **Giá trị tuyệt đối** $|a|$ là khoảng cách từ a đến 0, nên $|-5| = 5$.
+- Cộng cùng dấu: cộng lại, giữ dấu. −3 + (−4) = −7.
+- Cộng khác dấu: lấy phần lớn trừ phần nhỏ, giữ dấu của phần lớn. −8 + 3 = −5.
+f $a - (-b) = a + b$
+f Cùng dấu nhân nhau ra dương, khác dấu ra âm
+n $4 - (-2) = 6$: xóa một khoản nợ 2 thì như có thêm 2.
+v Bỏ ngoặc có dấu trừ phía trước thì đổi dấu mọi số: $-(3 - 5 + 2) = -3 + 5 - 2$.
+b Tính $(-6) \cdot 2 - (-5)$. || −12 + 5 = −7.
+## Số hữu tỉ, số vô tỉ, số thực
+- **Số hữu tỉ:** viết được thành phân số $\frac{a}{b}$. Ví dụ 0,5; −3; 0,333...
+- **Số vô tỉ:** thập phân vô hạn không tuần hoàn. Ví dụ $\sqrt2 \approx$ 1,414 và $\pi \approx$ 3,14159.
+- **Số thực** gồm cả hai loại, lấp đầy trục số.
+f $|x| = x$ nếu $x \ge 0$, $|x| = -x$ nếu $x < 0$
+f $a^{-n} = \frac{1}{a^n}$ ($a \ne 0$)
+b Tìm x biết $|x - 1| = 4$. || $x - 1 = 4$ hoặc $x - 1 = -4$, nên $x = 5$ hoặc $x = -3$.
+## Tỉ lệ thức, tỉ lệ thuận và nghịch
+f $\frac{a}{b} = \frac{c}{d}$ thì $ad = bc$
+f $\frac{a}{b} = \frac{c}{d} = \frac{a+c}{b+d} = \frac{a-c}{b-d}$ (các mẫu khác 0)
+- **Tỉ lệ thuận** $y = kx$: x gấp đôi thì y gấp đôi. Mua nhiều thì trả nhiều.
+- **Tỉ lệ nghịch** $xy = k$: x gấp đôi thì y còn một nửa. Nhiều người làm thì nhanh xong.
+v 4 người làm xong trong 6 ngày. Cần 4 · 6 = 24 ngày công, nên 8 người làm mất 3 ngày.
+b Tìm x, y biết $\frac{x}{2} = \frac{y}{3}$ và $x + y = 20$. || Mỗi tỉ số bằng 20 : 5 = 4, nên x = 8, y = 12.
+## Đơn thức và đa thức
+**Đơn thức** chỉ có số và chữ nhân nhau: $-3x^2y$ có hệ số −3, bậc 2 + 1 = 3. **Đa thức** là tổng các đơn thức.
+- Chỉ cộng trừ được đơn thức **đồng dạng** (phần chữ giống hệt): $2x^2 + 3x^2 = 5x^2$.
+- Nhân thì nhân hệ số, cộng số mũ: $2x^2 \cdot 3x^3 = 6x^5$.
+- Trừ đa thức thì đổi dấu mọi hạng tử trong ngoặc sau.
+f $(a + b)(c + d) = ac + ad + bc + bd$
+v $(x + 2)(x + 3) = x^2 + 3x + 2x + 6 = x^2 + 5x + 6$.
+b Tính $(4x + 5) - (x - 2)$. || $4x + 5 - x + 2 = 3x + 7$.
+## Bảy hằng đẳng thức đáng nhớ
+f $(a+b)^2 = a^2 + 2ab + b^2$
+f $(a-b)^2 = a^2 - 2ab + b^2$
+f $a^2 - b^2 = (a-b)(a+b)$
+f $(a+b)^3 = a^3 + 3a^2b + 3ab^2 + b^3$
+f $(a-b)^3 = a^3 - 3a^2b + 3ab^2 - b^3$
+f $a^3 + b^3 = (a+b)(a^2 - ab + b^2)$
+f $a^3 - b^3 = (a-b)(a^2 + ab + b^2)$
+v Tính nhẩm: $51^2 = (50+1)^2 = 2500 + 100 + 1 = 2601$.
+n $(a+b)^2$ không bằng $a^2 + b^2$. Đừng quên $2ab$.
+b Khai triển $(2x - 3)^2$. || $4x^2 - 12x + 9$.
+## Phân tích đa thức thành nhân tử
+Đổi một tổng thành một tích. Đây là phép nhân làm ngược.
+- **Đặt nhân tử chung:** $4x^2 + 6x = 2x(2x + 3)$.
+- **Dùng hằng đẳng thức:** $x^2 - 16 = (x-4)(x+4)$.
+- **Nhóm hạng tử:** $xy + 2x + 3y + 6 = x(y+2) + 3(y+2) = (x+3)(y+2)$.
+- **Tìm hai số:** $x^2 + 5x + 6$ cần tích 6, tổng 5, là 2 và 3, được $(x+2)(x+3)$.
+b Phân tích $x^3 - 9x$. || $x(x^2 - 9) = x(x-3)(x+3)$.
+## Phân thức đại số
+**Phân thức** là phân số có chữ. Tính y như phân số, nhưng mẫu phải khác 0 (**điều kiện xác định**).
+v $\frac{x^2 - 4}{x - 2} = \frac{(x-2)(x+2)}{x-2} = x + 2$ với $x \ne 2$.
+v $\frac{1}{x} + \frac{1}{x+1} = \frac{(x+1) + x}{x(x+1)} = \frac{2x+1}{x(x+1)}$.
+n Chỉ rút gọn được **nhân tử** chung, không gạch số hạng: $\frac{x+3}{3}$ không bằng x.
+b Rút gọn $\frac{3x + 6}{x^2 + 2x}$. || $\frac{3(x+2)}{x(x+2)} = \frac{3}{x}$ với $x \ne 0$, $x \ne -2$.
+## Phương trình bậc nhất
+Dấu = là cái cân thăng bằng. Làm gì bên này thì làm y hệt bên kia.
+f $ax + b = 0$ ($a \ne 0$) có nghiệm $x = -\frac{b}{a}$
+f $A \cdot B = 0$ khi $A = 0$ hoặc $B = 0$
+v $5x - 4 = 2x + 8$. Chuyển vế: $3x = 12$, nên $x = 4$.
+- Chuyển vế thì đổi dấu.
+- **Có ẩn ở mẫu:** đặt điều kiện mẫu khác 0, quy đồng, giải, rồi đối chiếu điều kiện.
+- **Toán đố:** gọi ẩn, lập phương trình, giải, trả lời.
+b Giải $\frac{6}{x-1} = 2$. || Điều kiện $x \ne 1$. $6 = 2(x-1)$, nên $x = 4$ (nhận).
+## Hệ hai phương trình bậc nhất
+Tìm x và y làm đúng cả hai phương trình cùng lúc.
+- **Thế:** rút một ẩn rồi thay vào phương trình kia.
+- **Cộng đại số:** cộng hoặc trừ hai phương trình để mất một ẩn.
+v $x + y = 10$ và $x - y = 4$. Cộng lại: $2x = 14$, nên $x = 7$, $y = 3$.
+- Hai đường thẳng cắt nhau: một nghiệm. Song song: vô nghiệm. Trùng nhau: vô số nghiệm.
+b Gà và chó có 10 con, 28 chân. Mỗi loại mấy con? || $x + y = 10$, $2x + 4y = 28$, được 6 gà và 4 chó.
+## Bất đẳng thức và bất phương trình
+Giải giống phương trình, nhưng đáp án là một khoảng số.
+f Nhân hoặc chia hai vế cho số âm thì **đổi chiều** dấu
+v $-2x < 8$ chia cho −2 được $x > -4$.
+f Cauchy (AM-GM): $\frac{a+b}{2} \ge \sqrt{ab}$ với $a, b \ge 0$, bằng nhau khi $a = b$
+b Giải $5x - 2 \ge 7x + 6$. || $-2x \ge 8$, nên $x \le -4$.
+## Căn bậc hai và căn bậc ba
+$\sqrt{a}$ là số **không âm** có bình phương bằng a. $\sqrt[3]{a}$ là số có lập phương bằng a.
+f $\sqrt{A^2} = |A|$
+f $\sqrt{ab} = \sqrt a \cdot \sqrt b$ ($a, b \ge 0$)
+f $\sqrt{\frac{a}{b}} = \frac{\sqrt a}{\sqrt b}$ ($a \ge 0$, $b > 0$)
+f Trục căn: $\frac{1}{\sqrt a - \sqrt b} = \frac{\sqrt a + \sqrt b}{a - b}$ ($a, b \ge 0$, $a \ne b$)
+v $\sqrt{50} = \sqrt{25 \cdot 2} = 5\sqrt2$.
+n $\sqrt{a + b}$ không bằng $\sqrt a + \sqrt b$. Thử: $\sqrt{9+16} = 5$, còn 3 + 4 = 7.
+b Tính $\sqrt{12} + \sqrt{27}$. || $2\sqrt3 + 3\sqrt3 = 5\sqrt3$.
+## Hàm số bậc nhất y = ax + b
+**Hàm số** là cái máy: đưa x vào, nhả ra đúng một y. Đồ thị của $y = ax + b$ là đường thẳng, chỉ cần 2 điểm để vẽ.
+- **a** là hệ số góc: a > 0 thì đi lên, a < 0 thì đi xuống.
+- **b** là chỗ đường thẳng cắt trục Oy.
+f Song song: $a = a'$, $b \ne b'$
+f Cắt nhau: $a \ne a'$. Vuông góc: $a \cdot a' = -1$
+b Viết đường thẳng qua (0; 1) và (2; 5). || b = 1, a = (5 − 1) : 2 = 2, được y = 2x + 1.
+## Hàm số y = ax² và phương trình bậc hai
+Đồ thị $y = ax^2$ là **parabol** đỉnh O. a > 0 thì mở lên, a < 0 thì úp xuống.
+s parabol
+Phương trình $ax^2 + bx + c = 0$ ($a \ne 0$):
+f $\Delta = b^2 - 4ac$
+f $\Delta > 0$: $x = \frac{-b \pm \sqrt\Delta}{2a}$ (hai nghiệm)
+f $\Delta = 0$: $x = -\frac{b}{2a}$ (nghiệm kép)
+f $\Delta < 0$: vô nghiệm
+f Viète: $x_1 + x_2 = -\frac{b}{a}$, $x_1 x_2 = \frac{c}{a}$
+v $2x^2 - 7x + 3 = 0$: $\Delta = 49 - 24 = 25$, $x = \frac{7 \pm 5}{4}$, được 3 và $\frac12$.
+- Nhẩm nhanh: $a + b + c = 0$ thì có nghiệm 1 và $\frac{c}{a}$. $a - b + c = 0$ thì có nghiệm −1 và $-\frac{c}{a}$.
+b Giải $x^2 - 6x + 5 = 0$. || $1 - 6 + 5 = 0$ nên $x = 1$ hoặc $x = 5$.
+## Thống kê và xác suất cơ bản
+- **Trung bình:** cộng hết rồi chia cho số lượng.
+- **Trung vị:** số đứng giữa khi đã xếp thứ tự. Có hai số giữa thì lấy trung bình của chúng.
+- **Mốt:** số xuất hiện nhiều nhất.
+f Xác suất = số kết quả thuận lợi : tổng số kết quả (khi các kết quả có khả năng như nhau)
+v Tung xúc xắc ra số lớn hơn 4: có 5 và 6, xác suất $\frac26 = \frac13$.
+b Túi có 3 bi đỏ, 5 bi xanh. Xác suất bốc được bi đỏ? || $\frac38$.
+= Hình học
+## Góc và đường thẳng song song
+- Hai góc **đối đỉnh** bằng nhau. Hai góc **kề bù** cộng lại bằng 180°.
+s songsong
+f Nếu $a \parallel b$: góc so le trong bằng nhau, góc đồng vị bằng nhau, góc trong cùng phía bù nhau (tổng 180°)
+- Ngược lại, có một cặp so le trong hoặc đồng vị bằng nhau thì hai đường song song.
+- **Tiên đề Euclid:** qua một điểm ngoài đường thẳng chỉ có một đường song song với nó.
+- Hai đường cùng vuông góc với đường thứ ba thì song song (trên cùng mặt phẳng).
+b Hai đường song song bị cắt, một góc 65°. Góc trong cùng phía với nó bằng mấy? || 180° − 65° = 115°.
+## Tam giác và tam giác bằng nhau
+f Tổng ba góc: $\hat A + \hat B + \hat C = 180^\circ$
+f Góc ngoài bằng tổng hai góc trong không kề với nó
+f Bất đẳng thức tam giác: $|b - c| < a < b + c$
+Hai tam giác **bằng nhau** khi có một trong các trường hợp:
+- **c.c.c:** ba cạnh bằng nhau.
+- **c.g.c:** hai cạnh và góc xen giữa.
+- **g.c.g:** một cạnh và hai góc kề nó.
+- Tam giác vuông có thêm: cạnh huyền và góc nhọn, cạnh huyền và cạnh góc vuông.
+**Tam giác cân** có hai cạnh bên bằng nhau và hai góc đáy bằng nhau. **Tam giác đều** có ba góc 60°.
+n Góc phải **xen giữa** hai cạnh. Góc nằm chỗ khác thì chưa chắc bằng nhau.
+b Tam giác cân có góc ở đỉnh 40°. Tính góc đáy. || (180° − 40°) : 2 = 70°.
+## Các đường đặc biệt trong tam giác
+s trungtuyen
+t Đường | Là gì | Ba đường gặp nhau tại
+t Trung tuyến | nối đỉnh với trung điểm cạnh đối | trọng tâm G
+t Phân giác | chia đôi góc | tâm đường tròn nội tiếp
+t Trung trực | vuông góc tại trung điểm cạnh | tâm đường tròn ngoại tiếp
+t Đường cao | từ đỉnh vuông góc cạnh đối | trực tâm H
+f Trọng tâm: $AG = \frac23 AM$
+- Trong tam giác cân, bốn đường kẻ từ đỉnh cân trùng nhau.
+- Cạnh lớn hơn thì đối diện góc lớn hơn. Đường vuông góc là đường ngắn nhất.
+b Trung tuyến AM = 9 cm. Tính AG và GM. || AG = 6 cm, GM = 3 cm.
+## Tứ giác
+Tổng bốn góc của tứ giác là 360°.
+s tugiac
+t Hình | Dấu hiệu | Đường chéo
+t Thang cân | hai đáy song song, hai góc kề một đáy bằng nhau | bằng nhau
+t Bình hành | các cạnh đối song song | cắt nhau tại trung điểm
+t Chữ nhật | bình hành có một góc vuông | bằng nhau
+t Thoi | bốn cạnh bằng nhau | vuông góc
+t Vuông | vừa chữ nhật vừa thoi | bằng nhau và vuông góc
+n Hình thoi, chữ nhật và hình vuông đều là hình bình hành, nên đường chéo cũng cắt nhau tại trung điểm.
+b Bình hành có hai đường chéo bằng nhau là hình gì? || Hình chữ nhật.
+## Định lý Thales và tam giác đồng dạng
+s thales
+f Thales: $MN \parallel BC \Rightarrow \frac{AM}{AB} = \frac{AN}{AC} = \frac{MN}{BC}$
+f Đường trung bình: song song với đáy và bằng nửa đáy
+f Phân giác AD: $\frac{DB}{DC} = \frac{AB}{AC}$
+**Đồng dạng** là cùng hình dáng, khác kích cỡ. Có ba trường hợp:
+- **c.c.c:** ba cặp cạnh tỉ lệ.
+- **c.g.c:** hai cặp cạnh tỉ lệ và góc xen giữa bằng nhau.
+- **g.g:** hai cặp góc bằng nhau.
+f Tỉ số đồng dạng k: chu vi gấp k lần, diện tích gấp $k^2$ lần
+v Cọc 1 m có bóng 0,5 m, cây có bóng 4 m thì cây cao 1 · 4 : 0,5 = 8 m.
+b Hai tam giác đồng dạng tỉ số 3, tam giác nhỏ có diện tích 5 cm². Tam giác lớn? || 5 · 9 = 45 cm².
+## Pythagore và hệ thức trong tam giác vuông
+f Pythagore: $a^2 = b^2 + c^2$ (a là cạnh huyền)
+Ngược lại, nếu $a^2 = b^2 + c^2$ thì tam giác vuông tại đỉnh đối diện cạnh a.
+s duongcao
+f $AB^2 = BH \cdot BC$, $AC^2 = CH \cdot BC$
+f $AH^2 = BH \cdot CH$, $AH \cdot BC = AB \cdot AC$
+f $\frac{1}{AH^2} = \frac{1}{AB^2} + \frac{1}{AC^2}$
+v AB = 3, AC = 4 thì BC = 5 và AH = 3 · 4 : 5 = 2,4.
+b Thang dài 5 m, chân cách tường 3 m. Đỉnh thang cao bao nhiêu? || $\sqrt{25 - 9} = 4$ m.
+## Sin, cos, tan của góc nhọn
+s sincos
+f $\sin\alpha$ = đối : huyền
+f $\cos\alpha$ = kề : huyền
+f $\tan\alpha$ = đối : kề
+f $\cot\alpha$ = kề : đối
+t Góc | 30° | 45° | 60°
+t sin | $\frac12$ | $\frac{\sqrt2}{2}$ | $\frac{\sqrt3}{2}$
+t cos | $\frac{\sqrt3}{2}$ | $\frac{\sqrt2}{2}$ | $\frac12$
+t tan | $\frac{\sqrt3}{3}$ | 1 | $\sqrt3$
+f $\sin^2\alpha + \cos^2\alpha = 1$, $\tan\alpha = \frac{\sin\alpha}{\cos\alpha}$
+- Hai góc phụ nhau: sin góc này bằng cos góc kia.
+b Đứng cách cây 10 m, nhìn ngọn cây từ mặt đất dưới góc 60°. Cây cao bao nhiêu? || $10 \cdot \tan 60^\circ = 10\sqrt3 \approx$ 17,3 m.
+## Đường tròn
+s duongtron
+- Đường kính là dây dài nhất. Đường kính vuông góc với dây thì đi qua trung điểm dây đó.
+- **Tiếp tuyến** chạm đường tròn tại đúng một điểm và vuông góc với bán kính tại điểm đó.
+- Hai tiếp tuyến cắt nhau tại M thì hai đoạn từ M đến hai tiếp điểm bằng nhau.
+f Góc ở tâm = số đo cung bị chắn
+f Góc nội tiếp = $\frac12$ số đo cung bị chắn
+f Góc nội tiếp chắn nửa đường tròn = 90°
+f Góc tạo bởi tiếp tuyến và dây = $\frac12$ cung bị chắn
+f Độ dài cung n°: $\ell = \frac{\pi R n}{180}$, quạt tròn: $S = \frac{\pi R^2 n}{360}$
+b Góc ở tâm BOC = 100°. Góc nội tiếp BAC cùng chắn cung nhỏ BC bằng mấy? || 50°.
+## Tứ giác nội tiếp
+Tứ giác **nội tiếp** có bốn đỉnh cùng nằm trên một đường tròn.
+f Hai góc đối diện cộng lại bằng 180°
+Cách chứng minh tứ giác nội tiếp:
+- Hai góc đối có tổng 180°.
+- Bốn đỉnh cách đều một điểm.
+- Hai đỉnh kề nhau cùng nhìn cạnh nối hai đỉnh còn lại dưới hai góc bằng nhau.
+v Tam giác ABC nhọn có đường cao BD, CE. Góc BDC và BEC đều 90° nên B, C, D, E nằm trên đường tròn đường kính BC.
+b ABCD nội tiếp, góc A = 75°. Tính góc C. || 105°.
+## Hình trụ, hình nón, hình cầu, hình chóp
+s khoi
+t Hình | Diện tích xung quanh | Thể tích
+t Trụ | $2\pi rh$ | $\pi r^2 h$
+t Nón, đường sinh $\ell$ | $\pi r \ell$ | $\frac13 \pi r^2 h$
+t Cầu | $4\pi r^2$ | $\frac43 \pi r^3$
+t Chóp đều | nửa chu vi đáy × trung đoạn | $\frac13 S_{đáy} \cdot h$
+t Lăng trụ đứng | chu vi đáy × cao | $S_{đáy} \cdot h$
+f Hình nón: $\ell^2 = r^2 + h^2$
+b Nón có r = 3 cm, h = 4 cm. Tính thể tích và diện tích xung quanh. || $V = 12\pi$ cm³. $\ell = 5$ nên $S = 15\pi$ cm².
+# cap3|Cấp 3|Lớp 10 đến lớp 12: hàm số, lượng giác, đạo hàm, tích phân, hình không gian
+= Đại số và giải tích
+## Mệnh đề và tập hợp
+**Mệnh đề** là câu khẳng định đúng hoặc sai, không thể vừa đúng vừa sai.
+- Phủ định của P là $\overline P$. Phủ định của "mọi" ($\forall$) là "tồn tại" ($\exists$).
+- $P \Rightarrow Q$ chỉ sai khi P đúng mà Q sai.
+f Giao $A \cap B$: thuộc cả hai
+f Hợp $A \cup B$: thuộc ít nhất một
+f Hiệu $A \setminus B$: thuộc A nhưng không thuộc B
+f $n(A \cup B) = n(A) + n(B) - n(A \cap B)$
+v $[1; 5) \cap (3; 7] = (3; 5)$. Ngoặc vuông là lấy cả đầu mút, ngoặc tròn là không lấy.
+b Lớp có 20 bạn thích Toán, 15 thích Văn, 8 thích cả hai. Mấy bạn thích ít nhất một môn? || 20 + 15 − 8 = 27.
+## Hàm số bậc hai và dấu tam thức
+f Đỉnh parabol $y = ax^2 + bx + c$: $I\left(-\frac{b}{2a}; -\frac{\Delta}{4a}\right)$, trục đối xứng $x = -\frac{b}{2a}$
+- a > 0: đỉnh là điểm thấp nhất. a < 0: đỉnh là điểm cao nhất.
+**Dấu của tam thức** $f(x) = ax^2 + bx + c$:
+- $\Delta < 0$: luôn cùng dấu với a.
+- $\Delta = 0$: cùng dấu với a, trừ chỗ $x = -\frac{b}{2a}$ thì bằng 0.
+- $\Delta > 0$: "trong trái, ngoài cùng", tức giữa hai nghiệm thì trái dấu a, bên ngoài thì cùng dấu a.
+v $x^2 - 5x + 6 < 0$ có nghiệm 2 và 3, a > 0, nên $2 < x < 3$.
+f Phương trình $\sqrt{f} = g$ tương đương $g \ge 0$ và $f = g^2$
+b Tìm giá trị nhỏ nhất của $y = x^2 - 4x + 7$. || Tại x = 2, y = 3.
+## Bất phương trình bậc nhất hai ẩn
+Nghiệm của $ax + by \le c$ là một nửa mặt phẳng có bờ là đường thẳng $ax + by = c$.
+- Vẽ đường thẳng, thử một điểm (thường là O) để biết lấy bên nào.
+- Hệ nhiều bất phương trình: lấy phần chung của các miền.
+- **Quy hoạch tuyến tính:** trên miền đa giác, giá trị lớn nhất và nhỏ nhất của $F = ax + by$ nằm ở các đỉnh.
+v Miền $x \ge 0$, $y \ge 0$, $x + y \le 4$ có đỉnh (0;0), (4;0), (0;4). $F = 3x + 2y$ lớn nhất là 12 tại (4;0).
+b Điểm (1; 2) có thuộc miền $2x + y \le 3$ không? || Không, vì 2 + 2 = 4 > 3.
+## Tổ hợp và nhị thức Newton
+- **Quy tắc cộng:** chọn cách này HOẶC cách kia. **Quy tắc nhân:** làm bước này RỒI bước kia.
+f Hoán vị (xếp hết n thứ): $P_n = n! = 1 \cdot 2 \cdots n$
+f Chỉnh hợp (chọn k, có thứ tự): $A_n^k = \frac{n!}{(n-k)!}$
+f Tổ hợp (chọn k, không thứ tự): $C_n^k = \frac{n!}{k!(n-k)!}$
+f $(a+b)^n = \sum_{k=0}^{n} C_n^k a^{n-k} b^k$
+v Chọn 2 bạn trực nhật trong 5 bạn: $C_5^2 = 10$. Chọn lớp trưởng và lớp phó: $A_5^2 = 20$.
+b Hệ số của $x^2$ trong $(x+2)^4$? || $C_4^2 \cdot 2^2 = 6 \cdot 4 = 24$.
+## Thống kê: độ phân tán
+f Trung bình: $\bar x = \frac{x_1 + \dots + x_n}{n}$
+f Phương sai: $s^2 = \frac{(x_1 - \bar x)^2 + \dots + (x_n - \bar x)^2}{n}$, độ lệch chuẩn $s = \sqrt{s^2}$
+f Khoảng tứ phân vị: $\Delta_Q = Q_3 - Q_1$
+- $Q_2$ là trung vị, $Q_1$ là trung vị nửa dưới, $Q_3$ là trung vị nửa trên.
+- Số nhỏ hơn $Q_1$ − 1,5$\Delta_Q$ hoặc lớn hơn $Q_3$ + 1,5$\Delta_Q$ là **giá trị bất thường**.
+n Độ lệch chuẩn càng lớn thì số liệu càng phân tán.
+b Tính phương sai của 2, 4, 6. || Trung bình 4, phương sai (4 + 0 + 4) : 3 = $\frac83$.
+## Xác suất và xác suất có điều kiện
+f $P(\overline A) = 1 - P(A)$
+f $P(A \cup B) = P(A) + P(B) - P(A \cap B)$
+f A, B độc lập: $P(AB) = P(A) \cdot P(B)$
+f Có điều kiện: $P(A \mid B) = \frac{P(AB)}{P(B)}$ với $P(B) > 0$
+f Toàn phần: $P(A) = P(B)P(A \mid B) + P(\overline B)P(A \mid \overline B)$
+f Bayes: $P(B \mid A) = \frac{P(B)P(A \mid B)}{P(A)}$
+v Máy I làm 60% sản phẩm, lỗi 1%. Máy II làm 40%, lỗi 2%. Xác suất lỗi: 0,6 · 0,01 + 0,4 · 0,02 = 0,014.
+b Theo ví dụ trên, gặp một sản phẩm lỗi. Xác suất nó của máy I? || 0,006 : 0,014 = $\frac37$.
+f Biến ngẫu nhiên: $E(X) = \sum x_i p_i$, $V(X) = \sum x_i^2 p_i - E(X)^2$
+f Phân bố nhị thức: $P(X = k) = C_n^k p^k (1-p)^{n-k}$
+## Lượng giác
+Trên **đường tròn lượng giác** bán kính 1, điểm M ứng với góc α có hoành độ $\cos\alpha$, tung độ $\sin\alpha$.
+s lgiac
+f $180^\circ = \pi$ rad
+f $1 + \tan^2\alpha = \frac{1}{\cos^2\alpha}$
+f $\sin(a \pm b) = \sin a\cos b \pm \cos a\sin b$
+f $\cos(a \pm b) = \cos a\cos b \mp \sin a\sin b$
+f $\tan(a + b) = \frac{\tan a + \tan b}{1 - \tan a\tan b}$
+f $\sin 2a = 2\sin a\cos a$
+f $\cos 2a = \cos^2 a - \sin^2 a = 2\cos^2 a - 1 = 1 - 2\sin^2 a$
+f $\cos a + \cos b = 2\cos\frac{a+b}{2}\cos\frac{a-b}{2}$
+f $\sin a + \sin b = 2\sin\frac{a+b}{2}\cos\frac{a-b}{2}$
+f $\cos a\cos b = \frac12[\cos(a-b) + \cos(a+b)]$
+- **Cos đối, sin bù, phụ chéo, khác pi tan:** $\cos(-a) = \cos a$, $\sin(\pi - a) = \sin a$, $\sin(\frac\pi2 - a) = \cos a$, $\tan(a + \pi) = \tan a$.
+- sin và cos có chu kỳ $2\pi$, giá trị từ −1 đến 1. tan và cot có chu kỳ $\pi$.
+b Tính $\sin 75^\circ$. || $\sin(45^\circ + 30^\circ) = \frac{\sqrt6 + \sqrt2}{4}$.
+## Phương trình lượng giác
+Với $k \in \mathbb Z$:
+f $\sin x = \sin\alpha$: $x = \alpha + k2\pi$ hoặc $x = \pi - \alpha + k2\pi$
+f $\cos x = \cos\alpha$: $x = \pm\alpha + k2\pi$
+f $\tan x = \tan\alpha$: $x = \alpha + k\pi$
+f $\cot x = \cot\alpha$: $x = \alpha + k\pi$
+- $\sin x = m$ hoặc $\cos x = m$ vô nghiệm khi $|m| > 1$.
+b Giải $\cos x = \frac12$. || $x = \pm\frac\pi3 + k2\pi$, $k \in \mathbb Z$.
+## Dãy số, cấp số cộng, cấp số nhân
+**Cấp số cộng** mỗi lần cộng thêm d. **Cấp số nhân** mỗi lần nhân thêm q.
+t Loại | Số hạng thứ n | Tổng n số đầu
+t Cộng | $u_1 + (n-1)d$ | $\frac{n(u_1 + u_n)}{2}$
+t Nhân | $u_1 q^{n-1}$ | $u_1\frac{1 - q^n}{1 - q}$ ($q \ne 1$)
+f Nhân lùi vô hạn ($|q| < 1$): $S = \frac{u_1}{1-q}$
+v 1 + 2 + ... + 100 = 100 · 101 : 2 = 5050.
+f Lãi kép: $A(1 + r)^n$
+b Cấp số cộng có $u_1 = 3$, d = 4. Tính $u_{10}$ và $S_{10}$. || $u_{10} = 39$, $S_{10} = 10 \cdot 42 : 2 = 210$.
+## Giới hạn và hàm số liên tục
+**Giới hạn** là giá trị mà hàm số tiến sát tới, dù có khi không chạm tới.
+f $\lim \frac1n = 0$, $\lim q^n = 0$ khi $|q| < 1$
+f $\lim_{x \to 0} \frac{\sin x}{x} = 1$
+- Dạng $\frac00$: phân tích nhân tử hoặc nhân liên hợp để rút gọn.
+- Dạng $\frac\infty\infty$: chia cả tử và mẫu cho lũy thừa cao nhất.
+v $\lim_{x \to 2} \frac{x^2 - 4}{x - 2} = \lim_{x \to 2}(x + 2) = 4$.
+f f liên tục tại $x_0$ khi $\lim_{x \to x_0} f(x) = f(x_0)$
+- Nếu f liên tục trên $[a; b]$ và $f(a) \cdot f(b) < 0$ thì phương trình f(x) = 0 có nghiệm trong $(a; b)$.
+b Tính $\lim \frac{3n^2 + 1}{n^2 - 2n}$. || Chia cho $n^2$, được 3.
+## Mũ và logarit
+**Logarit** hỏi: "mũ mấy thì ra?". $\log_2 8 = 3$ vì $2^3 = 8$.
+f $\log_a b = c \iff a^c = b$ ($0 < a \ne 1$, $b > 0$)
+f $a^{\frac{m}{n}} = \sqrt[n]{a^m}$ ($a > 0$)
+f $\log_a(xy) = \log_a x + \log_a y$
+f $\log_a\frac{x}{y} = \log_a x - \log_a y$
+f $\log_a x^k = k\log_a x$
+f Đổi cơ số: $\log_a b = \frac{\log_c b}{\log_c a}$
+- $\ln x$ là logarit cơ số e ≈ 2,718. $\log x$ là cơ số 10.
+- Cơ số a > 1 thì hàm đồng biến. Cơ số 0 < a < 1 thì nghịch biến, giải bất phương trình phải **đổi chiều**.
+v $3^{x+1} = 27 = 3^3$ nên $x = 2$.
+n Giải phương trình logarit nhớ đặt điều kiện: biểu thức trong log phải dương.
+b Giải $\log_2(x - 1) > 3$. || $x - 1 > 8$, nên $x > 9$.
+## Đạo hàm
+**Đạo hàm** đo tốc độ thay đổi tức thời. Trên đồ thị, $f'(x_0)$ là hệ số góc của tiếp tuyến.
+s tieptuyen
+f $f'(x_0) = \lim_{x \to x_0}\frac{f(x) - f(x_0)}{x - x_0}$
+t Hàm | Đạo hàm
+t $x^n$ | $nx^{n-1}$
+t $\frac1x$ | $-\frac{1}{x^2}$
+t $\sqrt x$ | $\frac{1}{2\sqrt x}$
+t $\sin x$ | $\cos x$
+t $\cos x$ | $-\sin x$
+t $\tan x$ | $\frac{1}{\cos^2 x}$
+t $\cot x$ | $-\frac{1}{\sin^2 x}$
+t $e^x$ | $e^x$
+t $a^x$ | $a^x\ln a$
+t $\ln x$ | $\frac1x$
+t $\log_a x$ | $\frac{1}{x\ln a}$
+f $(u \pm v)' = u' \pm v'$, $(uv)' = u'v + uv'$
+f $\left(\frac{u}{v}\right)' = \frac{u'v - uv'}{v^2}$
+f Hàm hợp: $[f(u)]' = f'(u) \cdot u'$
+f Tiếp tuyến tại $x_0$: $y = f'(x_0)(x - x_0) + f(x_0)$
+v $(x^2 + 1)^3$ có đạo hàm $3(x^2+1)^2 \cdot 2x = 6x(x^2+1)^2$.
+- Chuyển động: vận tốc $v = s'(t)$, gia tốc $a = v'(t)$.
+b Viết tiếp tuyến của $y = x^2$ tại x = 3. || $y' = 6$, y = 9, được $y = 6x - 9$.
+## Khảo sát hàm số
+s cuctri
+- $f' > 0$ trên khoảng nào thì hàm **đồng biến** (đi lên) trên khoảng đó. $f' < 0$ thì **nghịch biến** (đi xuống).
+- **Cực đại:** $f'$ đổi từ + sang −. **Cực tiểu:** đổi từ − sang +.
+- **Lớn nhất, nhỏ nhất trên [a; b]:** tính f tại a, b và các điểm trong khoảng có $f' = 0$ hoặc không có đạo hàm, rồi so sánh.
+f Tiệm cận đứng $x = x_0$: $\lim f(x) = \pm\infty$ khi $x \to x_0$ (một phía)
+f Tiệm cận ngang $y = y_0$: $\lim_{x \to \pm\infty} f(x) = y_0$
+f Tiệm cận xiên $y = ax + b$: $\lim_{x \to \pm\infty}[f(x) - (ax + b)] = 0$
+Các bước vẽ đồ thị: tập xác định, đạo hàm, bảng biến thiên, tiệm cận, vài điểm đặc biệt, vẽ.
+v $y = x^3 - 3x$: $y' = 3x^2 - 3 = 0$ tại $x = \pm1$. Cực đại (−1; 2), cực tiểu (1; −2).
+b Tìm các tiệm cận của $y = \frac{2x + 1}{x - 3}$. || Đứng x = 3, ngang y = 2.
+## Nguyên hàm và tích phân
+**Nguyên hàm** là đạo hàm làm ngược: $F' = f$. **Tích phân** cộng vô số lát mỏng để ra diện tích, thể tích.
+s tichphan
+f $\int x^n dx = \frac{x^{n+1}}{n+1} + C$ ($n \ne -1$)
+f $\int \frac1x dx = \ln|x| + C$
+f $\int e^x dx = e^x + C$, $\int a^x dx = \frac{a^x}{\ln a} + C$
+f $\int \cos x\,dx = \sin x + C$, $\int \sin x\,dx = -\cos x + C$
+f $\int \frac{dx}{\cos^2 x} = \tan x + C$, $\int \frac{dx}{\sin^2 x} = -\cot x + C$
+f Newton–Leibniz: $\int_a^b f(x)dx = F(b) - F(a)$
+f Từng phần: $\int u\,dv = uv - \int v\,du$
+f Diện tích giữa hai đường: $S = \int_a^b |f(x) - g(x)|dx$
+f Thể tích khi quay quanh Ox: $V = \pi\int_a^b f^2(x)dx$
+v $\int_0^2 x^2 dx = \frac{2^3}{3} - 0 = \frac83$.
+b Tính diện tích giữa $y = x^2$ và $y = x$. || Cắt nhau tại 0 và 1. $S = \int_0^1 (x - x^2)dx = \frac12 - \frac13 = \frac16$.
+## Số phức (mở rộng)
+Phần này có trong chương trình cũ, chương trình 2018 không còn bắt buộc. Người ta đặt $i^2 = -1$ để lấy được căn của số âm.
+f $z = a + bi$, liên hợp $\bar z = a - bi$, môđun $|z| = \sqrt{a^2 + b^2}$
+f $z \cdot \bar z = |z|^2$
+v $(1 + 2i)(3 - i) = 3 - i + 6i - 2i^2 = 5 + 5i$.
+- Phương trình bậc hai hệ số thực có $\Delta < 0$ thì có hai nghiệm phức $x = \frac{-b \pm i\sqrt{|\Delta|}}{2a}$.
+b Giải $x^2 + 2x + 5 = 0$ trên tập số phức. || $\Delta = -16$, $x = -1 \pm 2i$.
+= Hình học
+## Hệ thức lượng trong tam giác bất kỳ
+Tam giác ABC có cạnh a, b, c đối diện góc A, B, C. R là bán kính đường tròn ngoại tiếp, r là nội tiếp, p là nửa chu vi.
+f Côsin: $a^2 = b^2 + c^2 - 2bc\cos A$
+f Sin: $\frac{a}{\sin A} = \frac{b}{\sin B} = \frac{c}{\sin C} = 2R$
+f $S = \frac12 ab\sin C = \frac{abc}{4R} = pr$
+f Heron: $S = \sqrt{p(p-a)(p-b)(p-c)}$
+f Trung tuyến: $m_a^2 = \frac{2(b^2 + c^2) - a^2}{4}$
+n Khi A = 90° thì cos A = 0, định lý côsin trở thành Pythagore.
+b b = 5, c = 8, A = 60°. Tính a. || $a^2 = 25 + 64 - 40 = 49$, nên a = 7.
+## Vectơ
+**Vectơ** là mũi tên có hướng và độ dài.
+s vecto
+f Ba điểm: $\overrightarrow{AB} + \overrightarrow{BC} = \overrightarrow{AC}$
+f Hiệu: $\overrightarrow{AB} - \overrightarrow{AC} = \overrightarrow{CB}$
+f Trung điểm I của AB: $\overrightarrow{IA} + \overrightarrow{IB} = \vec 0$
+f Trọng tâm G: $\overrightarrow{GA} + \overrightarrow{GB} + \overrightarrow{GC} = \vec 0$
+f Tích vô hướng: $\vec a \cdot \vec b = |\vec a||\vec b|\cos(\vec a, \vec b)$
+- $\vec a \perp \vec b$ khi $\vec a \cdot \vec b = 0$. Cùng phương với $\vec b \ne \vec 0$ khi $\vec a = k\vec b$.
+f Tọa độ: $\vec a \cdot \vec b = x_1x_2 + y_1y_2$, $|\vec a| = \sqrt{x^2 + y^2}$
+b $\vec a = (3; 4)$, $\vec b = (4; -3)$. Hai vectơ có vuông góc không? || 12 − 12 = 0 nên vuông góc.
+## Đường thẳng và đường tròn trong mặt phẳng Oxy
+f $\overrightarrow{AB} = (x_B - x_A; y_B - y_A)$
+f Đường thẳng qua $M(x_0; y_0)$, pháp tuyến $(a; b)$: $a(x - x_0) + b(y - y_0) = 0$
+f Tham số, chỉ phương $(u; v)$: $x = x_0 + ut$, $y = y_0 + vt$
+f Khoảng cách từ M đến $ax + by + c = 0$: $d = \frac{|ax_0 + by_0 + c|}{\sqrt{a^2 + b^2}}$
+f Góc hai đường: $\cos\varphi = \frac{|a_1a_2 + b_1b_2|}{\sqrt{a_1^2 + b_1^2}\sqrt{a_2^2 + b_2^2}}$
+f Đường tròn tâm $I(a; b)$: $(x - a)^2 + (y - b)^2 = R^2$
+f Dạng $x^2 + y^2 - 2ax - 2by + c = 0$: $R = \sqrt{a^2 + b^2 - c}$
+- Đường thẳng tiếp xúc đường tròn khi khoảng cách từ tâm đến nó bằng R.
+b Khoảng cách từ (1; 2) đến $3x + 4y - 1 = 0$? || $|3 + 8 - 1| : 5 = 2$.
+## Ba đường conic
+s elip
+f Elip: $\frac{x^2}{a^2} + \frac{y^2}{b^2} = 1$, $c^2 = a^2 - b^2$, $MF_1 + MF_2 = 2a$
+f Hypebol: $\frac{x^2}{a^2} - \frac{y^2}{b^2} = 1$, $c^2 = a^2 + b^2$, $|MF_1 - MF_2| = 2a$
+f Parabol: $y^2 = 2px$, tiêu điểm $F(\frac p2; 0)$, đường chuẩn $x = -\frac p2$
+v Quỹ đạo các hành tinh gần đúng là elip, Mặt Trời nằm ở một tiêu điểm.
+b Elip $\frac{x^2}{25} + \frac{y^2}{9} = 1$ có tiêu điểm ở đâu? || c = 4, nên (−4; 0) và (4; 0).
+## Hình không gian: quan hệ song song
+Ba điểm không thẳng hàng xác định một mặt phẳng. Hai đường thẳng trong không gian có thể cắt nhau, song song, trùng nhau, hoặc **chéo nhau** (không cùng nằm trên mặt phẳng nào).
+- **Đường // mặt:** d không nằm trong (P) và song song với một đường nằm trong (P).
+- **Mặt // mặt:** (P) chứa hai đường cắt nhau cùng song song với (Q).
+- **Giao tuyến:** tìm hai điểm chung của hai mặt phẳng rồi nối lại.
+- Hai mặt phẳng song song bị mặt thứ ba cắt thì hai giao tuyến song song.
+- **Vẽ hình:** nét thấy vẽ liền, nét khuất vẽ đứt. Song song và trung điểm được giữ nguyên.
+b Chóp S.ABCD có M, N là trung điểm SA, SB. MN song song với mặt nào? || MN // AB nên MN // (ABCD). MN cũng // (SCD) nếu AB // CD.
+## Hình không gian: quan hệ vuông góc
+s chop
+f $d \perp (P)$ khi d vuông góc với **hai đường cắt nhau** trong (P)
+f $(P) \perp (Q)$ khi (P) chứa một đường vuông góc với (Q)
+- **Định lý ba đường vuông góc:** đường a nằm trong (P), d' là hình chiếu của d lên (P). Khi đó $a \perp d \iff a \perp d'$.
+- **Góc giữa đường và mặt:** góc giữa đường đó và hình chiếu của nó.
+- **Góc giữa hai mặt:** góc giữa hai đường nằm trong mỗi mặt và cùng vuông góc với giao tuyến tại một điểm.
+- **Khoảng cách từ điểm đến mặt:** độ dài đoạn vuông góc hạ xuống mặt đó.
+v SA vuông góc đáy, H là hình chiếu của A lên BC, SA = h, AH = m. Khoảng cách từ A đến (SBC) là d với $\frac{1}{d^2} = \frac{1}{h^2} + \frac{1}{m^2}$.
+b SA vuông góc đáy, SA = AB = a. Góc giữa SB và đáy? || Góc SBA, tan = 1 nên 45°.
+## Thể tích khối đa diện và khối tròn xoay
+f Chóp: $V = \frac13 S_{đáy} \cdot h$
+f Lăng trụ: $V = S_{đáy} \cdot h$
+f Tỉ số trong chóp tam giác: $\frac{V_{S.A'B'C'}}{V_{S.ABC}} = \frac{SA'}{SA} \cdot \frac{SB'}{SB} \cdot \frac{SC'}{SC}$
+f Tam giác đều cạnh a: $S = \frac{a^2\sqrt3}{4}$, đường cao $\frac{a\sqrt3}{2}$
+f Trụ $\pi r^2h$, nón $\frac13\pi r^2h$, cầu $\frac43\pi r^3$
+f Khoảng cách từ đỉnh đến mặt: $h = \frac{3V}{S}$
+b Chóp có đáy vuông cạnh a, SA vuông góc đáy, SA = 3a. Tính thể tích. || $\frac13 \cdot a^2 \cdot 3a = a^3$.
+## Tọa độ trong không gian Oxyz
+s oxyz
+f $\vec a \cdot \vec b = x_1x_2 + y_1y_2 + z_1z_2$
+f Tích có hướng: $[\vec a, \vec b] = (y_1z_2 - z_1y_2;\ z_1x_2 - x_1z_2;\ x_1y_2 - y_1x_2)$
+- Tích có hướng cho một vectơ vuông góc với cả hai vectơ ban đầu.
+f Mặt phẳng: $A(x - x_0) + B(y - y_0) + C(z - z_0) = 0$, pháp tuyến $(A; B; C)$
+f Đoạn chắn: $\frac xa + \frac yb + \frac zc = 1$
+f Đường thẳng: $\frac{x - x_0}{u} = \frac{y - y_0}{v} = \frac{z - z_0}{w}$ (u, v, w khác 0)
+f Mặt cầu: $(x-a)^2 + (y-b)^2 + (z-c)^2 = R^2$
+f Từ điểm đến mặt: $d = \frac{|Ax_0 + By_0 + Cz_0 + D|}{\sqrt{A^2 + B^2 + C^2}}$
+f Góc hai mặt: $\cos\varphi = \frac{|\vec n_1 \cdot \vec n_2|}{|\vec n_1||\vec n_2|}$
+f Góc đường và mặt: $\sin\varphi = \frac{|\vec u \cdot \vec n|}{|\vec u||\vec n|}$
+b Viết mặt phẳng qua (1; 0; 2), pháp tuyến (2; 1; −1). || $2(x-1) + y - (z-2) = 0$, tức $2x + y - z = 0$.

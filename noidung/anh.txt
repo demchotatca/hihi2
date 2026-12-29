@@ -1,0 +1,487 @@
+# cap1|Cấp 1|Lớp 1 đến lớp 5: chữ cái, chào hỏi, từ vựng, câu đơn giản
+= Làm quen
+## Bảng chữ cái và âm
+Tiếng Anh có 26 chữ cái: 5 **nguyên âm** (a, e, i, o, u), còn lại là **phụ âm**. Chữ viết và cách đọc hay khác nhau, nên học từ mới phải nghe và đọc theo.
+t Âm | Đọc gần giống | Ví dụ
+t /iː/ | i kéo dài | see, tea
+t /ɪ/ | i ngắn, hơi ê | sit, big
+t /æ/ | nửa a nửa e | cat, map
+t /ʌ/ | â ngắn | cup, sun
+t /ʃ/ | s cong lưỡi | she, fish
+t /tʃ/ | ch mạnh hơi | chair, watch
+t /θ/ | lưỡi giữa răng, không rung | think, three
+t /ð/ | lưỡi giữa răng, có rung | this, mother
+n Phải đọc rõ âm cuối. Rice (gạo) và rise (tăng) khác nhau ở âm cuối.
+b Từ nào có âm /iː/: sheep hay ship? || Sheep. Ship là /ɪ/ ngắn.
+## Chào hỏi và giới thiệu
+t Tiếng Anh | Nghĩa
+t Hello / Hi | Xin chào
+t Good morning / afternoon / evening | Chào buổi sáng / chiều / tối
+t How are you? | Bạn khỏe không?
+t I'm fine, thank you. | Mình khỏe, cảm ơn.
+t What's your name? | Bạn tên gì?
+t My name is Nam. | Mình tên Nam.
+t How old are you? | Bạn mấy tuổi?
+t I'm ten years old. | Mình 10 tuổi.
+t Where are you from? | Bạn từ đâu tới?
+t Nice to meet you. | Rất vui được gặp bạn.
+t Sorry / Excuse me | Xin lỗi / Cho hỏi chút
+n Good night là chúc ngủ ngon hoặc tạm biệt buổi tối, không dùng để chào khi gặp.
+b Hỏi tuổi thế nào? || How old are you?
+## Số đếm, ngày và giờ
+- 1 đến 10: one, two, three, four, five, six, seven, eight, nine, ten.
+- 11 đến 19: eleven, twelve, thirteen, fourteen, fifteen, sixteen, seventeen, eighteen, nineteen.
+- Hàng chục: twenty, thirty, forty, fifty, sixty, seventy, eighty, ninety. 100 là one hundred.
+- **Số thứ tự:** first, second, third, fourth, fifth... dùng cho ngày và thứ hạng.
+- **Thứ:** Monday, Tuesday, Wednesday, Thursday, Friday, Saturday, Sunday.
+- **Tháng:** January, February, March, April, May, June, July, August, September, October, November, December.
+v 7:00 là seven o'clock. 7:15 là quarter past seven. 7:30 là half past seven. 7:45 là quarter to eight.
+n Forty (40) không có chữ u, còn four (4) thì có.
+b Viết 23 và 8:30 bằng chữ. || Twenty-three. Half past eight.
+= Từ vựng
+## Gia đình, cơ thể, màu sắc
+t Gia đình | Cơ thể | Màu
+t father: cha | head: đầu | red: đỏ
+t mother: mẹ | eye: mắt | blue: xanh dương
+t brother: anh, em trai | ear: tai | green: xanh lá
+t sister: chị, em gái | nose: mũi | yellow: vàng
+t grandfather: ông | mouth: miệng | black: đen
+t grandmother: bà | hand: bàn tay | white: trắng
+t uncle: chú, bác, cậu | foot: bàn chân | brown: nâu
+t aunt: cô, dì | leg: chân | pink: hồng
+v My mother has black hair. (Mẹ mình có tóc đen.)
+b Dịch: Em gái mình có mắt nâu. || My sister has brown eyes.
+## Đồ ăn, con vật, trường học
+t Đồ ăn | Con vật | Trường học
+t rice: cơm, gạo | dog: chó | book: sách
+t bread: bánh mì | cat: mèo | pen: bút mực
+t egg: trứng | bird: chim | pencil: bút chì
+t meat: thịt | fish: cá | ruler: thước
+t milk: sữa | cow: bò | teacher: giáo viên
+t water: nước | pig: heo | student: học sinh
+t apple: táo | chicken: gà | classroom: lớp học
+t orange: cam | elephant: voi | homework: bài tập về nhà
+v I like apples. I don't like milk.
+b Dịch: Mình thích mèo. || I like cats.
+= Câu đơn giản
+## Đại từ và động từ to be
+**To be** nghĩa là "thì, là, ở". Nó đổi dạng theo người.
+t Đại từ | To be | Sở hữu | Tân ngữ
+t I: tôi | am | my | me
+t you: bạn | are | your | you
+t he: anh ấy | is | his | him
+t she: cô ấy | is | her | her
+t it: nó | is | its | it
+t we: chúng ta | are | our | us
+t they: họ | are | their | them
+f Khẳng định: S + am/is/are + ...
+f Phủ định: S + am/is/are + not + ...
+f Câu hỏi: Am/Is/Are + S + ...?
+v She is a student. She is not a teacher. Is she a student? Yes, she is.
+n Tiếng Việt nói "Tôi mệt" không cần "là", nhưng tiếng Anh phải có to be: I am tired.
+b Điền: They ___ my friends. || are
+## Số nhiều, this và that
+f Số nhiều thường thêm s: cat → cats
+- Tận cùng s, x, ch, sh, z: thêm es. box → boxes.
+- Phụ âm + y: đổi y thành ies. baby → babies.
+- Bất quy tắc: man → men, woman → women, child → children, foot → feet, tooth → teeth, fish → fish.
+- **This** (cái này), **these** (những cái này): ở gần. **That** (cái kia), **those** (những cái kia): ở xa.
+v This is my book. Those are your pens.
+b Số nhiều của watch, city, child? || Watches, cities, children.
+## Have, can, there is
+f I/you/we/they + have, he/she/it + has: có
+f S + can + động từ nguyên mẫu: có thể, biết làm
+f There is + một vật, There are + nhiều vật: có (ở đâu đó)
+v He has a dog. I can swim. There are two cats in the room.
+n Sau can không thêm to hay s: She can sing, không phải She can sings.
+b Dịch: Có một quyển sách trên bàn. || There is a book on the table.
+## Từ để hỏi và giới từ nơi chốn
+t Từ hỏi | Nghĩa | Giới từ | Nghĩa
+t what | cái gì | in | trong
+t who | ai | on | trên (chạm mặt)
+t where | ở đâu | under | dưới
+t when | khi nào | next to | bên cạnh
+t why | tại sao | behind | phía sau
+t how | như thế nào | in front of | phía trước
+t how many | bao nhiêu (đếm được) | between | ở giữa hai vật
+v Where is the cat? It is under the chair.
+b Hỏi: Bạn có mấy cây bút? || How many pens do you have?
+# cap2|Cấp 2|Lớp 6 đến lớp 9: các thì chính và ngữ pháp nền
+= Nền tảng
+## Từ loại và trật tự câu
+- **Danh từ (N):** người, vật. book, teacher.
+- **Động từ (V):** hành động. run, eat.
+- **Tính từ (adj):** tả danh từ, đứng trước danh từ hoặc sau to be. a big house, The house is big.
+- **Trạng từ (adv):** tả động từ, thường là adj + ly. run quickly.
+f S + V + O + nơi chốn + thời gian
+v I (S) play (V) football (O) in the park (nơi) every Sunday (lúc).
+n Tính từ tiếng Anh đứng trước danh từ, ngược tiếng Việt: a red car là chiếc xe đỏ.
+b Sắp xếp: English / learn / at school / I. || I learn English at school.
+## Mạo từ a, an, the
+- **a** trước âm phụ âm: a cat, a university (đọc là "ju").
+- **an** trước âm nguyên âm: an apple, an hour (h câm).
+- **the** khi cả hai người đều biết đang nói vật nào, hoặc vật chỉ có một: the sun.
+- Không dùng mạo từ khi nói chung chung với số nhiều hoặc không đếm được: I like cats. Water is important.
+v I saw a dog. The dog was very big. Lần đầu dùng a, nhắc lại dùng the.
+b Điền: She is ___ honest girl. || an, vì h trong honest không đọc.
+## Đếm được, không đếm được và lượng từ
+- **Không đếm được** không có số nhiều: water, rice, money, information, advice, furniture.
+t Đếm được số nhiều | Không đếm được | Nghĩa
+t many | much | nhiều
+t a few | a little | một ít (đủ dùng)
+t few | little | rất ít (gần như không)
+t some / a lot of | some / a lot of | một vài / nhiều
+- **Some** thường dùng trong câu khẳng định và lời mời. **Any** thường dùng trong câu phủ định và câu hỏi.
+b Điền much hoặc many: How ___ money do you have? || much
+## So sánh
+f Bằng: as + adj + as
+f Hơn, từ ngắn: adj + er + than. Từ dài: more + adj + than
+f Nhất, từ ngắn: the + adj + est. Từ dài: the most + adj
+- Bất quy tắc: good → better → the best, bad → worse → the worst, far → farther → the farthest, many/much → more → the most.
+- Từ ngắn tận cùng y đổi thành ier, iest: happy → happier. Từ như big gấp đôi phụ âm: bigger.
+f Càng... càng: The + so sánh hơn + S + V, the + so sánh hơn + S + V
+v Nam is taller than Lan. This is the most interesting book.
+n Không dùng more cùng với er: more taller là sai.
+b Viết: Hôm nay nóng hơn hôm qua. || Today is hotter than yesterday.
+## Giới từ thời gian và nơi chốn
+t Giới từ | Thời gian | Nơi chốn
+t in | tháng, năm, buổi: in May, in 2020 | bên trong, thành phố: in Hanoi
+t on | thứ, ngày: on Monday | trên mặt, tên đường: on the table
+t at | giờ, điểm: at 7 o'clock, at night | điểm cụ thể: at school
+- Hay đi kèm: good at, interested in, afraid of, famous for, different from, listen to, wait for, depend on, look at.
+b Điền: My birthday is ___ 5 June. School starts ___ September. || on, in
+= Các thì
+## Hiện tại đơn
+Dùng cho thói quen, sự thật, lịch trình.
+f S + V(s/es). Với he, she, it thì thêm s/es
+f S + do/does + not + V
+f Do/Does + S + V?
+- Dấu hiệu: always, usually, often, sometimes, never, every day.
+- Trạng từ tần suất đứng trước động từ thường, sau to be: He often plays. He is often late.
+v She goes to school at 7. She doesn't eat meat. Does she like tea?
+n Đã có does thì động từ trở về nguyên mẫu: Does she like, không phải Does she likes.
+b Chia: The Earth ___ (go) around the Sun. || goes
+## Hiện tại tiếp diễn
+Dùng cho việc đang xảy ra, hoặc kế hoạch đã chắc.
+f S + am/is/are + V-ing
+- Dấu hiệu: now, right now, at the moment, Look!, Listen!
+- Thêm ing: bỏ e câm (make → making), gấp đôi phụ âm (run → running), ie thành y (lie → lying).
+n Động từ chỉ trạng thái thường không dùng tiếp diễn: know, like, want, need, believe.
+v I am doing my homework now. We are leaving tomorrow.
+b Chia: Look! The baby ___ (sleep). || is sleeping
+## Quá khứ đơn
+Dùng cho việc đã xảy ra và chấm dứt ở một lúc xác định.
+f S + V2/V-ed
+f S + did not + V
+f Did + S + V?
+f To be: was (I, he, she, it), were (you, we, they)
+- Dấu hiệu: yesterday, last week, two days ago, in 2020.
+v I went to Da Lat last summer. Did you see him? No, I didn't.
+b Sửa lỗi: She didn't went to school. || She didn't go to school.
+## Quá khứ tiếp diễn
+Dùng cho việc đang diễn ra tại một lúc trong quá khứ, thường bị việc khác xen vào.
+f S + was/were + V-ing
+f When + quá khứ đơn, quá khứ tiếp diễn. While + quá khứ tiếp diễn
+v I was cooking when he called. (Mình đang nấu thì anh ấy gọi.)
+b Chia: While we ___ (play) football, it ___ (start) to rain. || were playing, started
+## Hiện tại hoàn thành
+Nối quá khứ với hiện tại: việc đã xảy ra mà không nói rõ lúc nào, hoặc kéo dài tới giờ.
+f S + have/has + V3/V-ed
+- Dấu hiệu: already, yet, just, ever, never, since, for, so far, recently.
+- **Since** + mốc thời gian: since 2020. **For** + khoảng thời gian: for five years.
+- **Been to** là đã đi và về. **Gone to** là đã đi, chưa về.
+v I have lived here for ten years. Have you ever eaten sushi?
+n Có mốc quá khứ rõ như yesterday thì dùng quá khứ đơn, không dùng hiện tại hoàn thành.
+b Điền since hoặc for: He has worked here ___ 2019. || since
+## Tương lai
+f Will + V: quyết định tức thì, dự đoán, lời hứa
+f Am/is/are going to + V: dự định có trước, dự đoán có dấu hiệu
+v The phone is ringing. I'll answer it. / Look at the clouds. It's going to rain.
+n Sau when, if, before, after, until dùng hiện tại đơn chứ không dùng will: I will call you when I arrive.
+b Điền: We ___ (visit) Hue next week, we've bought the tickets. || are going to visit (hoặc are visiting)
+## Động từ bất quy tắc hay gặp
+t Nguyên mẫu | V2 | V3 | Nghĩa
+t be | was/were | been | thì, là
+t become | became | become | trở thành
+t begin | began | begun | bắt đầu
+t break | broke | broken | làm vỡ
+t bring | brought | brought | mang tới
+t build | built | built | xây
+t buy | bought | bought | mua
+t catch | caught | caught | bắt
+t choose | chose | chosen | chọn
+t come | came | come | đến
+t cut | cut | cut | cắt
+t do | did | done | làm
+t drink | drank | drunk | uống
+t drive | drove | driven | lái
+t eat | ate | eaten | ăn
+t fall | fell | fallen | ngã
+t feel | felt | felt | cảm thấy
+t find | found | found | tìm thấy
+t forget | forgot | forgotten | quên
+t get | got | got/gotten | nhận
+t give | gave | given | cho
+t go | went | gone | đi
+t have | had | had | có
+t hear | heard | heard | nghe
+t know | knew | known | biết
+t learn | learnt/learned | learnt/learned | học
+t leave | left | left | rời đi
+t lose | lost | lost | mất
+t make | made | made | làm ra
+t meet | met | met | gặp
+t pay | paid | paid | trả tiền
+t put | put | put | đặt
+t read | read (đọc "red") | read (đọc "red") | đọc
+t run | ran | run | chạy
+t say | said | said | nói
+t see | saw | seen | thấy
+t sell | sold | sold | bán
+t send | sent | sent | gửi
+t sing | sang | sung | hát
+t sit | sat | sat | ngồi
+t sleep | slept | slept | ngủ
+t speak | spoke | spoken | nói
+t spend | spent | spent | tiêu, dành
+t swim | swam | swum | bơi
+t take | took | taken | lấy
+t teach | taught | taught | dạy
+t tell | told | told | kể
+t think | thought | thought | nghĩ
+t wear | wore | worn | mặc
+t win | won | won | thắng
+t write | wrote | written | viết
+b V2 và V3 của teach, write? || taught, taught. wrote, written.
+= Cấu trúc câu
+## Động từ khuyết thiếu
+f S + modal + V nguyên mẫu
+t Từ | Dùng để | Ví dụ
+t can / could | khả năng, xin phép | Could you help me?
+t may / might | có lẽ | It may rain.
+t must | bắt buộc | You must stop.
+t have to | phải (do hoàn cảnh) | I have to work.
+t should | nên | You should rest.
+n Mustn't là cấm. Don't have to là không cần. Hai cái khác hẳn nhau.
+b Điền: You ___ smoke here, it's forbidden. || mustn't
+## To V hay V-ing
+- **+ to V:** want, need, decide, hope, plan, promise, agree, refuse, learn, would like.
+- **+ V-ing:** enjoy, finish, avoid, mind, suggest, practise, keep, give up. Sau giới từ cũng dùng V-ing.
+- **+ V nguyên mẫu:** let, make, sau modal: Let me go. She made me cry.
+- **Đổi nghĩa:** stop to smoke là dừng lại để hút thuốc, stop smoking là bỏ hút. Remember to do là nhớ phải làm, remember doing là nhớ đã làm.
+b Chia: She enjoys ___ (read) and wants ___ (become) a writer. || reading, to become
+## Câu điều kiện loại 0, 1, 2
+t Loại | Khi nào | Công thức
+t 0 | luôn đúng | If + hiện tại đơn, hiện tại đơn
+t 1 | có thể xảy ra | If + hiện tại đơn, will + V
+t 2 | không có thật ở hiện tại | If + quá khứ đơn, would + V
+v 0: If you heat ice, it melts. 1: If it rains, I will stay home. 2: If I were rich, I would travel.
+- **Unless** = if not: Unless you hurry, you will be late.
+- Loại 2 dùng were cho mọi ngôi trong văn trang trọng.
+b Chia: If I ___ (have) wings, I ___ (fly). || had, would fly
+## Câu bị động
+Dùng khi muốn nhấn vào vật chịu tác động, hoặc không cần biết ai làm.
+f S + be + V3 (+ by + người làm)
+t Thì | Bị động
+t Hiện tại đơn | am/is/are + V3
+t Hiện tại tiếp diễn | am/is/are + being + V3
+t Quá khứ đơn | was/were + V3
+t Hiện tại hoàn thành | have/has + been + V3
+t Modal | modal + be + V3
+v They built this house in 1990. → This house was built in 1990.
+b Đổi sang bị động: Someone stole my bike. || My bike was stolen.
+## Câu tường thuật
+Kể lại lời người khác. Động từ tường thuật ở quá khứ thì thường lùi thì.
+- Hiện tại đơn → quá khứ đơn. Quá khứ đơn và hiện tại hoàn thành → quá khứ hoàn thành. Will → would. Can → could.
+- Now → then, today → that day, tomorrow → the next day, yesterday → the day before, here → there, this → that.
+f Kể: S + said (that) + S + V (lùi thì)
+f Câu hỏi có/không: S + asked + if/whether + S + V
+f Câu hỏi có từ hỏi: S + asked + từ hỏi + S + V
+f Mệnh lệnh: S + told + O + (not) to V
+v "I am tired," she said. → She said that she was tired.
+n Trong câu hỏi tường thuật, chủ ngữ đứng trước động từ: He asked where I lived.
+b Tường thuật: "Do you like tea?" he asked me. || He asked me if I liked tea.
+## Mệnh đề quan hệ
+Nối hai câu bằng cách thêm thông tin cho danh từ.
+t Từ | Thay cho
+t who | người (chủ ngữ, tân ngữ)
+t whom | người (tân ngữ)
+t which | vật
+t that | người hoặc vật
+t whose | sở hữu
+t where / when / why | nơi / lúc / lý do
+v The girl who is singing is my sister.
+- **Có dấu phẩy** (không xác định) là thông tin thêm, không dùng that: My father, who is 50, is a doctor.
+b Nối: This is the book. I bought it yesterday. || This is the book (which/that) I bought yesterday.
+## Câu hỏi đuôi
+f Câu khẳng định, đuôi phủ định? Câu phủ định, đuôi khẳng định?
+v You are tired, aren't you? She doesn't smoke, does she?
+- Đặc biệt: I am → aren't I. Let's → shall we. Mệnh lệnh → will you.
+- Câu có never, hardly, nobody được coi là phủ định, nên đuôi khẳng định.
+b Điền: He can swim, ___? || can't he
+## Wish và used to
+f Ước ở hiện tại: S + wish + S + quá khứ đơn (were)
+f Ước ở tương lai: S + wish + S + would/could + V
+f Đã từng: S + used to + V
+f Quen với: S + be/get used to + V-ing
+v I wish I were taller. I used to play the piano. I am used to getting up early.
+b Dịch: Ước gì mình biết lái xe. || I wish I could drive.
+## Từ nối
+t Ý | Với mệnh đề (S + V) | Với danh từ hoặc V-ing
+t Mặc dù | although, though | despite, in spite of
+t Bởi vì | because, since, as | because of, due to
+t Để | so that + S + can/could | to V, in order to V
+t Vì vậy | so; therefore; as a result |
+f So + adj + that... / such + (a/an) + adj + N + that...: quá... đến nỗi
+f Too + adj + to V: quá... không thể. Adj + enough + to V: đủ... để
+n Đã có although thì không dùng but trong cùng câu.
+b Viết lại: Although it rained, we went out. (Despite) || Despite the rain, we went out.
+## Viết đoạn văn và thư
+- **Đoạn văn:** câu chủ đề → 2 đến 3 ý, mỗi ý có giải thích hoặc ví dụ → câu kết.
+- Từ nối: First, Second, In addition, For example, However, In conclusion.
+- **Thư thân mật:** Dear Lan, → hỏi thăm → nội dung → Write soon. → Best wishes, → tên.
+v Câu chủ đề: Learning English is useful for three reasons.
+b Từ nối nào để đưa ví dụ? || For example, For instance.
+# cap3|Cấp 3|Lớp 10 đến lớp 12: ngữ pháp nâng cao, phát âm, đọc và viết
+= Thì và động từ
+## Bảng tổng hợp 12 thì
+t Thì | Công thức | Ý chính
+t Hiện tại đơn | V(s/es) | thói quen
+t Hiện tại tiếp diễn | am/is/are V-ing | đang xảy ra
+t Hiện tại hoàn thành | have/has V3 | đã xong, còn liên quan
+t Hiện tại hoàn thành tiếp diễn | have/has been V-ing | kéo dài, nhấn quá trình
+t Quá khứ đơn | V2 | đã xong, rõ lúc
+t Quá khứ tiếp diễn | was/were V-ing | đang diễn ra lúc đó
+t Quá khứ hoàn thành | had V3 | xảy ra trước một việc quá khứ
+t Quá khứ hoàn thành tiếp diễn | had been V-ing | kéo dài tới một lúc quá khứ
+t Tương lai đơn | will V | dự đoán, hứa
+t Tương lai tiếp diễn | will be V-ing | sẽ đang làm lúc đó
+t Tương lai hoàn thành | will have V3 | sẽ xong trước mốc
+t Tương lai hoàn thành tiếp diễn | will have been V-ing | sẽ kéo dài tới mốc
+v When I arrived, the train had left. (Tàu đi trước, mình tới sau.)
+v By 2030, I will have finished university.
+b Chia: By the time we got there, the film ___ (start). || had started
+## Suy đoán với modal + have + V3
+f must have V3: chắc hẳn đã
+f can't have V3: chắc chắn đã không
+f may/might have V3: có lẽ đã
+f should have V3: đáng lẽ nên (mà đã không làm)
+f needn't have V3: đáng lẽ không cần (mà đã làm)
+v The ground is wet. It must have rained.
+b Dịch: Đáng lẽ mình nên học chăm hơn. || I should have studied harder.
+## Hòa hợp chủ ngữ và động từ
+- **Số ít:** everyone, somebody, nothing, each, every + N, một khoảng tiền, thời gian, quãng đường, V-ing làm chủ ngữ, môn học (Physics), The number of.
+- **Số nhiều:** A number of, the + adj chỉ nhóm người (the rich), both.
+- A **with / as well as / together with** B: chia theo A.
+- **Either A or B, neither A nor B, not only A but also B:** chia theo B, danh từ gần động từ.
+v The number of students is rising. A number of students are absent.
+b Chọn: Neither my parents nor my brother (is/are) at home. || is, chia theo my brother.
+## Thể giả định và cấu trúc nhờ vả
+f suggest / recommend / demand / insist + that + S + V nguyên mẫu
+f It is important / necessary + that + S + V nguyên mẫu
+f It's (high) time + S + quá khứ đơn
+f Would rather + S + quá khứ đơn (muốn ai đó làm)
+f Have + người + V, get + người + to V, have/get + vật + V3
+v The doctor suggested that he stop smoking. I had my hair cut yesterday.
+b Chia: She got her brother ___ (fix) the bike. || to fix
+= Câu phức
+## Câu điều kiện loại 3 và hỗn hợp
+f Loại 3 (không có thật ở quá khứ): If + had V3, would have + V3
+f Hỗn hợp (quá khứ ảnh hưởng hiện tại): If + had V3, would + V
+f Đảo ngữ 1: Should + S + V, ... Loại 2: Were + S + to V, ... Loại 3: Had + S + V3, ...
+f Ước ở quá khứ: S + wish + S + had V3
+v If I had studied, I would have passed. If I had slept early, I wouldn't be tired now.
+b Đảo ngữ: If I had known, I would have come. || Had I known, I would have come.
+## Rút gọn mệnh đề
+f Chủ động → V-ing: The man who is standing there → The man standing there
+f Bị động → V3: The book which was written by him → The book written by him
+f Sau the first, the last, the only, so sánh nhất → to V: the first man to walk on the Moon
+f Hai việc cùng chủ ngữ: Because he was tired, he slept → Being tired, he slept
+f Việc xảy ra trước: Having finished homework, she went out
+n Chủ ngữ của hai vế phải giống nhau mới rút gọn được.
+b Rút gọn: The house which was built in 1900 is still beautiful. || The house built in 1900 is still beautiful.
+## Bị động nâng cao
+f People say that he is rich → It is said that he is rich → He is said to be rich
+f Nếu việc xảy ra trước: He is said to have been rich
+f Need + V-ing = need to be V3: The car needs washing
+v They believe that she left. → She is believed to have left.
+b Đổi: People think that he works hard. (He...) || He is thought to work hard.
+## Đảo ngữ và câu nhấn mạnh
+f Never / Rarely / Hardly + trợ động từ + S + V
+f Not only + trợ động từ + S + V, but + S + also + V
+f Hardly had + S + V3 + when... = No sooner had + S + V3 + than...: vừa mới... thì
+f Only when / Only after ... + trợ động từ + S + V (đảo ở vế sau)
+f So + adj + be + S + that...
+f Câu chẻ: It is/was + phần nhấn mạnh + that/who + ...
+v Never have I seen such a big fish. It was Nam who broke the window.
+b Đảo ngữ: I had hardly sat down when the phone rang. || Hardly had I sat down when the phone rang.
+## Mệnh đề danh từ
+Cả một mệnh đề đóng vai danh từ, bắt đầu bằng that, what, why, how, whether...
+f Mệnh đề làm chủ ngữ thì động từ chia số ít
+v What he said is true. I don't know where she lives.
+n Trong mệnh đề danh từ không đảo trợ động từ: I don't know where does she live là sai.
+b Dịch: Mình không biết anh ấy tên gì. || I don't know what his name is.
+= Từ và phát âm
+## Cấu tạo từ
+t Loại | Đuôi hay gặp | Ví dụ
+t Danh từ | -tion, -ment, -ness, -ity, -ance, -er, -or, -ist | education, happiness, teacher
+t Tính từ | -ful, -less, -ous, -al, -ive, -able, -y | careful, dangerous, active
+t Động từ | -ise/-ize, -en, -ify | modernise, widen, simplify
+t Trạng từ | -ly | quickly
+- **Tiền tố phủ định:** un- (unhappy), in- (incorrect), im- (impossible), il- (illegal), ir- (irregular), dis- (dislike).
+- Sau to be là adj, trước danh từ là adj, sau a/the là N, tả động từ là adv.
+n Hard là chăm, cứng. Hardly là hầu như không. Late là trễ. Lately là gần đây.
+b Điền dạng đúng: She sang ___ (beautiful). || beautifully
+## Cách đọc đuôi -s và -ed
+t Đuôi | Đọc | Khi âm cuối là
+t -s/-es | /s/ | /p, t, k, f, θ/: stops, books
+t -s/-es | /ɪz/ | /s, z, ʃ, tʃ, ʒ, dʒ/: watches, boxes
+t -s/-es | /z/ | còn lại: plays, dogs
+t -ed | /ɪd/ | /t, d/: wanted, needed
+t -ed | /t/ | /p, k, f, s, ʃ, tʃ, θ/: stopped, watched
+t -ed | /d/ | còn lại: played, cleaned
+n Tính từ như naked, wicked, sacred đọc /ɪd/.
+b Đuôi -ed trong laughed đọc là gì? || /t/, vì gh đọc là /f/.
+## Trọng âm
+- Danh từ và tính từ 2 âm tiết: thường nhấn âm 1. TEAcher, HAPpy.
+- Động từ 2 âm tiết: thường nhấn âm 2. reLAX, beGIN.
+- Đuôi **-tion, -sion, -ic, -ity, -ical, -ian**: nhấn âm ngay trước đuôi. eduCAtion, ecoNOmic, aBIlity.
+- Đuôi **-ee, -eer, -ese, -ette**: nhấn chính đuôi đó. JapaNESE, engiNEER.
+- Đuôi **-ate, -y** ở từ 3 âm tiết trở lên: thường nhấn âm thứ 3 từ cuối lên. comMUnicate, phoTOgraphy.
+n Đây là quy tắc hay gặp, vẫn có ngoại lệ: HOtel sai, hoTEL mới đúng.
+b Trọng âm của information? || inforMAtion, âm thứ 3.
+## Cụm động từ và cụm cố định
+t Cụm | Nghĩa | Cụm | Nghĩa
+t give up | từ bỏ | make a decision | ra quyết định
+t look after | chăm sóc | make a mistake | mắc lỗi
+t look for | tìm kiếm | do homework | làm bài tập
+t look forward to + V-ing | mong chờ | do harm to | gây hại
+t put off | hoãn | take part in | tham gia
+t turn down | từ chối, vặn nhỏ | take care of | chăm sóc
+t run out of | hết | have an effect on | ảnh hưởng tới
+t get on with | hòa hợp | pay attention to | chú ý tới
+t set up | thành lập | keep in touch with | giữ liên lạc
+t carry out | tiến hành | catch up with | đuổi kịp
+t bring up | nuôi lớn, nêu ra | come up with | nghĩ ra
+t take after | giống (người nhà) | break down | hỏng máy
+b Điền: We have run ___ milk. || out of
+= Kỹ năng
+## Đọc hiểu
+- **Ý chính:** đọc câu đầu, câu cuối mỗi đoạn. Đáp án sai thường quá rộng hoặc chỉ nói một chi tiết.
+- **Chi tiết:** gạch từ khóa trong câu hỏi, dò trong bài. Bài thường dùng từ đồng nghĩa thay từ khóa.
+- **Từ quy chiếu** (it, they, this): nhìn câu ngay trước.
+- **Đoán nghĩa từ:** nhìn ví dụ, từ trái nghĩa và cấu tạo từ quanh nó.
+- **Điền từ:** xem chỗ trống cần loại từ nào trước, rồi mới xét nghĩa.
+b Câu hỏi "The word they refers to..." cần làm gì? || Tìm danh từ số nhiều ở ngay phía trước rồi thay thử vào câu.
+## Viết luận
+- **Mở bài:** nêu đề tài, nêu ý kiến của mình.
+- **Thân bài:** hai đoạn, mỗi đoạn một ý, có giải thích và ví dụ.
+- **Kết bài:** nhắc lại ý kiến bằng lời khác.
+t Mục đích | Cụm hay dùng
+t Nêu ý kiến | In my opinion, I strongly believe that
+t Thêm ý | Furthermore, Moreover
+t Tương phản | However, On the other hand
+t Nguyên nhân, kết quả | As a result, Consequently
+t Kết luận | In conclusion, To sum up
+v Mở bài: Many people think that students should wear uniforms. I agree with this idea for two main reasons.
+b Viết lại cho trang trọng: I think phones are bad. || In my opinion, mobile phones can have harmful effects on students.

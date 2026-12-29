@@ -1,0 +1,260 @@
+# cap1|Cấp 1|Lớp 4, lớp 5: khoa học quanh ta
+= Vật lí quanh ta
+## Nước, không khí và nhiệt
+- Nước có ba **thể**: rắn (đá), lỏng, khí (hơi nước). Nước đá tan ở 0°C, nước sôi ở 100°C (ở mức mặt biển).
+- **Vòng tuần hoàn nước:** nước bay hơi, lên cao lạnh lại thành mây, rơi xuống thành mưa.
+- **Không khí** không màu, không mùi, có thể nén lại. Gió là không khí chuyển động.
+- **Nhiệt** truyền từ vật nóng sang vật lạnh. Kim loại dẫn nhiệt tốt. Gỗ, nhựa, len dẫn nhiệt kém.
+b Vì sao cán nồi hay làm bằng nhựa hoặc gỗ? || Vì chúng dẫn nhiệt kém nên cầm không bị bỏng.
+## Ánh sáng, âm thanh, điện và nam châm
+- Ánh sáng truyền theo đường thẳng. Vật chắn sáng tạo ra **bóng**.
+- **Âm thanh** do vật rung động tạo ra, truyền được qua khí, lỏng, rắn.
+- **Nam châm** hút sắt. Hai cực khác tên hút nhau, cùng tên đẩy nhau.
+- Mạch điện phải **kín** thì đèn mới sáng. Kim loại dẫn điện, nhựa và cao su cách điện.
+n Không chạm vào ổ điện, dây hở, và không cắm điện khi tay ướt.
+b Mặt trời ở phía đông thì bóng cây ngả về phía nào? || Phía tây.
+# cap2|Cấp 2|Lớp 6 đến lớp 9: lực, áp suất, ánh sáng, điện
+= Cơ học
+## Đo lường
+- Chiều dài đo bằng mét (m), khối lượng bằng kilôgam (kg), thời gian bằng giây (s), nhiệt độ bằng °C hoặc kelvin (K).
+f $T(K) = t(^\circ C) + 273$
+- **Giới hạn đo** là số lớn nhất trên dụng cụ. **Độ chia nhỏ nhất** là khoảng cách giữa hai vạch liền nhau.
+- Đo nhiều lần rồi lấy trung bình để giảm sai số.
+b 27°C bằng bao nhiêu kelvin? || 300 K.
+## Tốc độ
+f $v = \frac{s}{t}$
+f 1 m/s = 3,6 km/h
+- Trên đồ thị quãng đường theo thời gian, đường càng dốc thì đi càng nhanh, đường nằm ngang là đứng yên.
+v Chạy 100 m trong 20 s: v = 5 m/s = 18 km/h.
+b Đổi 72 km/h ra m/s. || 72 : 3,6 = 20 m/s.
+## Lực, trọng lực và ma sát
+**Lực** là tác dụng đẩy hoặc kéo, làm vật đổi chuyển động hoặc biến dạng. Đơn vị là niutơn (N).
+f Trọng lượng: $P = 10m$ (m tính bằng kg, gần mặt đất)
+- **Khối lượng** không đổi ở mọi nơi. **Trọng lượng** là lực hút của Trái Đất, lên Mặt Trăng chỉ còn khoảng 1/6.
+- **Ma sát** cản chuyển động. Có ma sát trượt, lăn, nghỉ. Ma sát có lợi khi đi bộ và phanh xe, có hại khi làm mòn máy.
+- Độ giãn của lò xo tỉ lệ thuận với khối lượng vật treo.
+b Bao gạo 5 kg có trọng lượng bao nhiêu? || 50 N.
+## Khối lượng riêng
+f $D = \frac{m}{V}$ (kg/m³ hoặc g/cm³)
+- Nước: 1000 kg/m³ = 1 g/cm³. Sắt khoảng 7800 kg/m³. Dầu ăn nhẹ hơn nước nên nổi.
+b Khối gỗ 600 g, thể tích 750 cm³. Khối lượng riêng và có nổi không? || 0,8 g/cm³, nhỏ hơn 1 nên nổi trong nước.
+## Áp suất và lực đẩy Archimedes
+f Áp suất: $p = \frac{F}{S}$ (Pa = N/m²)
+f Áp suất chất lỏng: $p = d \cdot h$ (d là trọng lượng riêng, h là độ sâu)
+f Lực đẩy Archimedes: $F_A = d \cdot V$ (V là phần thể tích chìm)
+- Diện tích ép nhỏ thì áp suất lớn. Vì vậy dao phải mài mỏng.
+- Áp suất khí quyển khoảng 101 300 Pa, lên cao thì giảm.
+- Vật **nổi** khi trọng lượng riêng của vật nhỏ hơn của chất lỏng.
+v Vật 0,002 m³ chìm trong nước (d = 10 000 N/m³) bị đẩy lên 20 N.
+b Đáy hồ sâu 3 m chịu áp suất nước bao nhiêu? || 10 000 · 3 = 30 000 Pa.
+## Moment lực và đòn bẩy
+s donbay
+f Moment: $M = F \cdot d$ (d là khoảng cách từ trục quay đến giá của lực)
+f Đòn bẩy cân bằng: $F_1 d_1 = F_2 d_2$
+- Cánh tay đòn càng dài thì càng đỡ tốn lực, nhưng phải đi quãng dài hơn.
+b Em nặng 200 N ngồi cách trục 3 m. Bạn nặng 300 N phải ngồi cách bao nhiêu để cân bằng? || 600 : 300 = 2 m.
+## Công, công suất và năng lượng
+f Công: $A = F \cdot s$ (J), lực cùng hướng chuyển động
+f Công suất: $\mathscr{P} = \frac{A}{t}$ (W)
+f Động năng: $W_đ = \frac12 mv^2$
+f Thế năng: $W_t = P \cdot h$
+- **Bảo toàn năng lượng:** năng lượng không tự sinh ra hay mất đi, chỉ đổi dạng.
+f Hiệu suất: $H = \frac{\text{có ích}}{\text{toàn phần}} \cdot 100\%$
+b Kéo vật 100 N lên cao 5 m trong 10 s. Công và công suất? || 500 J và 50 W.
+= Âm, ánh sáng, nhiệt
+## Âm thanh
+- **Tần số** là số dao động trong 1 giây (Hz). Tần số lớn thì âm cao (bổng). **Biên độ** lớn thì âm to.
+- Tai người nghe được khoảng 20 Hz đến 20 000 Hz. Dưới là hạ âm, trên là siêu âm.
+- Tốc độ âm: khí khoảng 340 m/s, nước khoảng 1500 m/s, thép khoảng 5000 đến 6000 m/s. Âm không truyền trong chân không.
+b Thấy chớp 3 giây sau mới nghe sấm. Sét cách bao xa? || Khoảng 340 · 3 = 1020 m.
+## Phản xạ và gương phẳng
+f Góc phản xạ = góc tới: $i' = i$
+- Ảnh trong **gương phẳng** là ảnh ảo, bằng vật, cách gương đúng bằng vật.
+b Đứng cách gương 2 m. Mình cách ảnh của mình bao xa? || 4 m.
+## Khúc xạ và thấu kính
+s khucxa
+f Định luật khúc xạ: $n_1\sin i = n_2\sin r$
+- Ánh sáng từ không khí vào nước thì lệch về gần pháp tuyến. Vì vậy hồ trông cạn hơn thật.
+- **Phản xạ toàn phần** xảy ra khi đi từ môi trường chiết suất lớn sang nhỏ và góc tới từ góc tới hạn trở lên: $\sin i_{th} = \frac{n_2}{n_1}$.
+- **Thấu kính hội tụ** rìa mỏng, gom sáng. **Phân kì** rìa dày, tỏa sáng.
+s thaukinh
+f $\frac1f = \frac1d + \frac{1}{d'}$, độ phóng đại $k = \frac{d'}{d}$ (về độ lớn)
+- Cận thị đeo kính phân kì. Viễn thị đeo kính hội tụ.
+- **Tán sắc:** lăng kính tách ánh sáng trắng thành dải màu từ đỏ đến tím.
+b Vật cách thấu kính hội tụ f = 10 cm một đoạn 30 cm. Ảnh ở đâu? || $\frac{1}{d'} = \frac{1}{10} - \frac{1}{30}$, nên d' = 15 cm, ảnh thật.
+## Truyền nhiệt
+- **Dẫn nhiệt:** qua vật rắn. **Đối lưu:** theo dòng khí hoặc lỏng. **Bức xạ:** bằng tia nhiệt, qua được chân không.
+f Nhiệt lượng: $Q = mc\Delta t$ (nước có c = 4200 J/(kg·K))
+f Cân bằng nhiệt: $Q_{tỏa} = Q_{thu}$
+- Vật nở ra khi nóng, co lại khi lạnh. Đường ray phải chừa khe hở.
+b Đun 2 kg nước từ 20°C lên 100°C cần bao nhiêu nhiệt? || 2 · 4200 · 80 = 672 000 J.
+= Điện và từ
+## Điện tích và dòng điện
+- Hai loại điện tích: cùng dấu đẩy nhau, trái dấu hút nhau. Cọ xát làm vật nhiễm điện.
+- **Dòng điện** là dòng điện tích dịch chuyển có hướng. Quy ước chiều từ cực dương qua dây dẫn tới cực âm.
+- **Cường độ** I đo bằng ampe kế (A), mắc nối tiếp. **Hiệu điện thế** U đo bằng vôn kế (V), mắc song song.
+b Muốn đo dòng qua bóng đèn thì mắc ampe kế thế nào? || Nối tiếp với bóng đèn.
+## Định luật Ohm và đoạn mạch
+s macdien
+f $I = \frac{U}{R}$
+f Điện trở dây: $R = \rho\frac{\ell}{S}$
+t Mạch | Dòng điện | Hiệu điện thế | Điện trở
+t Nối tiếp | $I = I_1 = I_2$ | $U = U_1 + U_2$ | $R = R_1 + R_2$
+t Song song | $I = I_1 + I_2$ | $U = U_1 = U_2$ | $\frac1R = \frac{1}{R_1} + \frac{1}{R_2}$
+v 6 Ω và 3 Ω mắc song song: R = 6 · 3 : 9 = 2 Ω.
+b Hai điện trở 4 Ω và 8 Ω nối tiếp vào nguồn 12 V. Tính I. || 12 : 12 = 1 A.
+## Công suất và điện năng
+f $\mathscr{P} = UI = I^2R = \frac{U^2}{R}$
+f Điện năng: $W = \mathscr{P}t$, 1 kWh = 3 600 000 J (một "số" điện)
+f Joule–Lenz: $Q = I^2Rt$
+v Quạt 50 W chạy 10 giờ tốn 500 Wh = 0,5 số điện.
+b Máy lạnh 1000 W chạy 8 giờ mỗi ngày. 30 ngày tốn bao nhiêu số? || 1 · 8 · 30 = 240 số.
+## Từ trường và cảm ứng điện từ
+- Quanh nam châm và dòng điện có **từ trường**. Đường sức đi ra từ cực Bắc, vào cực Nam.
+- **Nam châm điện:** cuộn dây có lõi sắt, có dòng điện thì hút sắt.
+- **Cảm ứng điện từ:** số đường sức từ qua cuộn dây kín thay đổi thì sinh ra dòng điện. Máy phát điện làm theo cách này.
+b Đặt nam châm đứng yên trong cuộn dây có ra điện không? || Không. Phải có sự thay đổi từ trường qua cuộn dây.
+## Nguồn năng lượng
+- **Hóa thạch** (than, dầu, khí): sẽ cạn, thải khí $\ce{CO2}$.
+- **Tái tạo:** mặt trời, gió, nước, địa nhiệt, sinh khối.
+- **Tiết kiệm:** dùng đèn LED, tắt khi không dùng.
+b Thủy điện biến năng lượng nào thành điện? || Thế năng của nước thành động năng, rồi thành điện năng.
+# cap3|Cấp 3|Lớp 10 đến lớp 12: chuyển động, sóng, điện từ, khí, hạt nhân
+= Cơ học
+## Chuyển động thẳng
+**Độ dịch chuyển** là vectơ từ điểm đầu đến điểm cuối, khác với quãng đường đi được.
+f Vận tốc: $v = \frac{\Delta d}{\Delta t}$, gia tốc: $a = \frac{\Delta v}{\Delta t}$
+f Biến đổi đều: $v = v_0 + at$
+f $d = v_0t + \frac12at^2$
+f $v^2 - v_0^2 = 2ad$
+- Nhanh dần khi a và v cùng dấu. Chậm dần khi trái dấu.
+- Đồ thị v theo t: độ dốc là gia tốc, diện tích dưới đồ thị là độ dịch chuyển.
+b Xe đang chạy 20 m/s, phanh với a = −4 m/s². Đi thêm bao xa thì dừng? || $400 = 2 \cdot 4 \cdot d$, d = 50 m.
+## Rơi tự do và ném
+Rơi tự do là rơi chỉ chịu trọng lực, với $g \approx$ 9,8 m/s².
+f $v = gt$, $h = \frac12gt^2$, $v = \sqrt{2gh}$
+f Ném ngang: $t = \sqrt{\frac{2h}{g}}$, tầm xa $L = v_0t$
+f Ném xiên góc α: $H = \frac{v_0^2\sin^2\alpha}{2g}$, $L = \frac{v_0^2\sin 2\alpha}{g}$
+n Bỏ qua sức cản không khí thì vật nặng và vật nhẹ rơi nhanh như nhau.
+b Thả vật từ độ cao 45 m, g = 10 m/s². Bao lâu chạm đất? || $t = \sqrt{9} = 3$ s.
+## Ba định luật Newton
+- **Định luật 1:** hợp lực bằng 0 thì vật đứng yên hoặc chuyển động thẳng đều. Tính chất này gọi là quán tính.
+f Định luật 2: $\vec a = \frac{\vec F}{m}$
+f Định luật 3: $\vec F_{AB} = -\vec F_{BA}$
+n Lực và phản lực đặt lên hai vật khác nhau, nên không triệt tiêu nhau.
+b Lực 10 N tác dụng vào vật 2 kg. Gia tốc? || 5 m/s².
+## Các lực hay gặp
+s lucnghieng
+f Trọng lực: $P = mg$
+f Ma sát trượt: $F_{ms} = \mu N$
+f Hooke: $F = k|\Delta\ell|$
+f Trên mặt nghiêng: $P_x = mg\sin\alpha$, $N = mg\cos\alpha$
+- **Giải bài lực:** vẽ mọi lực, chọn trục, viết $\sum \vec F = m\vec a$, chiếu lên trục, giải.
+b Vật 1 kg trượt không ma sát trên dốc 30°, g = 10. Gia tốc? || $g\sin 30^\circ = 5$ m/s².
+## Công, năng lượng, công suất
+f $A = Fs\cos\alpha$
+f $W_đ = \frac12mv^2$, $W_t = mgh$, thế năng lò xo $\frac12k(\Delta\ell)^2$
+f Định lý động năng: $A = W_{đ2} - W_{đ1}$
+f Cơ năng bảo toàn (chỉ có trọng lực, lực đàn hồi sinh công): $W_đ + W_t$ = không đổi
+f Công suất: $\mathscr{P} = \frac{A}{t} = Fv$ (lực cùng hướng v)
+b Vật rơi từ 20 m, g = 10. Vận tốc lúc chạm đất? || $\sqrt{2 \cdot 10 \cdot 20} = 20$ m/s.
+## Động lượng và va chạm
+f $\vec p = m\vec v$, $\vec F\Delta t = \Delta\vec p$
+f Hệ kín: $m_1\vec v_1 + m_2\vec v_2 = m_1\vec v_1' + m_2\vec v_2'$
+- **Đàn hồi:** động năng được giữ nguyên. **Mềm:** hai vật dính nhau, mất bớt động năng.
+b Xe 2 kg chạy 3 m/s dính vào xe 1 kg đứng yên. Vận tốc sau đó? || 6 : 3 = 2 m/s.
+## Chuyển động tròn đều
+f $\omega = \frac{2\pi}{T} = 2\pi f$, $v = \omega r$
+f $a_{ht} = \frac{v^2}{r} = \omega^2r$, $F_{ht} = m\frac{v^2}{r}$
+n Tốc độ không đổi nhưng hướng luôn đổi, nên vẫn có gia tốc, hướng vào tâm.
+b Xe 1000 kg qua khúc cua bán kính 50 m với 10 m/s. Lực hướng tâm? || 1000 · 100 : 50 = 2000 N.
+= Dao động và sóng
+## Dao động điều hòa
+f $x = A\cos(\omega t + \varphi)$
+f $v = -\omega A\sin(\omega t + \varphi)$, $a = -\omega^2x$
+f $v_{max} = \omega A$, $a_{max} = \omega^2A$
+f $A^2 = x^2 + \frac{v^2}{\omega^2}$
+f Lò xo: $T = 2\pi\sqrt{\frac mk}$, con lắc đơn (góc nhỏ): $T = 2\pi\sqrt{\frac{\ell}{g}}$
+f Cơ năng lò xo: $W = \frac12kA^2$
+- Tại vị trí cân bằng tốc độ lớn nhất, tại biên tốc độ bằng 0.
+- **Cộng hưởng:** tần số ngoại lực bằng tần số riêng thì biên độ lớn nhất.
+b m = 0,1 kg, k = 40 N/m. Tính ω. || $\sqrt{400} = 20$ rad/s.
+## Sóng, giao thoa, sóng dừng
+s song
+f $\lambda = vT = \frac vf$
+- **Sóng ngang:** dao động vuông góc phương truyền. **Sóng dọc:** dao động dọc phương truyền, như âm thanh.
+f Giao thoa hai nguồn cùng pha: cực đại $d_2 - d_1 = k\lambda$, cực tiểu $d_2 - d_1 = (k + \frac12)\lambda$
+f Khoảng vân (Young): $i = \frac{\lambda D}{a}$
+f Sóng dừng, hai đầu cố định: $\ell = n\frac\lambda2$. Một đầu tự do: $\ell = (2n+1)\frac\lambda4$
+b Dây 1 m hai đầu cố định có 4 bó sóng. Bước sóng? || $1 = 4 \cdot \frac\lambda2$, λ = 0,5 m.
+## Sóng điện từ
+Sóng điện từ là sóng ngang, truyền được trong chân không với $c = 3 \cdot 10^8$ m/s.
+- Bước sóng từ dài đến ngắn: vô tuyến, vi sóng, hồng ngoại, ánh sáng nhìn thấy (khoảng 380 đến 760 nm), tử ngoại, tia X, tia gamma.
+- Tử ngoại diệt khuẩn nhưng hại da. Tia X chụp xương. Hồng ngoại dùng trong điều khiển và sưởi.
+b Sóng 100 MHz có bước sóng bao nhiêu? || $3 \cdot 10^8 : 10^8 = 3$ m.
+= Điện và từ
+## Điện trường
+f Coulomb: $F = k\frac{|q_1q_2|}{\varepsilon r^2}$, $k = 9 \cdot 10^9$
+f $\vec E = \frac{\vec F}{q}$, điện tích điểm: $E = k\frac{|Q|}{\varepsilon r^2}$
+f $A = qEd$, $U = \frac Aq$, điện trường đều: $U = Ed$
+f Tụ điện: $C = \frac QU$, $W = \frac12CU^2$
+f Tụ song song: $C = C_1 + C_2$. Nối tiếp: $\frac1C = \frac{1}{C_1} + \frac{1}{C_2}$
+n Tụ ghép ngược với điện trở: song song thì cộng, nối tiếp thì cộng nghịch đảo.
+b Khoảng cách hai điện tích tăng gấp đôi thì lực thay đổi sao? || Giảm 4 lần.
+## Dòng điện không đổi
+f $I = \frac{\Delta q}{\Delta t} = nSve$
+f Toàn mạch: $I = \frac{\mathscr{E}}{R + r}$, $U = \mathscr{E} - Ir$
+f Hiệu suất nguồn: $H = \frac{U}{\mathscr{E}} = \frac{R}{R + r}$
+b Nguồn 12 V, r = 1 Ω, R = 5 Ω. Tính I và U. || I = 2 A, U = 10 V.
+## Từ trường và lực từ
+f Lực từ lên dây: $F = BI\ell\sin\theta$
+- **Quy tắc bàn tay trái:** từ trường xuyên vào lòng bàn tay, bốn ngón chỉ chiều dòng điện, ngón cái chỉ chiều lực.
+f Điện tích bay vuông góc B: $F = |q|vB$, $r = \frac{mv}{|q|B}$
+b Dây 0,2 m có dòng 5 A vuông góc từ trường 0,1 T. Lực từ? || 0,1 · 5 · 0,2 = 0,1 N.
+## Cảm ứng điện từ và điện xoay chiều
+f Từ thông: $\Phi = NBS\cos\alpha$
+f Faraday: $|e| = \left|\frac{\Delta\Phi}{\Delta t}\right|$
+- **Lenz:** dòng cảm ứng có chiều chống lại sự thay đổi đã sinh ra nó.
+f $i = I_0\cos(\omega t + \varphi)$, giá trị hiệu dụng $I = \frac{I_0}{\sqrt2}$, $U = \frac{U_0}{\sqrt2}$
+f Máy biến áp lí tưởng: $\frac{U_1}{U_2} = \frac{N_1}{N_2} = \frac{I_2}{I_1}$
+f Hao phí đường dây: $\Delta\mathscr{P} = \frac{\mathscr{P}^2R}{U^2\cos^2\varphi}$
+n Tăng U lên 10 lần thì hao phí giảm 100 lần. Vì vậy tải điện đi xa phải dùng cao thế.
+b Biến áp 220 V có 1000 vòng, muốn ra 11 V thì cuộn thứ cấp mấy vòng? || 50 vòng.
+= Nhiệt và khí
+## Nội năng và chuyển thể
+f Định luật 1 nhiệt động lực học: $\Delta U = A + Q$
+- A > 0: vật nhận công. Q > 0: vật nhận nhiệt.
+f Nung nóng: $Q = mc\Delta T$. Nóng chảy: $Q = \lambda m$. Hóa hơi: $Q = Lm$
+n Khi đang nóng chảy hoặc sôi, nhiệt độ chất kết tinh giữ nguyên dù vẫn nhận nhiệt.
+b Khí nhận 100 J nhiệt và sinh công 40 J. ΔU? || 100 − 40 = 60 J.
+## Khí lí tưởng
+f Boyle (T không đổi): $p_1V_1 = p_2V_2$
+f Charles (p không đổi): $\frac{V_1}{T_1} = \frac{V_2}{T_2}$
+f V không đổi: $\frac{p_1}{T_1} = \frac{p_2}{T_2}$
+f Clapeyron: $pV = nRT$, R = 8,31 J/(mol·K)
+f Động năng trung bình phân tử: $\overline{W_đ} = \frac32kT$, $k = 1{,}38 \cdot 10^{-23}$ J/K
+n Nhiệt độ phải đổi sang kelvin.
+b Khí 2 lít ở 1 atm nén còn 0,5 lít, nhiệt độ không đổi. Áp suất? || 4 atm.
+= Vật lí hiện đại
+## Hạt nhân
+Hạt nhân $^A_ZX$ có Z proton và N = A − Z neutron.
+f $E = mc^2$
+f Độ hụt khối: $\Delta m = Zm_p + (A - Z)m_n - m_X$
+f Năng lượng liên kết: $W_{lk} = \Delta m c^2$, 1 amu·c² ≈ 931,5 MeV
+- Năng lượng liên kết **riêng** $\frac{W_{lk}}{A}$ càng lớn thì hạt nhân càng bền.
+- **Phân hạch:** hạt nặng vỡ ra. **Nhiệt hạch:** hạt nhẹ hợp lại, xảy ra trong Mặt Trời.
+- Phản ứng hạt nhân bảo toàn A, Z, động lượng và năng lượng toàn phần.
+b $^{238}_{92}U$ có mấy proton, mấy neutron? || 92 proton, 146 neutron.
+## Phóng xạ
+- **α** là $^4_2He$, đâm xuyên yếu, giấy chặn được. **β** là electron hoặc positron. **γ** là sóng điện từ, đâm xuyên rất mạnh.
+f $N = N_0 \cdot 2^{-\frac{t}{T}} = N_0e^{-\lambda t}$, $\lambda = \frac{\ln 2}{T}$
+f Độ phóng xạ: $H = \lambda N$ (Bq)
+v Sau 3 chu kì bán rã còn $\frac18$ số hạt.
+b T = 8 ngày, ban đầu 100 g. Sau 24 ngày còn bao nhiêu? || 12,5 g.
+## Lượng tử ánh sáng (mở rộng)
+f Năng lượng photon: $\varepsilon = hf = \frac{hc}{\lambda}$, $h = 6{,}625 \cdot 10^{-34}$ J·s
+f Điều kiện quang điện: $\lambda \le \lambda_0 = \frac{hc}{A}$
+f Einstein: $hf = A + \frac12mv_{max}^2$
+f Nguyên tử hydro: $E_n = -\frac{13{,}6}{n^2}$ eV, $hf = E_{cao} - E_{thấp}$
+- Ánh sáng vừa có tính sóng (giao thoa), vừa có tính hạt (quang điện).
+b Kim loại có λ₀ = 0,5 μm. Chiếu ánh sáng 0,6 μm có bật electron không? || Không, vì 0,6 > 0,5.

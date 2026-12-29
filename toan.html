@@ -1,0 +1,906 @@
+<!DOCTYPE html>
+<html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Toán 3 cấp</title><meta name="description" content="Toán từ lớp 1 đến lớp 12: Con số, chữ x, hình học, lượng giác, đạo hàm, tích phân">
+<link rel="icon" href="icon.png"><link rel="stylesheet" href="vendor/katex/katex.min.css"><link rel="stylesheet" href="css/style.css">
+</head><body class="toan"><main>
+<nav class="mon"><a href="index.html">Khoa học</a><a href="toan.html" aria-current=page>Toán</a><a href="anh.html">Tiếng Anh</a><a href="li.html">Vật lí</a><a href="hoa.html">Hóa học</a><a href="sinh.html">Sinh học</a></nav>
+<h1>Toán</h1>
+<p>61 bài. Bấm vào tên bài để mở, bấm lần nữa để thu gọn.</p>
+<nav><a href="#cap1">Cấp 1 (12 bài)</a><a href="#cap2">Cấp 2 (26 bài)</a><a href="#cap3">Cấp 3 (23 bài)</a></nav>
+<div class="nut"><button id="mo" type="button">Mở hết các bài</button><button id="dong" type="button">Thu gọn hết</button></div>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><marker id="m" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10Z"/></marker></defs></svg>
+<details class="cap" id="cap1" open><summary><h2>Cấp 1</h2><span>Lớp 1 đến lớp 5: con số, bốn phép tính, phân số, đo đạc</span></summary>
+<h3>Số và phép tính</h3>
+<details class="bai" id="bai-1"><summary><h4>Bài 1. Số và hàng</h4></summary><div class="nd">
+<p>Ta chỉ có mười <b>chữ số</b>: 0, 1, 2, ..., 9. Mọi số đều ghép từ chúng. Chữ số đứng ở đâu thì có giá trị theo chỗ đó.</p>
+<p class="vd"><i>Ví dụ</i> 352 = 3 trăm + 5 chục + 2 đơn vị = 300 + 50 + 2.</p>
+<ul>
+<li>Các hàng từ phải sang trái: đơn vị, chục, trăm, nghìn, chục nghìn, trăm nghìn, triệu. Mỗi hàng gấp 10 lần hàng bên phải nó.</li>
+<li><b>So sánh:</b> số nào nhiều chữ số hơn thì lớn hơn. Bằng nhau thì so từng hàng từ trái sang.</li>
+<li><b>Số chẵn</b> tận cùng là 0, 2, 4, 6, 8. <b>Số lẻ</b> tận cùng là 1, 3, 5, 7, 9.</li>
+<li><b>Làm tròn:</b> nhìn chữ số ngay bên phải hàng cần làm tròn. Từ 5 trở lên thì tăng 1, dưới 5 thì giữ nguyên.</li>
+</ul>
+<div class="bt"><i>Bài tập</i> Làm tròn 3 472 đến hàng trăm.<details><summary>Xem đáp án</summary><p>3 500, vì chữ số hàng chục là 7.</p></details></div>
+</div></details>
+<details class="bai" id="bai-2"><summary><h4>Bài 2. Cộng và trừ</h4></summary><div class="nd">
+<p><b>Cộng</b> là gộp lại, <b>trừ</b> là bớt đi. Trừ làm ngược lại phép cộng.</p>
+<ul>
+<li>Đặt tính: viết thẳng hàng rồi tính từ phải sang trái.</li>
+<li><b>Nhớ khi cộng:</b> 8 + 7 = 15, viết 5 nhớ 1 sang hàng bên trái.</li>
+<li><b>Mượn khi trừ:</b> 2 không trừ được 7 thì mượn 1 chục thành 12 − 7 = 5, rồi trả 1 ở hàng bên trái.</li>
+</ul>
+<div class="ct"><i>Công thức</i>
+<div class="scroll">$a + b = b + a$</div>
+<div class="scroll">$(a + b) + c = a + (b + c)$</div>
+</div>
+<p class="vd"><i>Ví dụ</i> 48 + 27: lấy 8 + 7 = 15 viết 5 nhớ 1; 4 + 2 + 1 = 7. Kết quả 75.</p>
+<p class="vd"><i>Ví dụ</i> 52 − 27: lấy 12 − 7 = 5; 5 − 2 − 1 = 2. Kết quả 25.</p>
+<div class="bt"><i>Bài tập</i> Tính 63 − 38.<details><summary>Xem đáp án</summary><p>25.</p></details></div>
+</div></details>
+<details class="bai" id="bai-3"><summary><h4>Bài 3. Nhân và chia</h4></summary><div class="nd">
+<p><b>Nhân</b> là cộng lặp lại: 4 × 3 = 3 + 3 + 3 + 3 = 12. <b>Chia</b> là tách thành các phần bằng nhau: 12 : 4 = 3.</p>
+<p>Bảng nhân: dóng hàng với cột.</p><table class="nhan"><tr><th>1</th><th>2</th><th>3</th><th>4</th><th>5</th><th>6</th><th>7</th><th>8</th><th>9</th></tr>
+<tr><th>2</th><td>4</td><td>6</td><td>8</td><td>10</td><td>12</td><td>14</td><td>16</td><td>18</td></tr>
+<tr><th>3</th><td>6</td><td>9</td><td>12</td><td>15</td><td>18</td><td>21</td><td>24</td><td>27</td></tr>
+<tr><th>4</th><td>8</td><td>12</td><td>16</td><td>20</td><td>24</td><td>28</td><td>32</td><td>36</td></tr>
+<tr><th>5</th><td>10</td><td>15</td><td>20</td><td>25</td><td>30</td><td>35</td><td>40</td><td>45</td></tr>
+<tr><th>6</th><td>12</td><td>18</td><td>24</td><td>30</td><td>36</td><td>42</td><td>48</td><td>54</td></tr>
+<tr><th>7</th><td>14</td><td>21</td><td>28</td><td>35</td><td>42</td><td>49</td><td>56</td><td>63</td></tr>
+<tr><th>8</th><td>16</td><td>24</td><td>32</td><td>40</td><td>48</td><td>56</td><td>64</td><td>72</td></tr>
+<tr><th>9</th><td>18</td><td>27</td><td>36</td><td>45</td><td>54</td><td>63</td><td>72</td><td>81</td></tr></table>
+<div class="ct"><i>Công thức</i>
+<div class="scroll">$a \times b = b \times a$</div>
+<div class="scroll">$a \times (b + c) = a \times b + a \times c$</div>
+</div>
+<ul>
+<li>Chia là nhân ngược: muốn tính 56 : 7, hỏi "7 nhân mấy bằng 56?". Đáp án là 8.</li>
+<li><b>Chia có dư:</b> 17 : 5 = 3 dư 2. Số dư luôn nhỏ hơn số chia.</li>
+</ul>
+<div class="ct"><i>Công thức</i>
+<div class="scroll">Số bị chia = số chia × thương + số dư</div>
+</div>
+<p class="nho"><i>Nhớ</i> Không bao giờ chia được cho 0.</p>
+<div class="bt"><i>Bài tập</i> Có 38 cái kẹo, mỗi túi 6 cái. Được mấy túi, thừa mấy cái?<details><summary>Xem đáp án</summary><p>6 túi, thừa 2 cái.</p></details></div>
+</div></details>
+<details class="bai" id="bai-4"><summary><h4>Bài 4. Thứ tự tính</h4></summary><div class="nd">
+<ul>
+<li>Bước 1: trong ngoặc.</li>
+<li>Bước 2: nhân và chia, từ trái sang phải.</li>
+<li>Bước 3: cộng và trừ, từ trái sang phải.</li>
+</ul>
+<p class="vd"><i>Ví dụ</i> 20 − (2 + 4) × 3 = 20 − 6 × 3 = 20 − 18 = 2.</p>
+<p class="nho"><i>Nhớ</i> 2 + 4 × 3 = 14, không phải 18. Hai cái kẹo lẻ cộng bốn túi ba cái thì phải tính túi trước.</p>
+<div class="bt"><i>Bài tập</i> Tính 30 − 12 : 4 × 2.<details><summary>Xem đáp án</summary><p>30 − 3 × 2 = 30 − 6 = 24.</p></details></div>
+</div></details>
+<details class="bai" id="bai-5"><summary><h4>Bài 5. Phân số</h4></summary><div class="nd">
+<p>Cắt bánh thành 4 phần bằng nhau, lấy 3 phần, được $\frac34$. Số dưới là <b>mẫu số</b> (cắt mấy phần), số trên là <b>tử số</b> (lấy mấy phần).</p>
+<div class="ct"><i>Công thức</i>
+<div class="scroll">Bằng nhau: $\frac{a}{b} = \frac{a \times m}{b \times m}$ ($m$ khác 0)</div>
+<div class="scroll">Cùng mẫu: $\frac{a}{m} + \frac{b}{m} = \frac{a+b}{m}$</div>
+<div class="scroll">Nhân: $\frac{a}{b} \times \frac{c}{d} = \frac{a \times c}{b \times d}$</div>
+<div class="scroll">Chia: $\frac{a}{b} : \frac{c}{d} = \frac{a}{b} \times \frac{d}{c}$</div>
+</div>
+<p class="vd"><i>Ví dụ</i> Khác mẫu thì quy đồng trước: $\frac12 + \frac13 = \frac36 + \frac26 = \frac56$.</p>
+<p class="nho"><i>Nhớ</i> Không cộng mẫu với mẫu. Nếu $\frac12 + \frac12 = \frac24$ thì hai nửa cái bánh vẫn chỉ là nửa cái, vô lý.</p>
+<div class="bt"><i>Bài tập</i> Tính $\frac34 - \frac16$.<details><summary>Xem đáp án</summary><p>$\frac{9}{12} - \frac{2}{12} = \frac{7}{12}$.</p></details></div>
+</div></details>
+<details class="bai" id="bai-6"><summary><h4>Bài 6. Số thập phân</h4></summary><div class="nd">
+<p><b>Số thập phân</b> là cách viết khác của phân số có mẫu 10, 100, 1000... Ví dụ 0,7 = $\frac{7}{10}$ và 2,35 = 2 + $\frac{35}{100}$.</p>
+<ul>
+<li>Cộng trừ: đặt dấu phẩy thẳng cột.</li>
+<li>Nhân: nhân như số thường, rồi đếm tổng số chữ số sau dấu phẩy ở hai thừa số để đặt lại dấu phẩy.</li>
+<li>Chia: dời dấu phẩy của cả hai số sang phải như nhau cho số chia hết dấu phẩy.</li>
+<li>Nhân với 10, 100 thì dời phẩy sang phải 1, 2 chữ số. Chia thì dời sang trái.</li>
+</ul>
+<p class="vd"><i>Ví dụ</i> 1,2 × 0,3 = 0,36 (12 × 3 = 36, có hai chữ số sau dấu phẩy).</p>
+<p class="nho"><i>Nhớ</i> 0,5 lớn hơn 0,35, vì 0,5 = 0,50.</p>
+<div class="bt"><i>Bài tập</i> Tính 4,5 : 0,9.<details><summary>Xem đáp án</summary><p>45 : 9 = 5.</p></details></div>
+</div></details>
+<details class="bai" id="bai-7"><summary><h4>Bài 7. Tỉ số và phần trăm</h4></summary><div class="nd">
+<p><b>Phần trăm</b> là số phần trong 100 phần: 25% = $\frac{25}{100}$ = 0,25.</p>
+<div class="scroll"><table>
+<tr><th>Cần tìm</th><th>Cách tính</th><th>Ví dụ</th></tr>
+<tr><td>20% của 300</td><td>nhân</td><td>300 × 20 : 100 = 60</td></tr>
+<tr><td>15 là mấy % của 60</td><td>chia rồi nhân 100</td><td>15 : 60 × 100 = 25%</td></tr>
+<tr><td>Số có 20% là 40</td><td>chia ngược</td><td>40 : 20 × 100 = 200</td></tr>
+</table></div>
+<p class="vd"><i>Ví dụ</i> Giày 500 nghìn giảm 20%, còn trả 80%: 500 × 80 : 100 = 400 nghìn.</p>
+<div class="bt"><i>Bài tập</i> Áo 300 nghìn giảm 15%, còn bao nhiêu?<details><summary>Xem đáp án</summary><p>300 × 85 : 100 = 255 nghìn.</p></details></div>
+</div></details>
+<details class="bai" id="bai-8"><summary><h4>Bài 8. Các dạng toán đố quen thuộc</h4></summary><div class="nd">
+<div class="ct"><i>Công thức</i>
+<div class="scroll">Trung bình cộng = tổng các số : số các số</div>
+<div class="scroll">Tổng − hiệu: số lớn = (tổng + hiệu) : 2, số bé = (tổng − hiệu) : 2</div>
+<div class="scroll">Tổng − tỉ: giá trị một phần = tổng : tổng số phần</div>
+<div class="scroll">Hiệu − tỉ: giá trị một phần = hiệu : hiệu số phần</div>
+</div>
+<p class="vd"><i>Ví dụ</i> Hai số có tổng 30, hiệu 6: số lớn = 36 : 2 = 18, số bé = 24 : 2 = 12.</p>
+<p class="vd"><i>Ví dụ</i> Tổng 40, số bé bằng $\frac35$ số lớn: tổng 3 + 5 = 8 phần, mỗi phần 5. Hai số là 15 và 25.</p>
+<div class="bt"><i>Bài tập</i> Mẹ hơn con 24 tuổi, tuổi mẹ gấp 4 lần tuổi con. Con mấy tuổi?<details><summary>Xem đáp án</summary><p>Hiệu 3 phần là 24, một phần là 8. Con 8 tuổi, mẹ 32 tuổi.</p></details></div>
+</div></details>
+<details class="bai" id="bai-9"><summary><h4>Bài 9. Đơn vị đo và chuyển động</h4></summary><div class="nd">
+<ul>
+<li>Dài: 1 km = 1000 m, 1 m = 10 dm = 100 cm = 1000 mm.</li>
+<li>Nặng: 1 tấn = 10 tạ = 100 yến = 1000 kg, 1 kg = 1000 g.</li>
+<li>Diện tích: 1 m² = 100 dm² = 10 000 cm², 1 ha = 10 000 m².</li>
+<li>Thể tích: 1 m³ = 1000 dm³, 1 dm³ = 1 lít.</li>
+<li>Thời gian: 1 giờ = 60 phút, 1 phút = 60 giây.</li>
+</ul>
+<div class="ct"><i>Công thức</i>
+<div class="scroll">Quãng đường = vận tốc × thời gian: $s = v \times t$</div>
+<div class="scroll">$v = s : t$ và $t = s : v$</div>
+</div>
+<p class="vd"><i>Ví dụ</i> Đi 90 km trong 2 giờ thì vận tốc là 45 km/giờ.</p>
+<p class="nho"><i>Nhớ</i> 1 giờ 30 phút là 1,5 giờ, không phải 1,3 giờ.</p>
+<div class="bt"><i>Bài tập</i> Xe chạy 40 km/giờ trong 1 giờ 15 phút. Đi được bao xa?<details><summary>Xem đáp án</summary><p>1,25 giờ × 40 = 50 km.</p></details></div>
+</div></details>
+<h3>Hình học</h3>
+<details class="bai" id="bai-10"><summary><h4>Bài 10. Điểm, đường và góc</h4></summary><div class="nd">
+<p><b>Đoạn thẳng</b> có hai đầu, <b>tia</b> có một đầu, <b>đường thẳng</b> kéo dài mãi hai phía. Hai tia chung gốc tạo thành một <b>góc</b>, đo bằng độ (°).</p>
+<svg class="h" viewBox="0 0 330 110" style="max-width:445px" role="img" aria-label="Góc nhọn, góc vuông và góc tù"><path class="" d="M15 80H95M15 80L70 25"/><path class="r" d="M35 80A20 20 0 0 0 29 66"/><text x="30" y="104" class="">nhọn</text><path class="" d="M130 80H205M130 80V15"/><path class="r" d="M130 68H142V80"/><text x="142" y="104" class="">vuông</text><path class="" d="M260 80H325M260 80L225 20"/><path class="r" d="M276 80A16 16 0 0 0 252 66"/><text x="268" y="104" class="">tù</text></svg>
+<ul>
+<li>Góc nhọn: bé hơn 90°. Góc vuông: 90°. Góc tù: từ trên 90° đến dưới 180°. Góc bẹt: 180°.</li>
+<li><b>Song song:</b> hai đường thẳng cùng nằm trên mặt phẳng và không bao giờ gặp nhau. <b>Vuông góc:</b> cắt nhau tạo góc 90°.</li>
+</ul>
+<div class="bt"><i>Bài tập</i> Góc 120° là góc gì?<details><summary>Xem đáp án</summary><p>Góc tù.</p></details></div>
+</div></details>
+<details class="bai" id="bai-11"><summary><h4>Bài 11. Chu vi và diện tích</h4></summary><div class="nd">
+<p><b>Chu vi</b> là độ dài đi một vòng quanh hình. <b>Diện tích</b> là số ô vuông lấp đầy hình.</p>
+<svg class="h" viewBox="0 0 330 130" style="max-width:445px" role="img" aria-label="Tam giác bằng nửa hình chữ nhật, và hình tròn bán kính r"><path class="f" d="M15 100L150 20V100Z"/><path class="" d="M15 20H150V100H15Z"/><path class="r" d="M15 100L150 20"/><text x="75" y="120" class="">a</text><text x="156" y="64" class="">h</text><circle class="f" cx="250" cy="62" r="45"/><circle class="" cx="250" cy="62" r="45"/><path class="r" d="M250 62H295"/><circle class="p" cx="250" cy="62" r="3"/><text x="268" y="56" class="">r</text></svg>
+<div class="scroll"><table>
+<tr><th>Hình</th><th>Chu vi</th><th>Diện tích</th></tr>
+<tr><td>Vuông cạnh a</td><td>a × 4</td><td>a × a</td></tr>
+<tr><td>Chữ nhật a, b</td><td>(a + b) × 2</td><td>a × b</td></tr>
+<tr><td>Bình hành đáy a, cao h</td><td>cộng bốn cạnh</td><td>a × h</td></tr>
+<tr><td>Thoi, đường chéo m, n</td><td>cạnh × 4</td><td>m × n : 2</td></tr>
+<tr><td>Tam giác đáy a, cao h</td><td>cộng ba cạnh</td><td>a × h : 2</td></tr>
+<tr><td>Thang đáy a, b, cao h</td><td>cộng bốn cạnh</td><td>(a + b) × h : 2</td></tr>
+<tr><td>Tròn bán kính r</td><td>2 × 3,14 × r</td><td>3,14 × r × r</td></tr>
+</table></div>
+<p class="nho"><i>Nhớ</i> Tam giác chia 2 vì hai tam giác giống nhau ghép lại thành một hình bình hành.</p>
+<div class="bt"><i>Bài tập</i> Hình thang có đáy 6 cm và 10 cm, cao 5 cm. Tính diện tích.<details><summary>Xem đáp án</summary><p>(6 + 10) × 5 : 2 = 40 cm².</p></details></div>
+</div></details>
+<details class="bai" id="bai-12"><summary><h4>Bài 12. Hình hộp và hình lập phương</h4></summary><div class="nd">
+<svg class="h" viewBox="0 0 240 145" style="max-width:324px" role="img" aria-label="Hình hộp chữ nhật có dài a, rộng b, cao c"><path class="f" d="M30 50H150V125H30Z"/><path class="" d="M30 50H150V125H30ZM30 50L70 20H190V95L150 125M150 50L190 20"/><path class="d" d="M30 125L70 95H190M70 95V20"/><text x="85" y="142" class="">a</text><text x="176" y="120" class="">b</text><text x="196" y="62" class="">c</text></svg>
+<div class="ct"><i>Công thức</i>
+<div class="scroll">Thể tích hộp chữ nhật: $V = a \times b \times c$</div>
+<div class="scroll">Diện tích xung quanh: $(a + b) \times 2 \times c$</div>
+<div class="scroll">Diện tích toàn phần = xung quanh + $2 \times a \times b$</div>
+<div class="scroll">Lập phương cạnh $a$: $V = a \times a \times a$, toàn phần $= a \times a \times 6$</div>
+</div>
+<p class="vd"><i>Ví dụ</i> Bể dài 5 dm, rộng 4 dm, cao 3 dm chứa được 60 dm³, tức 60 lít nước.</p>
+<div class="bt"><i>Bài tập</i> Hình lập phương cạnh 3 cm có thể tích và diện tích toàn phần bao nhiêu?<details><summary>Xem đáp án</summary><p>27 cm³ và 54 cm².</p></details></div>
+</div></details>
+</details>
+<details class="cap" id="cap2" open><summary><h2>Cấp 2</h2><span>Lớp 6 đến lớp 9: số âm, chữ x, phương trình, tam giác, đường tròn</span></summary>
+<h3>Số và đại số</h3>
+<details class="bai" id="bai-13"><summary><h4>Bài 13. Tập hợp và lũy thừa</h4></summary><div class="nd">
+<p><b>Tập hợp</b> là một nhóm các đối tượng: A = {1; 2; 3}. Viết $2 \in A$ là 2 thuộc A, $5 \notin A$ là 5 không thuộc A.</p>
+<p><b>Lũy thừa</b> là nhân lặp lại: $2^3 = 2 \cdot 2 \cdot 2 = 8$. Số 2 là cơ số, 3 là số mũ.</p>
+<div class="ct"><i>Công thức</i>
+<div class="scroll">$a^m \cdot a^n = a^{m+n}$</div>
+<div class="scroll">$a^m : a^n = a^{m-n}$ ($a \ne 0$)</div>
+<div class="scroll">$(a^m)^n = a^{m \cdot n}$</div>
+<div class="scroll">$(ab)^n = a^n b^n$, $a^0 = 1$ ($a \ne 0$)</div>
+</div>
+<p class="nho"><i>Nhớ</i> $2^3$ không phải $2 \cdot 3$. Và $-3^2 = -9$, còn $(-3)^2 = 9$.</p>
+<div class="bt"><i>Bài tập</i> Viết gọn $5^4 \cdot 5^3 : 5^5$.<details><summary>Xem đáp án</summary><p>$5^{4+3-5} = 5^2 = 25$.</p></details></div>
+</div></details>
+<details class="bai" id="bai-14"><summary><h4>Bài 14. Chia hết, số nguyên tố, ƯCLN, BCNN</h4></summary><div class="nd">
+<ul>
+<li>Chia hết cho 2: tận cùng chẵn. Cho 5: tận cùng 0 hoặc 5.</li>
+<li>Chia hết cho 3: tổng các chữ số chia hết cho 3. Cho 9: tổng chia hết cho 9.</li>
+<li><b>Số nguyên tố</b> lớn hơn 1 và chỉ có hai ước là 1 và chính nó: 2, 3, 5, 7, 11, 13... Số 1 không phải số nguyên tố.</li>
+<li><b>ƯCLN:</b> phân tích ra thừa số nguyên tố, lấy thừa số chung với số mũ nhỏ nhất.</li>
+<li><b>BCNN:</b> lấy thừa số chung và riêng với số mũ lớn nhất.</li>
+</ul>
+<p class="vd"><i>Ví dụ</i> $12 = 2^2 \cdot 3$ và $18 = 2 \cdot 3^2$. ƯCLN $= 2 \cdot 3 = 6$, BCNN $= 2^2 \cdot 3^2 = 36$.</p>
+<div class="bt"><i>Bài tập</i> Chia đều 24 bút và 36 vở thành nhiều phần quà như nhau nhất. Được mấy phần?<details><summary>Xem đáp án</summary><p>ƯCLN(24; 36) = 12 phần, mỗi phần 2 bút và 3 vở.</p></details></div>
+</div></details>
+<details class="bai" id="bai-15"><summary><h4>Bài 15. Số nguyên (có số âm)</h4></summary><div class="nd">
+<p>Số âm giống tiền nợ: −2 là nợ 2 nghìn. <b>Giá trị tuyệt đối</b> $|a|$ là khoảng cách từ a đến 0, nên $|-5| = 5$.</p>
+<ul>
+<li>Cộng cùng dấu: cộng lại, giữ dấu. −3 + (−4) = −7.</li>
+<li>Cộng khác dấu: lấy phần lớn trừ phần nhỏ, giữ dấu của phần lớn. −8 + 3 = −5.</li>
+</ul>
+<div class="ct"><i>Công thức</i>
+<div class="scroll">$a - (-b) = a + b$</div>
+<div class="scroll">Cùng dấu nhân nhau ra dương, khác dấu ra âm</div>
+</div>
+<p class="nho"><i>Nhớ</i> $4 - (-2) = 6$: xóa một khoản nợ 2 thì như có thêm 2.</p>
+<p class="vd"><i>Ví dụ</i> Bỏ ngoặc có dấu trừ phía trước thì đổi dấu mọi số: $-(3 - 5 + 2) = -3 + 5 - 2$.</p>
+<div class="bt"><i>Bài tập</i> Tính $(-6) \cdot 2 - (-5)$.<details><summary>Xem đáp án</summary><p>−12 + 5 = −7.</p></details></div>
+</div></details>
+<details class="bai" id="bai-16"><summary><h4>Bài 16. Số hữu tỉ, số vô tỉ, số thực</h4></summary><div class="nd">
+<ul>
+<li><b>Số hữu tỉ:</b> viết được thành phân số $\frac{a}{b}$. Ví dụ 0,5; −3; 0,333...</li>
+<li><b>Số vô tỉ:</b> thập phân vô hạn không tuần hoàn. Ví dụ $\sqrt2 \approx$ 1,414 và $\pi \approx$ 3,14159.</li>
+<li><b>Số thực</b> gồm cả hai loại, lấp đầy trục số.</li>
+</ul>
+<div class="ct"><i>Công thức</i>
+<div class="scroll">$|x| = x$ nếu $x \ge 0$, $|x| = -x$ nếu $x &lt; 0$</div>
+<div class="scroll">$a^{-n} = \frac{1}{a^n}$ ($a \ne 0$)</div>
+</div>
+<div class="bt"><i>Bài tập</i> Tìm x biết $|x - 1| = 4$.<details><summary>Xem đáp án</summary><p>$x - 1 = 4$ hoặc $x - 1 = -4$, nên $x = 5$ hoặc $x = -3$.</p></details></div>
+</div></details>
+<details class="bai" id="bai-17"><summary><h4>Bài 17. Tỉ lệ thức, tỉ lệ thuận và nghịch</h4></summary><div class="nd">
+<div class="ct"><i>Công thức</i>
+<div class="scroll">$\frac{a}{b} = \frac{c}{d}$ thì $ad = bc$</div>
+<div class="scroll">$\frac{a}{b} = \frac{c}{d} = \frac{a+c}{b+d} = \frac{a-c}{b-d}$ (các mẫu khác 0)</div>
+</div>
+<ul>
+<li><b>Tỉ lệ thuận</b> $y = kx$: x gấp đôi thì y gấp đôi. Mua nhiều thì trả nhiều.</li>
+<li><b>Tỉ lệ nghịch</b> $xy = k$: x gấp đôi thì y còn một nửa. Nhiều người làm thì nhanh xong.</li>
+</ul>
+<p class="vd"><i>Ví dụ</i> 4 người làm xong trong 6 ngày. Cần 4 · 6 = 24 ngày công, nên 8 người làm mất 3 ngày.</p>
+<div class="bt"><i>Bài tập</i> Tìm x, y biết $\frac{x}{2} = \frac{y}{3}$ và $x + y = 20$.<details><summary>Xem đáp án</summary><p>Mỗi tỉ số bằng 20 : 5 = 4, nên x = 8, y = 12.</p></details></div>
+</div></details>
+<details class="bai" id="bai-18"><summary><h4>Bài 18. Đơn thức và đa thức</h4></summary><div class="nd">
+<p><b>Đơn thức</b> chỉ có số và chữ nhân nhau: $-3x^2y$ có hệ số −3, bậc 2 + 1 = 3. <b>Đa thức</b> là tổng các đơn thức.</p>
+<ul>
+<li>Chỉ cộng trừ được đơn thức <b>đồng dạng</b> (phần chữ giống hệt): $2x^2 + 3x^2 = 5x^2$.</li>
+<li>Nhân thì nhân hệ số, cộng số mũ: $2x^2 \cdot 3x^3 = 6x^5$.</li>
+<li>Trừ đa thức thì đổi dấu mọi hạng tử trong ngoặc sau.</li>
+</ul>
+<div class="ct"><i>Công thức</i>
+<div class="scroll">$(a + b)(c + d) = ac + ad + bc + bd$</div>
+</div>
+<p class="vd"><i>Ví dụ</i> $(x + 2)(x + 3) = x^2 + 3x + 2x + 6 = x^2 + 5x + 6$.</p>
+<div class="bt"><i>Bài tập</i> Tính $(4x + 5) - (x - 2)$.<details><summary>Xem đáp án</summary><p>$4x + 5 - x + 2 = 3x + 7$.</p></details></div>
+</div></details>
+<details class="bai" id="bai-19"><summary><h4>Bài 19. Bảy hằng đẳng thức đáng nhớ</h4></summary><div class="nd">
+<div class="ct"><i>Công thức</i>
+<div class="scroll">$(a+b)^2 = a^2 + 2ab + b^2$</div>
+<div class="scroll">$(a-b)^2 = a^2 - 2ab + b^2$</div>
+<div class="scroll">$a^2 - b^2 = (a-b)(a+b)$</div>
+<div class="scroll">$(a+b)^3 = a^3 + 3a^2b + 3ab^2 + b^3$</div>
+<div class="scroll">$(a-b)^3 = a^3 - 3a^2b + 3ab^2 - b^3$</div>
+<div class="scroll">$a^3 + b^3 = (a+b)(a^2 - ab + b^2)$</div>
+<div class="scroll">$a^3 - b^3 = (a-b)(a^2 + ab + b^2)$</div>
+</div>
+<p class="vd"><i>Ví dụ</i> Tính nhẩm: $51^2 = (50+1)^2 = 2500 + 100 + 1 = 2601$.</p>
+<p class="nho"><i>Nhớ</i> $(a+b)^2$ không bằng $a^2 + b^2$. Đừng quên $2ab$.</p>
+<div class="bt"><i>Bài tập</i> Khai triển $(2x - 3)^2$.<details><summary>Xem đáp án</summary><p>$4x^2 - 12x + 9$.</p></details></div>
+</div></details>
+<details class="bai" id="bai-20"><summary><h4>Bài 20. Phân tích đa thức thành nhân tử</h4></summary><div class="nd">
+<p>Đổi một tổng thành một tích. Đây là phép nhân làm ngược.</p>
+<ul>
+<li><b>Đặt nhân tử chung:</b> $4x^2 + 6x = 2x(2x + 3)$.</li>
+<li><b>Dùng hằng đẳng thức:</b> $x^2 - 16 = (x-4)(x+4)$.</li>
+<li><b>Nhóm hạng tử:</b> $xy + 2x + 3y + 6 = x(y+2) + 3(y+2) = (x+3)(y+2)$.</li>
+<li><b>Tìm hai số:</b> $x^2 + 5x + 6$ cần tích 6, tổng 5, là 2 và 3, được $(x+2)(x+3)$.</li>
+</ul>
+<div class="bt"><i>Bài tập</i> Phân tích $x^3 - 9x$.<details><summary>Xem đáp án</summary><p>$x(x^2 - 9) = x(x-3)(x+3)$.</p></details></div>
+</div></details>
+<details class="bai" id="bai-21"><summary><h4>Bài 21. Phân thức đại số</h4></summary><div class="nd">
+<p><b>Phân thức</b> là phân số có chữ. Tính y như phân số, nhưng mẫu phải khác 0 (<b>điều kiện xác định</b>).</p>
+<p class="vd"><i>Ví dụ</i> $\frac{x^2 - 4}{x - 2} = \frac{(x-2)(x+2)}{x-2} = x + 2$ với $x \ne 2$.</p>
+<p class="vd"><i>Ví dụ</i> $\frac{1}{x} + \frac{1}{x+1} = \frac{(x+1) + x}{x(x+1)} = \frac{2x+1}{x(x+1)}$.</p>
+<p class="nho"><i>Nhớ</i> Chỉ rút gọn được <b>nhân tử</b> chung, không gạch số hạng: $\frac{x+3}{3}$ không bằng x.</p>
+<div class="bt"><i>Bài tập</i> Rút gọn $\frac{3x + 6}{x^2 + 2x}$.<details><summary>Xem đáp án</summary><p>$\frac{3(x+2)}{x(x+2)} = \frac{3}{x}$ với $x \ne 0$, $x \ne -2$.</p></details></div>
+</div></details>
+<details class="bai" id="bai-22"><summary><h4>Bài 22. Phương trình bậc nhất</h4></summary><div class="nd">
+<p>Dấu = là cái cân thăng bằng. Làm gì bên này thì làm y hệt bên kia.</p>
+<div class="ct"><i>Công thức</i>
+<div class="scroll">$ax + b = 0$ ($a \ne 0$) có nghiệm $x = -\frac{b}{a}$</div>
+<div class="scroll">$A \cdot B = 0$ khi $A = 0$ hoặc $B = 0$</div>
+</div>
+<p class="vd"><i>Ví dụ</i> $5x - 4 = 2x + 8$. Chuyển vế: $3x = 12$, nên $x = 4$.</p>
+<ul>
+<li>Chuyển vế thì đổi dấu.</li>
+<li><b>Có ẩn ở mẫu:</b> đặt điều kiện mẫu khác 0, quy đồng, giải, rồi đối chiếu điều kiện.</li>
+<li><b>Toán đố:</b> gọi ẩn, lập phương trình, giải, trả lời.</li>
+</ul>
+<div class="bt"><i>Bài tập</i> Giải $\frac{6}{x-1} = 2$.<details><summary>Xem đáp án</summary><p>Điều kiện $x \ne 1$. $6 = 2(x-1)$, nên $x = 4$ (nhận).</p></details></div>
+</div></details>
+<details class="bai" id="bai-23"><summary><h4>Bài 23. Hệ hai phương trình bậc nhất</h4></summary><div class="nd">
+<p>Tìm x và y làm đúng cả hai phương trình cùng lúc.</p>
+<ul>
+<li><b>Thế:</b> rút một ẩn rồi thay vào phương trình kia.</li>
+<li><b>Cộng đại số:</b> cộng hoặc trừ hai phương trình để mất một ẩn.</li>
+</ul>
+<p class="vd"><i>Ví dụ</i> $x + y = 10$ và $x - y = 4$. Cộng lại: $2x = 14$, nên $x = 7$, $y = 3$.</p>
+<ul>
+<li>Hai đường thẳng cắt nhau: một nghiệm. Song song: vô nghiệm. Trùng nhau: vô số nghiệm.</li>
+</ul>
+<div class="bt"><i>Bài tập</i> Gà và chó có 10 con, 28 chân. Mỗi loại mấy con?<details><summary>Xem đáp án</summary><p>$x + y = 10$, $2x + 4y = 28$, được 6 gà và 4 chó.</p></details></div>
+</div></details>
+<details class="bai" id="bai-24"><summary><h4>Bài 24. Bất đẳng thức và bất phương trình</h4></summary><div class="nd">
+<p>Giải giống phương trình, nhưng đáp án là một khoảng số.</p>
+<div class="ct"><i>Công thức</i>
+<div class="scroll">Nhân hoặc chia hai vế cho số âm thì <b>đổi chiều</b> dấu</div>
+</div>
+<p class="vd"><i>Ví dụ</i> $-2x &lt; 8$ chia cho −2 được $x &gt; -4$.</p>
+<div class="ct"><i>Công thức</i>
+<div class="scroll">Cauchy (AM-GM): $\frac{a+b}{2} \ge \sqrt{ab}$ với $a, b \ge 0$, bằng nhau khi $a = b$</div>
+</div>
+<div class="bt"><i>Bài tập</i> Giải $5x - 2 \ge 7x + 6$.<details><summary>Xem đáp án</summary><p>$-2x \ge 8$, nên $x \le -4$.</p></details></div>
+</div></details>
+<details class="bai" id="bai-25"><summary><h4>Bài 25. Căn bậc hai và căn bậc ba</h4></summary><div class="nd">
+<p>$\sqrt{a}$ là số <b>không âm</b> có bình phương bằng a. $\sqrt[3]{a}$ là số có lập phương bằng a.</p>
+<div class="ct"><i>Công thức</i>
+<div class="scroll">$\sqrt{A^2} = |A|$</div>
+<div class="scroll">$\sqrt{ab} = \sqrt a \cdot \sqrt b$ ($a, b \ge 0$)</div>
+<div class="scroll">$\sqrt{\frac{a}{b}} = \frac{\sqrt a}{\sqrt b}$ ($a \ge 0$, $b &gt; 0$)</div>
+<div class="scroll">Trục căn: $\frac{1}{\sqrt a - \sqrt b} = \frac{\sqrt a + \sqrt b}{a - b}$ ($a, b \ge 0$, $a \ne b$)</div>
+</div>
+<p class="vd"><i>Ví dụ</i> $\sqrt{50} = \sqrt{25 \cdot 2} = 5\sqrt2$.</p>
+<p class="nho"><i>Nhớ</i> $\sqrt{a + b}$ không bằng $\sqrt a + \sqrt b$. Thử: $\sqrt{9+16} = 5$, còn 3 + 4 = 7.</p>
+<div class="bt"><i>Bài tập</i> Tính $\sqrt{12} + \sqrt{27}$.<details><summary>Xem đáp án</summary><p>$2\sqrt3 + 3\sqrt3 = 5\sqrt3$.</p></details></div>
+</div></details>
+<details class="bai" id="bai-26"><summary><h4>Bài 26. Hàm số bậc nhất y = ax + b</h4></summary><div class="nd">
+<p><b>Hàm số</b> là cái máy: đưa x vào, nhả ra đúng một y. Đồ thị của $y = ax + b$ là đường thẳng, chỉ cần 2 điểm để vẽ.</p>
+<ul>
+<li><b>a</b> là hệ số góc: a &gt; 0 thì đi lên, a &lt; 0 thì đi xuống.</li>
+<li><b>b</b> là chỗ đường thẳng cắt trục Oy.</li>
+</ul>
+<div class="ct"><i>Công thức</i>
+<div class="scroll">Song song: $a = a'$, $b \ne b'$</div>
+<div class="scroll">Cắt nhau: $a \ne a'$. Vuông góc: $a \cdot a' = -1$</div>
+</div>
+<div class="bt"><i>Bài tập</i> Viết đường thẳng qua (0; 1) và (2; 5).<details><summary>Xem đáp án</summary><p>b = 1, a = (5 − 1) : 2 = 2, được y = 2x + 1.</p></details></div>
+</div></details>
+<details class="bai" id="bai-27"><summary><h4>Bài 27. Hàm số y = ax² và phương trình bậc hai</h4></summary><div class="nd">
+<p>Đồ thị $y = ax^2$ là <b>parabol</b> đỉnh O. a &gt; 0 thì mở lên, a &lt; 0 thì úp xuống.</p>
+<svg class="h" viewBox="0 0 300 140" style="max-width:405px" role="img" aria-label="Parabol mở lên khi a dương và úp xuống khi a âm"><path class="k" marker-end="url(#m)" d="M10 100H135"/><path class="k" marker-end="url(#m)" d="M70 130V10"/><path class="r" d="M25 15Q70 185 115 15"/><text x="80" y="125" class="">a &gt; 0</text><path class="k" marker-end="url(#m)" d="M165 40H290"/><path class="k" marker-end="url(#m)" d="M225 130V10"/><path class="r" d="M180 125Q225 -45 270 125"/><text x="235" y="25" class="">a &lt; 0</text></svg>
+<p>Phương trình $ax^2 + bx + c = 0$ ($a \ne 0$):</p>
+<div class="ct"><i>Công thức</i>
+<div class="scroll">$\Delta = b^2 - 4ac$</div>
+<div class="scroll">$\Delta &gt; 0$: $x = \frac{-b \pm \sqrt\Delta}{2a}$ (hai nghiệm)</div>
+<div class="scroll">$\Delta = 0$: $x = -\frac{b}{2a}$ (nghiệm kép)</div>
+<div class="scroll">$\Delta &lt; 0$: vô nghiệm</div>
+<div class="scroll">Viète: $x_1 + x_2 = -\frac{b}{a}$, $x_1 x_2 = \frac{c}{a}$</div>
+</div>
+<p class="vd"><i>Ví dụ</i> $2x^2 - 7x + 3 = 0$: $\Delta = 49 - 24 = 25$, $x = \frac{7 \pm 5}{4}$, được 3 và $\frac12$.</p>
+<ul>
+<li>Nhẩm nhanh: $a + b + c = 0$ thì có nghiệm 1 và $\frac{c}{a}$. $a - b + c = 0$ thì có nghiệm −1 và $-\frac{c}{a}$.</li>
+</ul>
+<div class="bt"><i>Bài tập</i> Giải $x^2 - 6x + 5 = 0$.<details><summary>Xem đáp án</summary><p>$1 - 6 + 5 = 0$ nên $x = 1$ hoặc $x = 5$.</p></details></div>
+</div></details>
+<details class="bai" id="bai-28"><summary><h4>Bài 28. Thống kê và xác suất cơ bản</h4></summary><div class="nd">
+<ul>
+<li><b>Trung bình:</b> cộng hết rồi chia cho số lượng.</li>
+<li><b>Trung vị:</b> số đứng giữa khi đã xếp thứ tự. Có hai số giữa thì lấy trung bình của chúng.</li>
+<li><b>Mốt:</b> số xuất hiện nhiều nhất.</li>
+</ul>
+<div class="ct"><i>Công thức</i>
+<div class="scroll">Xác suất = số kết quả thuận lợi : tổng số kết quả (khi các kết quả có khả năng như nhau)</div>
+</div>
+<p class="vd"><i>Ví dụ</i> Tung xúc xắc ra số lớn hơn 4: có 5 và 6, xác suất $\frac26 = \frac13$.</p>
+<div class="bt"><i>Bài tập</i> Túi có 3 bi đỏ, 5 bi xanh. Xác suất bốc được bi đỏ?<details><summary>Xem đáp án</summary><p>$\frac38$.</p></details></div>
+</div></details>
+<h3>Hình học</h3>
+<details class="bai" id="bai-29"><summary><h4>Bài 29. Góc và đường thẳng song song</h4></summary><div class="nd">
+<ul>
+<li>Hai góc <b>đối đỉnh</b> bằng nhau. Hai góc <b>kề bù</b> cộng lại bằng 180°.</li>
+</ul>
+<svg class="h" viewBox="0 0 260 150" style="max-width:351px" role="img" aria-label="Hai đường song song bị một đường cắt, hai góc so le trong bằng nhau"><path class="" d="M15 45H230M15 110H230"/><path class="r" d="M60 145L190 10"/><path class="g" d="M136 45A20 20 0 0 0 142 60"/><path class="g" d="M114 110A20 20 0 0 0 108 95"/><text x="236" y="50" class="">a</text><text x="236" y="115" class="">b</text><text x="118" y="62" class="tg">1</text><text x="120" y="100" class="tg">1</text></svg>
+<div class="ct"><i>Công thức</i>
+<div class="scroll">Nếu $a \parallel b$: góc so le trong bằng nhau, góc đồng vị bằng nhau, góc trong cùng phía bù nhau (tổng 180°)</div>
+</div>
+<ul>
+<li>Ngược lại, có một cặp so le trong hoặc đồng vị bằng nhau thì hai đường song song.</li>
+<li><b>Tiên đề Euclid:</b> qua một điểm ngoài đường thẳng chỉ có một đường song song với nó.</li>
+<li>Hai đường cùng vuông góc với đường thứ ba thì song song (trên cùng mặt phẳng).</li>
+</ul>
+<div class="bt"><i>Bài tập</i> Hai đường song song bị cắt, một góc 65°. Góc trong cùng phía với nó bằng mấy?<details><summary>Xem đáp án</summary><p>180° − 65° = 115°.</p></details></div>
+</div></details>
+<details class="bai" id="bai-30"><summary><h4>Bài 30. Tam giác và tam giác bằng nhau</h4></summary><div class="nd">
+<div class="ct"><i>Công thức</i>
+<div class="scroll">Tổng ba góc: $\hat A + \hat B + \hat C = 180^\circ$</div>
+<div class="scroll">Góc ngoài bằng tổng hai góc trong không kề với nó</div>
+<div class="scroll">Bất đẳng thức tam giác: $|b - c| &lt; a &lt; b + c$</div>
+</div>
+<p>Hai tam giác <b>bằng nhau</b> khi có một trong các trường hợp:</p>
+<ul>
+<li><b>c.c.c:</b> ba cạnh bằng nhau.</li>
+<li><b>c.g.c:</b> hai cạnh và góc xen giữa.</li>
+<li><b>g.c.g:</b> một cạnh và hai góc kề nó.</li>
+<li>Tam giác vuông có thêm: cạnh huyền và góc nhọn, cạnh huyền và cạnh góc vuông.</li>
+</ul>
+<p><b>Tam giác cân</b> có hai cạnh bên bằng nhau và hai góc đáy bằng nhau. <b>Tam giác đều</b> có ba góc 60°.</p>
+<p class="nho"><i>Nhớ</i> Góc phải <b>xen giữa</b> hai cạnh. Góc nằm chỗ khác thì chưa chắc bằng nhau.</p>
+<div class="bt"><i>Bài tập</i> Tam giác cân có góc ở đỉnh 40°. Tính góc đáy.<details><summary>Xem đáp án</summary><p>(180° − 40°) : 2 = 70°.</p></details></div>
+</div></details>
+<details class="bai" id="bai-31"><summary><h4>Bài 31. Các đường đặc biệt trong tam giác</h4></summary><div class="nd">
+<svg class="h" viewBox="0 0 240 160" style="max-width:324px" role="img" aria-label="Ba đường trung tuyến gặp nhau tại trọng tâm G"><path class="" d="M120 18L30 138H210Z"/><path class="r" d="M120 18V138M30 138L165 78M210 138L75 78"/><circle class="p" cx="120" cy="98" r="3"/><text x="126" y="92" class="">G</text><text x="115" y="13" class="">A</text><text x="16" y="146" class="">B</text><text x="214" y="146" class="">C</text><text x="114" y="155" class="">M</text></svg>
+<div class="scroll"><table>
+<tr><th>Đường</th><th>Là gì</th><th>Ba đường gặp nhau tại</th></tr>
+<tr><td>Trung tuyến</td><td>nối đỉnh với trung điểm cạnh đối</td><td>trọng tâm G</td></tr>
+<tr><td>Phân giác</td><td>chia đôi góc</td><td>tâm đường tròn nội tiếp</td></tr>
+<tr><td>Trung trực</td><td>vuông góc tại trung điểm cạnh</td><td>tâm đường tròn ngoại tiếp</td></tr>
+<tr><td>Đường cao</td><td>từ đỉnh vuông góc cạnh đối</td><td>trực tâm H</td></tr>
+</table></div>
+<div class="ct"><i>Công thức</i>
+<div class="scroll">Trọng tâm: $AG = \frac23 AM$</div>
+</div>
+<ul>
+<li>Trong tam giác cân, bốn đường kẻ từ đỉnh cân trùng nhau.</li>
+<li>Cạnh lớn hơn thì đối diện góc lớn hơn. Đường vuông góc là đường ngắn nhất.</li>
+</ul>
+<div class="bt"><i>Bài tập</i> Trung tuyến AM = 9 cm. Tính AG và GM.<details><summary>Xem đáp án</summary><p>AG = 6 cm, GM = 3 cm.</p></details></div>
+</div></details>
+<details class="bai" id="bai-32"><summary><h4>Bài 32. Tứ giác</h4></summary><div class="nd">
+<p>Tổng bốn góc của tứ giác là 360°.</p>
+<svg class="h" viewBox="0 0 350 100" style="max-width:472px" role="img" aria-label="Hình thang cân, bình hành, thoi và chữ nhật"><path class="" d="M25 15H65L85 70H5Z"/><text x="18" y="92" class="">thang cân</text><path class="" d="M115 15H175L155 70H95Z"/><text x="104" y="92" class="">bình hành</text><path class="" d="M222 12L250 43L222 74L194 43Z"/><text x="208" y="92" class="">thoi</text><path class="" d="M270 18H342V68H270Z"/><text x="278" y="92" class="">chữ nhật</text></svg>
+<div class="scroll"><table>
+<tr><th>Hình</th><th>Dấu hiệu</th><th>Đường chéo</th></tr>
+<tr><td>Thang cân</td><td>hai đáy song song, hai góc kề một đáy bằng nhau</td><td>bằng nhau</td></tr>
+<tr><td>Bình hành</td><td>các cạnh đối song song</td><td>cắt nhau tại trung điểm</td></tr>
+<tr><td>Chữ nhật</td><td>bình hành có một góc vuông</td><td>bằng nhau</td></tr>
+<tr><td>Thoi</td><td>bốn cạnh bằng nhau</td><td>vuông góc</td></tr>
+<tr><td>Vuông</td><td>vừa chữ nhật vừa thoi</td><td>bằng nhau và vuông góc</td></tr>
+</table></div>
+<p class="nho"><i>Nhớ</i> Hình thoi, chữ nhật và hình vuông đều là hình bình hành, nên đường chéo cũng cắt nhau tại trung điểm.</p>
+<div class="bt"><i>Bài tập</i> Bình hành có hai đường chéo bằng nhau là hình gì?<details><summary>Xem đáp án</summary><p>Hình chữ nhật.</p></details></div>
+</div></details>
+<details class="bai" id="bai-33"><summary><h4>Bài 33. Định lý Thales và tam giác đồng dạng</h4></summary><div class="nd">
+<svg class="h" viewBox="0 0 240 155" style="max-width:324px" role="img" aria-label="MN song song BC trong tam giác ABC"><path class="f" d="M120 18L66 90H174Z"/><path class="" d="M120 18L30 138H210Z"/><path class="r" d="M66 90H174"/><text x="115" y="13" class="">A</text><text x="15" y="146" class="">B</text><text x="214" y="146" class="">C</text><text x="48" y="92" class="">M</text><text x="180" y="92" class="">N</text></svg>
+<div class="ct"><i>Công thức</i>
+<div class="scroll">Thales: $MN \parallel BC \Rightarrow \frac{AM}{AB} = \frac{AN}{AC} = \frac{MN}{BC}$</div>
+<div class="scroll">Đường trung bình: song song với đáy và bằng nửa đáy</div>
+<div class="scroll">Phân giác AD: $\frac{DB}{DC} = \frac{AB}{AC}$</div>
+</div>
+<p><b>Đồng dạng</b> là cùng hình dáng, khác kích cỡ. Có ba trường hợp:</p>
+<ul>
+<li><b>c.c.c:</b> ba cặp cạnh tỉ lệ.</li>
+<li><b>c.g.c:</b> hai cặp cạnh tỉ lệ và góc xen giữa bằng nhau.</li>
+<li><b>g.g:</b> hai cặp góc bằng nhau.</li>
+</ul>
+<div class="ct"><i>Công thức</i>
+<div class="scroll">Tỉ số đồng dạng k: chu vi gấp k lần, diện tích gấp $k^2$ lần</div>
+</div>
+<p class="vd"><i>Ví dụ</i> Cọc 1 m có bóng 0,5 m, cây có bóng 4 m thì cây cao 1 · 4 : 0,5 = 8 m.</p>
+<div class="bt"><i>Bài tập</i> Hai tam giác đồng dạng tỉ số 3, tam giác nhỏ có diện tích 5 cm². Tam giác lớn?<details><summary>Xem đáp án</summary><p>5 · 9 = 45 cm².</p></details></div>
+</div></details>
+<details class="bai" id="bai-34"><summary><h4>Bài 34. Pythagore và hệ thức trong tam giác vuông</h4></summary><div class="nd">
+<div class="ct"><i>Công thức</i>
+<div class="scroll">Pythagore: $a^2 = b^2 + c^2$ (a là cạnh huyền)</div>
+</div>
+<p>Ngược lại, nếu $a^2 = b^2 + c^2$ thì tam giác vuông tại đỉnh đối diện cạnh a.</p>
+<svg class="h" viewBox="0 0 240 155" style="max-width:324px" role="img" aria-label="Tam giác vuông tại A có đường cao AH"><path class="" d="M84 37L20 130H220Z"/><path class="r" d="M84 37V130"/><path class="g" d="M84 120H94V130"/><text x="78" y="28" class="">A</text><text x="6" y="138" class="">B</text><text x="224" y="138" class="">C</text><text x="78" y="148" class="">H</text></svg>
+<div class="ct"><i>Công thức</i>
+<div class="scroll">$AB^2 = BH \cdot BC$, $AC^2 = CH \cdot BC$</div>
+<div class="scroll">$AH^2 = BH \cdot CH$, $AH \cdot BC = AB \cdot AC$</div>
+<div class="scroll">$\frac{1}{AH^2} = \frac{1}{AB^2} + \frac{1}{AC^2}$</div>
+</div>
+<p class="vd"><i>Ví dụ</i> AB = 3, AC = 4 thì BC = 5 và AH = 3 · 4 : 5 = 2,4.</p>
+<div class="bt"><i>Bài tập</i> Thang dài 5 m, chân cách tường 3 m. Đỉnh thang cao bao nhiêu?<details><summary>Xem đáp án</summary><p>$\sqrt{25 - 9} = 4$ m.</p></details></div>
+</div></details>
+<details class="bai" id="bai-35"><summary><h4>Bài 35. Sin, cos, tan của góc nhọn</h4></summary><div class="nd">
+<svg class="h" viewBox="0 0 260 145" style="max-width:351px" role="img" aria-label="Tam giác vuông với góc alpha, cạnh đối, cạnh kề và cạnh huyền"><path class="" d="M20 115H200V20Z"/><path class="" d="M190 115V105H200"/><path class="r" d="M55 115A35 35 0 0 0 51 99"/><text x="62" y="109" class="tr">α</text><text x="206" y="72" class="">đối</text><text x="100" y="134" class="">kề</text><text x="70" y="58" class="">huyền</text></svg>
+<div class="ct"><i>Công thức</i>
+<div class="scroll">$\sin\alpha$ = đối : huyền</div>
+<div class="scroll">$\cos\alpha$ = kề : huyền</div>
+<div class="scroll">$\tan\alpha$ = đối : kề</div>
+<div class="scroll">$\cot\alpha$ = kề : đối</div>
+</div>
+<div class="scroll"><table>
+<tr><th>Góc</th><th>30°</th><th>45°</th><th>60°</th></tr>
+<tr><td>sin</td><td>$\frac12$</td><td>$\frac{\sqrt2}{2}$</td><td>$\frac{\sqrt3}{2}$</td></tr>
+<tr><td>cos</td><td>$\frac{\sqrt3}{2}$</td><td>$\frac{\sqrt2}{2}$</td><td>$\frac12$</td></tr>
+<tr><td>tan</td><td>$\frac{\sqrt3}{3}$</td><td>1</td><td>$\sqrt3$</td></tr>
+</table></div>
+<div class="ct"><i>Công thức</i>
+<div class="scroll">$\sin^2\alpha + \cos^2\alpha = 1$, $\tan\alpha = \frac{\sin\alpha}{\cos\alpha}$</div>
+</div>
+<ul>
+<li>Hai góc phụ nhau: sin góc này bằng cos góc kia.</li>
+</ul>
+<div class="bt"><i>Bài tập</i> Đứng cách cây 10 m, nhìn ngọn cây từ mặt đất dưới góc 60°. Cây cao bao nhiêu?<details><summary>Xem đáp án</summary><p>$10 \cdot \tan 60^\circ = 10\sqrt3 \approx$ 17,3 m.</p></details></div>
+</div></details>
+<details class="bai" id="bai-36"><summary><h4>Bài 36. Đường tròn</h4></summary><div class="nd">
+<svg class="h" viewBox="0 0 240 165" style="max-width:324px" role="img" aria-label="Góc nội tiếp BAC bằng nửa góc ở tâm BOC"><circle class="" cx="120" cy="85" r="60"/><path class="r" d="M68 115L120 25L172 115"/><path class="g" d="M68 115L120 85L172 115"/><circle class="p" cx="120" cy="85" r="3"/><text x="115" y="18" class="">A</text><text x="52" y="124" class="">B</text><text x="178" y="124" class="">C</text><text x="115" y="78" class="">O</text></svg>
+<ul>
+<li>Đường kính là dây dài nhất. Đường kính vuông góc với dây thì đi qua trung điểm dây đó.</li>
+<li><b>Tiếp tuyến</b> chạm đường tròn tại đúng một điểm và vuông góc với bán kính tại điểm đó.</li>
+<li>Hai tiếp tuyến cắt nhau tại M thì hai đoạn từ M đến hai tiếp điểm bằng nhau.</li>
+</ul>
+<div class="ct"><i>Công thức</i>
+<div class="scroll">Góc ở tâm = số đo cung bị chắn</div>
+<div class="scroll">Góc nội tiếp = $\frac12$ số đo cung bị chắn</div>
+<div class="scroll">Góc nội tiếp chắn nửa đường tròn = 90°</div>
+<div class="scroll">Góc tạo bởi tiếp tuyến và dây = $\frac12$ cung bị chắn</div>
+<div class="scroll">Độ dài cung n°: $\ell = \frac{\pi R n}{180}$, quạt tròn: $S = \frac{\pi R^2 n}{360}$</div>
+</div>
+<div class="bt"><i>Bài tập</i> Góc ở tâm BOC = 100°. Góc nội tiếp BAC cùng chắn cung nhỏ BC bằng mấy?<details><summary>Xem đáp án</summary><p>50°.</p></details></div>
+</div></details>
+<details class="bai" id="bai-37"><summary><h4>Bài 37. Tứ giác nội tiếp</h4></summary><div class="nd">
+<p>Tứ giác <b>nội tiếp</b> có bốn đỉnh cùng nằm trên một đường tròn.</p>
+<div class="ct"><i>Công thức</i>
+<div class="scroll">Hai góc đối diện cộng lại bằng 180°</div>
+</div>
+<p>Cách chứng minh tứ giác nội tiếp:</p>
+<ul>
+<li>Hai góc đối có tổng 180°.</li>
+<li>Bốn đỉnh cách đều một điểm.</li>
+<li>Hai đỉnh kề nhau cùng nhìn cạnh nối hai đỉnh còn lại dưới hai góc bằng nhau.</li>
+</ul>
+<p class="vd"><i>Ví dụ</i> Tam giác ABC nhọn có đường cao BD, CE. Góc BDC và BEC đều 90° nên B, C, D, E nằm trên đường tròn đường kính BC.</p>
+<div class="bt"><i>Bài tập</i> ABCD nội tiếp, góc A = 75°. Tính góc C.<details><summary>Xem đáp án</summary><p>105°.</p></details></div>
+</div></details>
+<details class="bai" id="bai-38"><summary><h4>Bài 38. Hình trụ, hình nón, hình cầu, hình chóp</h4></summary><div class="nd">
+<svg class="h" viewBox="0 0 330 135" style="max-width:445px" role="img" aria-label="Hình trụ, hình nón, hình cầu"><ellipse cx="55" cy="25" rx="38" ry="11"/><path class="" d="M17 25V100A38 11 0 0 0 93 100V25"/><path class="d" d="M17 100A38 11 0 0 1 93 100"/><path class="r" d="M55 25H93"/><text x="68" y="39" class="">r</text><text x="6" y="66" class="">h</text><text x="42" y="132" class="">trụ</text><path class="" d="M165 15L127 100A38 11 0 0 0 203 100Z"/><path class="d" d="M127 100A38 11 0 0 1 203 100M165 15V100H203"/><text x="191" y="58" class="">ℓ</text><text x="170" y="72" class="">h</text><text x="150" y="132" class="">nón</text><circle class="" cx="275" cy="62" r="43"/><path class="" d="M232 62A43 11 0 0 0 318 62"/><path class="d" d="M232 62A43 11 0 0 1 318 62"/><path class="r" d="M275 62H318"/><text x="292" y="57" class="">r</text><text x="262" y="132" class="">cầu</text></svg>
+<div class="scroll"><table>
+<tr><th>Hình</th><th>Diện tích xung quanh</th><th>Thể tích</th></tr>
+<tr><td>Trụ</td><td>$2\pi rh$</td><td>$\pi r^2 h$</td></tr>
+<tr><td>Nón, đường sinh $\ell$</td><td>$\pi r \ell$</td><td>$\frac13 \pi r^2 h$</td></tr>
+<tr><td>Cầu</td><td>$4\pi r^2$</td><td>$\frac43 \pi r^3$</td></tr>
+<tr><td>Chóp đều</td><td>nửa chu vi đáy × trung đoạn</td><td>$\frac13 S_{đáy} \cdot h$</td></tr>
+<tr><td>Lăng trụ đứng</td><td>chu vi đáy × cao</td><td>$S_{đáy} \cdot h$</td></tr>
+</table></div>
+<div class="ct"><i>Công thức</i>
+<div class="scroll">Hình nón: $\ell^2 = r^2 + h^2$</div>
+</div>
+<div class="bt"><i>Bài tập</i> Nón có r = 3 cm, h = 4 cm. Tính thể tích và diện tích xung quanh.<details><summary>Xem đáp án</summary><p>$V = 12\pi$ cm³. $\ell = 5$ nên $S = 15\pi$ cm².</p></details></div>
+</div></details>
+</details>
+<details class="cap" id="cap3" open><summary><h2>Cấp 3</h2><span>Lớp 10 đến lớp 12: hàm số, lượng giác, đạo hàm, tích phân, hình không gian</span></summary>
+<h3>Đại số và giải tích</h3>
+<details class="bai" id="bai-39"><summary><h4>Bài 39. Mệnh đề và tập hợp</h4></summary><div class="nd">
+<p><b>Mệnh đề</b> là câu khẳng định đúng hoặc sai, không thể vừa đúng vừa sai.</p>
+<ul>
+<li>Phủ định của P là $\overline P$. Phủ định của "mọi" ($\forall$) là "tồn tại" ($\exists$).</li>
+<li>$P \Rightarrow Q$ chỉ sai khi P đúng mà Q sai.</li>
+</ul>
+<div class="ct"><i>Công thức</i>
+<div class="scroll">Giao $A \cap B$: thuộc cả hai</div>
+<div class="scroll">Hợp $A \cup B$: thuộc ít nhất một</div>
+<div class="scroll">Hiệu $A \setminus B$: thuộc A nhưng không thuộc B</div>
+<div class="scroll">$n(A \cup B) = n(A) + n(B) - n(A \cap B)$</div>
+</div>
+<p class="vd"><i>Ví dụ</i> $[1; 5) \cap (3; 7] = (3; 5)$. Ngoặc vuông là lấy cả đầu mút, ngoặc tròn là không lấy.</p>
+<div class="bt"><i>Bài tập</i> Lớp có 20 bạn thích Toán, 15 thích Văn, 8 thích cả hai. Mấy bạn thích ít nhất một môn?<details><summary>Xem đáp án</summary><p>20 + 15 − 8 = 27.</p></details></div>
+</div></details>
+<details class="bai" id="bai-40"><summary><h4>Bài 40. Hàm số bậc hai và dấu tam thức</h4></summary><div class="nd">
+<div class="ct"><i>Công thức</i>
+<div class="scroll">Đỉnh parabol $y = ax^2 + bx + c$: $I\left(-\frac{b}{2a}; -\frac{\Delta}{4a}\right)$, trục đối xứng $x = -\frac{b}{2a}$</div>
+</div>
+<ul>
+<li>a &gt; 0: đỉnh là điểm thấp nhất. a &lt; 0: đỉnh là điểm cao nhất.</li>
+</ul>
+<p><b>Dấu của tam thức</b> $f(x) = ax^2 + bx + c$:</p>
+<ul>
+<li>$\Delta &lt; 0$: luôn cùng dấu với a.</li>
+<li>$\Delta = 0$: cùng dấu với a, trừ chỗ $x = -\frac{b}{2a}$ thì bằng 0.</li>
+<li>$\Delta &gt; 0$: "trong trái, ngoài cùng", tức giữa hai nghiệm thì trái dấu a, bên ngoài thì cùng dấu a.</li>
+</ul>
+<p class="vd"><i>Ví dụ</i> $x^2 - 5x + 6 &lt; 0$ có nghiệm 2 và 3, a &gt; 0, nên $2 &lt; x &lt; 3$.</p>
+<div class="ct"><i>Công thức</i>
+<div class="scroll">Phương trình $\sqrt{f} = g$ tương đương $g \ge 0$ và $f = g^2$</div>
+</div>
+<div class="bt"><i>Bài tập</i> Tìm giá trị nhỏ nhất của $y = x^2 - 4x + 7$.<details><summary>Xem đáp án</summary><p>Tại x = 2, y = 3.</p></details></div>
+</div></details>
+<details class="bai" id="bai-41"><summary><h4>Bài 41. Bất phương trình bậc nhất hai ẩn</h4></summary><div class="nd">
+<p>Nghiệm của $ax + by \le c$ là một nửa mặt phẳng có bờ là đường thẳng $ax + by = c$.</p>
+<ul>
+<li>Vẽ đường thẳng, thử một điểm (thường là O) để biết lấy bên nào.</li>
+<li>Hệ nhiều bất phương trình: lấy phần chung của các miền.</li>
+<li><b>Quy hoạch tuyến tính:</b> trên miền đa giác, giá trị lớn nhất và nhỏ nhất của $F = ax + by$ nằm ở các đỉnh.</li>
+</ul>
+<p class="vd"><i>Ví dụ</i> Miền $x \ge 0$, $y \ge 0$, $x + y \le 4$ có đỉnh (0;0), (4;0), (0;4). $F = 3x + 2y$ lớn nhất là 12 tại (4;0).</p>
+<div class="bt"><i>Bài tập</i> Điểm (1; 2) có thuộc miền $2x + y \le 3$ không?<details><summary>Xem đáp án</summary><p>Không, vì 2 + 2 = 4 &gt; 3.</p></details></div>
+</div></details>
+<details class="bai" id="bai-42"><summary><h4>Bài 42. Tổ hợp và nhị thức Newton</h4></summary><div class="nd">
+<ul>
+<li><b>Quy tắc cộng:</b> chọn cách này HOẶC cách kia. <b>Quy tắc nhân:</b> làm bước này RỒI bước kia.</li>
+</ul>
+<div class="ct"><i>Công thức</i>
+<div class="scroll">Hoán vị (xếp hết n thứ): $P_n = n! = 1 \cdot 2 \cdots n$</div>
+<div class="scroll">Chỉnh hợp (chọn k, có thứ tự): $A_n^k = \frac{n!}{(n-k)!}$</div>
+<div class="scroll">Tổ hợp (chọn k, không thứ tự): $C_n^k = \frac{n!}{k!(n-k)!}$</div>
+<div class="scroll">$(a+b)^n = \sum_{k=0}^{n} C_n^k a^{n-k} b^k$</div>
+</div>
+<p class="vd"><i>Ví dụ</i> Chọn 2 bạn trực nhật trong 5 bạn: $C_5^2 = 10$. Chọn lớp trưởng và lớp phó: $A_5^2 = 20$.</p>
+<div class="bt"><i>Bài tập</i> Hệ số của $x^2$ trong $(x+2)^4$?<details><summary>Xem đáp án</summary><p>$C_4^2 \cdot 2^2 = 6 \cdot 4 = 24$.</p></details></div>
+</div></details>
+<details class="bai" id="bai-43"><summary><h4>Bài 43. Thống kê: độ phân tán</h4></summary><div class="nd">
+<div class="ct"><i>Công thức</i>
+<div class="scroll">Trung bình: $\bar x = \frac{x_1 + \dots + x_n}{n}$</div>
+<div class="scroll">Phương sai: $s^2 = \frac{(x_1 - \bar x)^2 + \dots + (x_n - \bar x)^2}{n}$, độ lệch chuẩn $s = \sqrt{s^2}$</div>
+<div class="scroll">Khoảng tứ phân vị: $\Delta_Q = Q_3 - Q_1$</div>
+</div>
+<ul>
+<li>$Q_2$ là trung vị, $Q_1$ là trung vị nửa dưới, $Q_3$ là trung vị nửa trên.</li>
+<li>Số nhỏ hơn $Q_1$ − 1,5$\Delta_Q$ hoặc lớn hơn $Q_3$ + 1,5$\Delta_Q$ là <b>giá trị bất thường</b>.</li>
+</ul>
+<p class="nho"><i>Nhớ</i> Độ lệch chuẩn càng lớn thì số liệu càng phân tán.</p>
+<div class="bt"><i>Bài tập</i> Tính phương sai của 2, 4, 6.<details><summary>Xem đáp án</summary><p>Trung bình 4, phương sai (4 + 0 + 4) : 3 = $\frac83$.</p></details></div>
+</div></details>
+<details class="bai" id="bai-44"><summary><h4>Bài 44. Xác suất và xác suất có điều kiện</h4></summary><div class="nd">
+<div class="ct"><i>Công thức</i>
+<div class="scroll">$P(\overline A) = 1 - P(A)$</div>
+<div class="scroll">$P(A \cup B) = P(A) + P(B) - P(A \cap B)$</div>
+<div class="scroll">A, B độc lập: $P(AB) = P(A) \cdot P(B)$</div>
+<div class="scroll">Có điều kiện: $P(A \mid B) = \frac{P(AB)}{P(B)}$ với $P(B) &gt; 0$</div>
+<div class="scroll">Toàn phần: $P(A) = P(B)P(A \mid B) + P(\overline B)P(A \mid \overline B)$</div>
+<div class="scroll">Bayes: $P(B \mid A) = \frac{P(B)P(A \mid B)}{P(A)}$</div>
+</div>
+<p class="vd"><i>Ví dụ</i> Máy I làm 60% sản phẩm, lỗi 1%. Máy II làm 40%, lỗi 2%. Xác suất lỗi: 0,6 · 0,01 + 0,4 · 0,02 = 0,014.</p>
+<div class="bt"><i>Bài tập</i> Theo ví dụ trên, gặp một sản phẩm lỗi. Xác suất nó của máy I?<details><summary>Xem đáp án</summary><p>0,006 : 0,014 = $\frac37$.</p></details></div>
+<div class="ct"><i>Công thức</i>
+<div class="scroll">Biến ngẫu nhiên: $E(X) = \sum x_i p_i$, $V(X) = \sum x_i^2 p_i - E(X)^2$</div>
+<div class="scroll">Phân bố nhị thức: $P(X = k) = C_n^k p^k (1-p)^{n-k}$</div>
+</div>
+</div></details>
+<details class="bai" id="bai-45"><summary><h4>Bài 45. Lượng giác</h4></summary><div class="nd">
+<p>Trên <b>đường tròn lượng giác</b> bán kính 1, điểm M ứng với góc α có hoành độ $\cos\alpha$, tung độ $\sin\alpha$.</p>
+<svg class="h" viewBox="0 0 260 165" style="max-width:351px" role="img" aria-label="Đường tròn lượng giác, M có tọa độ cos alpha và sin alpha"><circle class="" cx="120" cy="85" r="60"/><path class="k" marker-end="url(#m)" d="M40 85H215"/><path class="k" marker-end="url(#m)" d="M120 158V8"/><path class="" d="M120 85L158.6 39"/><path class="r" d="M120 85H158.6"/><path class="g" d="M158.6 85V39"/><path class="d" d="M158.6 39H120"/><circle class="p" cx="158.6" cy="39" r="3"/><text x="164" y="36" class="">M</text><text x="124" y="101" class="tr">cos α</text><text x="182" y="64" class="tg">sin α</text></svg>
+<div class="ct"><i>Công thức</i>
+<div class="scroll">$180^\circ = \pi$ rad</div>
+<div class="scroll">$1 + \tan^2\alpha = \frac{1}{\cos^2\alpha}$</div>
+<div class="scroll">$\sin(a \pm b) = \sin a\cos b \pm \cos a\sin b$</div>
+<div class="scroll">$\cos(a \pm b) = \cos a\cos b \mp \sin a\sin b$</div>
+<div class="scroll">$\tan(a + b) = \frac{\tan a + \tan b}{1 - \tan a\tan b}$</div>
+<div class="scroll">$\sin 2a = 2\sin a\cos a$</div>
+<div class="scroll">$\cos 2a = \cos^2 a - \sin^2 a = 2\cos^2 a - 1 = 1 - 2\sin^2 a$</div>
+<div class="scroll">$\cos a + \cos b = 2\cos\frac{a+b}{2}\cos\frac{a-b}{2}$</div>
+<div class="scroll">$\sin a + \sin b = 2\sin\frac{a+b}{2}\cos\frac{a-b}{2}$</div>
+<div class="scroll">$\cos a\cos b = \frac12[\cos(a-b) + \cos(a+b)]$</div>
+</div>
+<ul>
+<li><b>Cos đối, sin bù, phụ chéo, khác pi tan:</b> $\cos(-a) = \cos a$, $\sin(\pi - a) = \sin a$, $\sin(\frac\pi2 - a) = \cos a$, $\tan(a + \pi) = \tan a$.</li>
+<li>sin và cos có chu kỳ $2\pi$, giá trị từ −1 đến 1. tan và cot có chu kỳ $\pi$.</li>
+</ul>
+<div class="bt"><i>Bài tập</i> Tính $\sin 75^\circ$.<details><summary>Xem đáp án</summary><p>$\sin(45^\circ + 30^\circ) = \frac{\sqrt6 + \sqrt2}{4}$.</p></details></div>
+</div></details>
+<details class="bai" id="bai-46"><summary><h4>Bài 46. Phương trình lượng giác</h4></summary><div class="nd">
+<p>Với $k \in \mathbb Z$:</p>
+<div class="ct"><i>Công thức</i>
+<div class="scroll">$\sin x = \sin\alpha$: $x = \alpha + k2\pi$ hoặc $x = \pi - \alpha + k2\pi$</div>
+<div class="scroll">$\cos x = \cos\alpha$: $x = \pm\alpha + k2\pi$</div>
+<div class="scroll">$\tan x = \tan\alpha$: $x = \alpha + k\pi$</div>
+<div class="scroll">$\cot x = \cot\alpha$: $x = \alpha + k\pi$</div>
+</div>
+<ul>
+<li>$\sin x = m$ hoặc $\cos x = m$ vô nghiệm khi $|m| &gt; 1$.</li>
+</ul>
+<div class="bt"><i>Bài tập</i> Giải $\cos x = \frac12$.<details><summary>Xem đáp án</summary><p>$x = \pm\frac\pi3 + k2\pi$, $k \in \mathbb Z$.</p></details></div>
+</div></details>
+<details class="bai" id="bai-47"><summary><h4>Bài 47. Dãy số, cấp số cộng, cấp số nhân</h4></summary><div class="nd">
+<p><b>Cấp số cộng</b> mỗi lần cộng thêm d. <b>Cấp số nhân</b> mỗi lần nhân thêm q.</p>
+<div class="scroll"><table>
+<tr><th>Loại</th><th>Số hạng thứ n</th><th>Tổng n số đầu</th></tr>
+<tr><td>Cộng</td><td>$u_1 + (n-1)d$</td><td>$\frac{n(u_1 + u_n)}{2}$</td></tr>
+<tr><td>Nhân</td><td>$u_1 q^{n-1}$</td><td>$u_1\frac{1 - q^n}{1 - q}$ ($q \ne 1$)</td></tr>
+</table></div>
+<div class="ct"><i>Công thức</i>
+<div class="scroll">Nhân lùi vô hạn ($|q| &lt; 1$): $S = \frac{u_1}{1-q}$</div>
+</div>
+<p class="vd"><i>Ví dụ</i> 1 + 2 + ... + 100 = 100 · 101 : 2 = 5050.</p>
+<div class="ct"><i>Công thức</i>
+<div class="scroll">Lãi kép: $A(1 + r)^n$</div>
+</div>
+<div class="bt"><i>Bài tập</i> Cấp số cộng có $u_1 = 3$, d = 4. Tính $u_{10}$ và $S_{10}$.<details><summary>Xem đáp án</summary><p>$u_{10} = 39$, $S_{10} = 10 \cdot 42 : 2 = 210$.</p></details></div>
+</div></details>
+<details class="bai" id="bai-48"><summary><h4>Bài 48. Giới hạn và hàm số liên tục</h4></summary><div class="nd">
+<p><b>Giới hạn</b> là giá trị mà hàm số tiến sát tới, dù có khi không chạm tới.</p>
+<div class="ct"><i>Công thức</i>
+<div class="scroll">$\lim \frac1n = 0$, $\lim q^n = 0$ khi $|q| &lt; 1$</div>
+<div class="scroll">$\lim_{x \to 0} \frac{\sin x}{x} = 1$</div>
+</div>
+<ul>
+<li>Dạng $\frac00$: phân tích nhân tử hoặc nhân liên hợp để rút gọn.</li>
+<li>Dạng $\frac\infty\infty$: chia cả tử và mẫu cho lũy thừa cao nhất.</li>
+</ul>
+<p class="vd"><i>Ví dụ</i> $\lim_{x \to 2} \frac{x^2 - 4}{x - 2} = \lim_{x \to 2}(x + 2) = 4$.</p>
+<div class="ct"><i>Công thức</i>
+<div class="scroll">f liên tục tại $x_0$ khi $\lim_{x \to x_0} f(x) = f(x_0)$</div>
+</div>
+<ul>
+<li>Nếu f liên tục trên $[a; b]$ và $f(a) \cdot f(b) &lt; 0$ thì phương trình f(x) = 0 có nghiệm trong $(a; b)$.</li>
+</ul>
+<div class="bt"><i>Bài tập</i> Tính $\lim \frac{3n^2 + 1}{n^2 - 2n}$.<details><summary>Xem đáp án</summary><p>Chia cho $n^2$, được 3.</p></details></div>
+</div></details>
+<details class="bai" id="bai-49"><summary><h4>Bài 49. Mũ và logarit</h4></summary><div class="nd">
+<p><b>Logarit</b> hỏi: "mũ mấy thì ra?". $\log_2 8 = 3$ vì $2^3 = 8$.</p>
+<div class="ct"><i>Công thức</i>
+<div class="scroll">$\log_a b = c \iff a^c = b$ ($0 &lt; a \ne 1$, $b &gt; 0$)</div>
+<div class="scroll">$a^{\frac{m}{n}} = \sqrt[n]{a^m}$ ($a &gt; 0$)</div>
+<div class="scroll">$\log_a(xy) = \log_a x + \log_a y$</div>
+<div class="scroll">$\log_a\frac{x}{y} = \log_a x - \log_a y$</div>
+<div class="scroll">$\log_a x^k = k\log_a x$</div>
+<div class="scroll">Đổi cơ số: $\log_a b = \frac{\log_c b}{\log_c a}$</div>
+</div>
+<ul>
+<li>$\ln x$ là logarit cơ số e ≈ 2,718. $\log x$ là cơ số 10.</li>
+<li>Cơ số a &gt; 1 thì hàm đồng biến. Cơ số 0 &lt; a &lt; 1 thì nghịch biến, giải bất phương trình phải <b>đổi chiều</b>.</li>
+</ul>
+<p class="vd"><i>Ví dụ</i> $3^{x+1} = 27 = 3^3$ nên $x = 2$.</p>
+<p class="nho"><i>Nhớ</i> Giải phương trình logarit nhớ đặt điều kiện: biểu thức trong log phải dương.</p>
+<div class="bt"><i>Bài tập</i> Giải $\log_2(x - 1) &gt; 3$.<details><summary>Xem đáp án</summary><p>$x - 1 &gt; 8$, nên $x &gt; 9$.</p></details></div>
+</div></details>
+<details class="bai" id="bai-50"><summary><h4>Bài 50. Đạo hàm</h4></summary><div class="nd">
+<p><b>Đạo hàm</b> đo tốc độ thay đổi tức thời. Trên đồ thị, $f'(x_0)$ là hệ số góc của tiếp tuyến.</p>
+<svg class="h" viewBox="0 0 250 155" style="max-width:337px" role="img" aria-label="Tiếp tuyến của đồ thị tại một điểm"><path class="k" marker-end="url(#m)" d="M15 145H235"/><path class="k" marker-end="url(#m)" d="M25 152V8"/><path class="" d="M20 130Q110 130 200 20"/><path class="r" d="M40 145L190 53.6"/><circle class="p" cx="110" cy="102.5" r="3"/><text x="116" y="120" class="">x₀</text><text x="192" y="62" class="tr">tiếp tuyến</text></svg>
+<div class="ct"><i>Công thức</i>
+<div class="scroll">$f'(x_0) = \lim_{x \to x_0}\frac{f(x) - f(x_0)}{x - x_0}$</div>
+</div>
+<div class="scroll"><table>
+<tr><th>Hàm</th><th>Đạo hàm</th></tr>
+<tr><td>$x^n$</td><td>$nx^{n-1}$</td></tr>
+<tr><td>$\frac1x$</td><td>$-\frac{1}{x^2}$</td></tr>
+<tr><td>$\sqrt x$</td><td>$\frac{1}{2\sqrt x}$</td></tr>
+<tr><td>$\sin x$</td><td>$\cos x$</td></tr>
+<tr><td>$\cos x$</td><td>$-\sin x$</td></tr>
+<tr><td>$\tan x$</td><td>$\frac{1}{\cos^2 x}$</td></tr>
+<tr><td>$\cot x$</td><td>$-\frac{1}{\sin^2 x}$</td></tr>
+<tr><td>$e^x$</td><td>$e^x$</td></tr>
+<tr><td>$a^x$</td><td>$a^x\ln a$</td></tr>
+<tr><td>$\ln x$</td><td>$\frac1x$</td></tr>
+<tr><td>$\log_a x$</td><td>$\frac{1}{x\ln a}$</td></tr>
+</table></div>
+<div class="ct"><i>Công thức</i>
+<div class="scroll">$(u \pm v)' = u' \pm v'$, $(uv)' = u'v + uv'$</div>
+<div class="scroll">$\left(\frac{u}{v}\right)' = \frac{u'v - uv'}{v^2}$</div>
+<div class="scroll">Hàm hợp: $[f(u)]' = f'(u) \cdot u'$</div>
+<div class="scroll">Tiếp tuyến tại $x_0$: $y = f'(x_0)(x - x_0) + f(x_0)$</div>
+</div>
+<p class="vd"><i>Ví dụ</i> $(x^2 + 1)^3$ có đạo hàm $3(x^2+1)^2 \cdot 2x = 6x(x^2+1)^2$.</p>
+<ul>
+<li>Chuyển động: vận tốc $v = s'(t)$, gia tốc $a = v'(t)$.</li>
+</ul>
+<div class="bt"><i>Bài tập</i> Viết tiếp tuyến của $y = x^2$ tại x = 3.<details><summary>Xem đáp án</summary><p>$y' = 6$, y = 9, được $y = 6x - 9$.</p></details></div>
+</div></details>
+<details class="bai" id="bai-51"><summary><h4>Bài 51. Khảo sát hàm số</h4></summary><div class="nd">
+<svg class="h" viewBox="0 0 240 145" style="max-width:324px" role="img" aria-label="Đồ thị có một cực đại và một cực tiểu"><path class="" d="M20 130C80 -60 140 210 210 20"/><path class="r" d="M48 58H98M126 92H176"/><circle class="p" cx="73" cy="58" r="3"/><circle class="p" cx="151" cy="92" r="3"/><text x="45" y="46" class="">cực đại</text><text x="128" y="112" class="">cực tiểu</text></svg>
+<ul>
+<li>$f' &gt; 0$ trên khoảng nào thì hàm <b>đồng biến</b> (đi lên) trên khoảng đó. $f' &lt; 0$ thì <b>nghịch biến</b> (đi xuống).</li>
+<li><b>Cực đại:</b> $f'$ đổi từ + sang −. <b>Cực tiểu:</b> đổi từ − sang +.</li>
+<li><b>Lớn nhất, nhỏ nhất trên [a; b]:</b> tính f tại a, b và các điểm trong khoảng có $f' = 0$ hoặc không có đạo hàm, rồi so sánh.</li>
+</ul>
+<div class="ct"><i>Công thức</i>
+<div class="scroll">Tiệm cận đứng $x = x_0$: $\lim f(x) = \pm\infty$ khi $x \to x_0$ (một phía)</div>
+<div class="scroll">Tiệm cận ngang $y = y_0$: $\lim_{x \to \pm\infty} f(x) = y_0$</div>
+<div class="scroll">Tiệm cận xiên $y = ax + b$: $\lim_{x \to \pm\infty}[f(x) - (ax + b)] = 0$</div>
+</div>
+<p>Các bước vẽ đồ thị: tập xác định, đạo hàm, bảng biến thiên, tiệm cận, vài điểm đặc biệt, vẽ.</p>
+<p class="vd"><i>Ví dụ</i> $y = x^3 - 3x$: $y' = 3x^2 - 3 = 0$ tại $x = \pm1$. Cực đại (−1; 2), cực tiểu (1; −2).</p>
+<div class="bt"><i>Bài tập</i> Tìm các tiệm cận của $y = \frac{2x + 1}{x - 3}$.<details><summary>Xem đáp án</summary><p>Đứng x = 3, ngang y = 2.</p></details></div>
+</div></details>
+<details class="bai" id="bai-52"><summary><h4>Bài 52. Nguyên hàm và tích phân</h4></summary><div class="nd">
+<p><b>Nguyên hàm</b> là đạo hàm làm ngược: $F' = f$. <b>Tích phân</b> cộng vô số lát mỏng để ra diện tích, thể tích.</p>
+<svg class="h" viewBox="0 0 250 145" style="max-width:337px" role="img" aria-label="Diện tích dưới đồ thị từ a đến b"><path class="f" d="M60 120V72Q110 15 190 50V120Z"/><path class="k" marker-end="url(#m)" d="M10 120H235"/><path class="k" marker-end="url(#m)" d="M25 135V10"/><path class="r" d="M60 72Q110 15 190 50"/><path class="d" d="M60 120V72M190 120V50"/><text x="56" y="137" class="">a</text><text x="186" y="137" class="">b</text><text x="115" y="88" class="">S</text><text x="150" y="28" class="tr">y = f(x)</text></svg>
+<div class="ct"><i>Công thức</i>
+<div class="scroll">$\int x^n dx = \frac{x^{n+1}}{n+1} + C$ ($n \ne -1$)</div>
+<div class="scroll">$\int \frac1x dx = \ln|x| + C$</div>
+<div class="scroll">$\int e^x dx = e^x + C$, $\int a^x dx = \frac{a^x}{\ln a} + C$</div>
+<div class="scroll">$\int \cos x\,dx = \sin x + C$, $\int \sin x\,dx = -\cos x + C$</div>
+<div class="scroll">$\int \frac{dx}{\cos^2 x} = \tan x + C$, $\int \frac{dx}{\sin^2 x} = -\cot x + C$</div>
+<div class="scroll">Newton–Leibniz: $\int_a^b f(x)dx = F(b) - F(a)$</div>
+<div class="scroll">Từng phần: $\int u\,dv = uv - \int v\,du$</div>
+<div class="scroll">Diện tích giữa hai đường: $S = \int_a^b |f(x) - g(x)|dx$</div>
+<div class="scroll">Thể tích khi quay quanh Ox: $V = \pi\int_a^b f^2(x)dx$</div>
+</div>
+<p class="vd"><i>Ví dụ</i> $\int_0^2 x^2 dx = \frac{2^3}{3} - 0 = \frac83$.</p>
+<div class="bt"><i>Bài tập</i> Tính diện tích giữa $y = x^2$ và $y = x$.<details><summary>Xem đáp án</summary><p>Cắt nhau tại 0 và 1. $S = \int_0^1 (x - x^2)dx = \frac12 - \frac13 = \frac16$.</p></details></div>
+</div></details>
+<details class="bai" id="bai-53"><summary><h4>Bài 53. Số phức (mở rộng)</h4></summary><div class="nd">
+<p>Phần này có trong chương trình cũ, chương trình 2018 không còn bắt buộc. Người ta đặt $i^2 = -1$ để lấy được căn của số âm.</p>
+<div class="ct"><i>Công thức</i>
+<div class="scroll">$z = a + bi$, liên hợp $\bar z = a - bi$, môđun $|z| = \sqrt{a^2 + b^2}$</div>
+<div class="scroll">$z \cdot \bar z = |z|^2$</div>
+</div>
+<p class="vd"><i>Ví dụ</i> $(1 + 2i)(3 - i) = 3 - i + 6i - 2i^2 = 5 + 5i$.</p>
+<ul>
+<li>Phương trình bậc hai hệ số thực có $\Delta &lt; 0$ thì có hai nghiệm phức $x = \frac{-b \pm i\sqrt{|\Delta|}}{2a}$.</li>
+</ul>
+<div class="bt"><i>Bài tập</i> Giải $x^2 + 2x + 5 = 0$ trên tập số phức.<details><summary>Xem đáp án</summary><p>$\Delta = -16$, $x = -1 \pm 2i$.</p></details></div>
+</div></details>
+<h3>Hình học</h3>
+<details class="bai" id="bai-54"><summary><h4>Bài 54. Hệ thức lượng trong tam giác bất kỳ</h4></summary><div class="nd">
+<p>Tam giác ABC có cạnh a, b, c đối diện góc A, B, C. R là bán kính đường tròn ngoại tiếp, r là nội tiếp, p là nửa chu vi.</p>
+<div class="ct"><i>Công thức</i>
+<div class="scroll">Côsin: $a^2 = b^2 + c^2 - 2bc\cos A$</div>
+<div class="scroll">Sin: $\frac{a}{\sin A} = \frac{b}{\sin B} = \frac{c}{\sin C} = 2R$</div>
+<div class="scroll">$S = \frac12 ab\sin C = \frac{abc}{4R} = pr$</div>
+<div class="scroll">Heron: $S = \sqrt{p(p-a)(p-b)(p-c)}$</div>
+<div class="scroll">Trung tuyến: $m_a^2 = \frac{2(b^2 + c^2) - a^2}{4}$</div>
+</div>
+<p class="nho"><i>Nhớ</i> Khi A = 90° thì cos A = 0, định lý côsin trở thành Pythagore.</p>
+<div class="bt"><i>Bài tập</i> b = 5, c = 8, A = 60°. Tính a.<details><summary>Xem đáp án</summary><p>$a^2 = 25 + 64 - 40 = 49$, nên a = 7.</p></details></div>
+</div></details>
+<details class="bai" id="bai-55"><summary><h4>Bài 55. Vectơ</h4></summary><div class="nd">
+<p><b>Vectơ</b> là mũi tên có hướng và độ dài.</p>
+<svg class="h" viewBox="0 0 250 130" style="max-width:337px" role="img" aria-label="Cộng hai vectơ theo quy tắc hình bình hành"><path class="k" marker-end="url(#m)" d="M30 110H150"/><path class="k" marker-end="url(#m)" d="M30 110L85 30"/><path class="d" d="M85 30H205L150 110"/><path class="r" marker-end="url(#m)" d="M30 110L203 31"/><text x="90" y="126" class="">a</text><text x="42" y="66" class="">b</text><text x="88" y="62" class="tr">a + b</text></svg>
+<div class="ct"><i>Công thức</i>
+<div class="scroll">Ba điểm: $\overrightarrow{AB} + \overrightarrow{BC} = \overrightarrow{AC}$</div>
+<div class="scroll">Hiệu: $\overrightarrow{AB} - \overrightarrow{AC} = \overrightarrow{CB}$</div>
+<div class="scroll">Trung điểm I của AB: $\overrightarrow{IA} + \overrightarrow{IB} = \vec 0$</div>
+<div class="scroll">Trọng tâm G: $\overrightarrow{GA} + \overrightarrow{GB} + \overrightarrow{GC} = \vec 0$</div>
+<div class="scroll">Tích vô hướng: $\vec a \cdot \vec b = |\vec a||\vec b|\cos(\vec a, \vec b)$</div>
+</div>
+<ul>
+<li>$\vec a \perp \vec b$ khi $\vec a \cdot \vec b = 0$. Cùng phương với $\vec b \ne \vec 0$ khi $\vec a = k\vec b$.</li>
+</ul>
+<div class="ct"><i>Công thức</i>
+<div class="scroll">Tọa độ: $\vec a \cdot \vec b = x_1x_2 + y_1y_2$, $|\vec a| = \sqrt{x^2 + y^2}$</div>
+</div>
+<div class="bt"><i>Bài tập</i> $\vec a = (3; 4)$, $\vec b = (4; -3)$. Hai vectơ có vuông góc không?<details><summary>Xem đáp án</summary><p>12 − 12 = 0 nên vuông góc.</p></details></div>
+</div></details>
+<details class="bai" id="bai-56"><summary><h4>Bài 56. Đường thẳng và đường tròn trong mặt phẳng Oxy</h4></summary><div class="nd">
+<div class="ct"><i>Công thức</i>
+<div class="scroll">$\overrightarrow{AB} = (x_B - x_A; y_B - y_A)$</div>
+<div class="scroll">Đường thẳng qua $M(x_0; y_0)$, pháp tuyến $(a; b)$: $a(x - x_0) + b(y - y_0) = 0$</div>
+<div class="scroll">Tham số, chỉ phương $(u; v)$: $x = x_0 + ut$, $y = y_0 + vt$</div>
+<div class="scroll">Khoảng cách từ M đến $ax + by + c = 0$: $d = \frac{|ax_0 + by_0 + c|}{\sqrt{a^2 + b^2}}$</div>
+<div class="scroll">Góc hai đường: $\cos\varphi = \frac{|a_1a_2 + b_1b_2|}{\sqrt{a_1^2 + b_1^2}\sqrt{a_2^2 + b_2^2}}$</div>
+<div class="scroll">Đường tròn tâm $I(a; b)$: $(x - a)^2 + (y - b)^2 = R^2$</div>
+<div class="scroll">Dạng $x^2 + y^2 - 2ax - 2by + c = 0$: $R = \sqrt{a^2 + b^2 - c}$</div>
+</div>
+<ul>
+<li>Đường thẳng tiếp xúc đường tròn khi khoảng cách từ tâm đến nó bằng R.</li>
+</ul>
+<div class="bt"><i>Bài tập</i> Khoảng cách từ (1; 2) đến $3x + 4y - 1 = 0$?<details><summary>Xem đáp án</summary><p>$|3 + 8 - 1| : 5 = 2$.</p></details></div>
+</div></details>
+<details class="bai" id="bai-57"><summary><h4>Bài 57. Ba đường conic</h4></summary><div class="nd">
+<svg class="h" viewBox="0 0 260 145" style="max-width:351px" role="img" aria-label="Elip với hai tiêu điểm F1 và F2"><ellipse cx="130" cy="72" rx="95" ry="57"/><path class="r" d="M54 72L160 17.9L206 72"/><circle class="p" cx="54" cy="72" r="3"/><circle class="p" cx="206" cy="72" r="3"/><circle class="p" cx="160" cy="17.9" r="3"/><text x="46" y="92" class="">F₁</text><text x="198" y="92" class="">F₂</text><text x="166" y="14" class="">M</text></svg>
+<div class="ct"><i>Công thức</i>
+<div class="scroll">Elip: $\frac{x^2}{a^2} + \frac{y^2}{b^2} = 1$, $c^2 = a^2 - b^2$, $MF_1 + MF_2 = 2a$</div>
+<div class="scroll">Hypebol: $\frac{x^2}{a^2} - \frac{y^2}{b^2} = 1$, $c^2 = a^2 + b^2$, $|MF_1 - MF_2| = 2a$</div>
+<div class="scroll">Parabol: $y^2 = 2px$, tiêu điểm $F(\frac p2; 0)$, đường chuẩn $x = -\frac p2$</div>
+</div>
+<p class="vd"><i>Ví dụ</i> Quỹ đạo các hành tinh gần đúng là elip, Mặt Trời nằm ở một tiêu điểm.</p>
+<div class="bt"><i>Bài tập</i> Elip $\frac{x^2}{25} + \frac{y^2}{9} = 1$ có tiêu điểm ở đâu?<details><summary>Xem đáp án</summary><p>c = 4, nên (−4; 0) và (4; 0).</p></details></div>
+</div></details>
+<details class="bai" id="bai-58"><summary><h4>Bài 58. Hình không gian: quan hệ song song</h4></summary><div class="nd">
+<p>Ba điểm không thẳng hàng xác định một mặt phẳng. Hai đường thẳng trong không gian có thể cắt nhau, song song, trùng nhau, hoặc <b>chéo nhau</b> (không cùng nằm trên mặt phẳng nào).</p>
+<ul>
+<li><b>Đường // mặt:</b> d không nằm trong (P) và song song với một đường nằm trong (P).</li>
+<li><b>Mặt // mặt:</b> (P) chứa hai đường cắt nhau cùng song song với (Q).</li>
+<li><b>Giao tuyến:</b> tìm hai điểm chung của hai mặt phẳng rồi nối lại.</li>
+<li>Hai mặt phẳng song song bị mặt thứ ba cắt thì hai giao tuyến song song.</li>
+<li><b>Vẽ hình:</b> nét thấy vẽ liền, nét khuất vẽ đứt. Song song và trung điểm được giữ nguyên.</li>
+</ul>
+<div class="bt"><i>Bài tập</i> Chóp S.ABCD có M, N là trung điểm SA, SB. MN song song với mặt nào?<details><summary>Xem đáp án</summary><p>MN // AB nên MN // (ABCD). MN cũng // (SCD) nếu AB // CD.</p></details></div>
+</div></details>
+<details class="bai" id="bai-59"><summary><h4>Bài 59. Hình không gian: quan hệ vuông góc</h4></summary><div class="nd">
+<svg class="h" viewBox="0 0 250 170" style="max-width:337px" role="img" aria-label="Hình chóp S.ABCD có SA vuông góc với đáy"><path class="" d="M80 15L45 150H165L205 105ZM80 15L165 150"/><path class="d" d="M80 105L45 150M80 105H205"/><path class="dr" d="M80 15V105"/><text x="74" y="12" class="">S</text><text x="86" y="100" class="">A</text><text x="30" y="160" class="">B</text><text x="168" y="164" class="">C</text><text x="210" y="110" class="">D</text></svg>
+<div class="ct"><i>Công thức</i>
+<div class="scroll">$d \perp (P)$ khi d vuông góc với <b>hai đường cắt nhau</b> trong (P)</div>
+<div class="scroll">$(P) \perp (Q)$ khi (P) chứa một đường vuông góc với (Q)</div>
+</div>
+<ul>
+<li><b>Định lý ba đường vuông góc:</b> đường a nằm trong (P), d' là hình chiếu của d lên (P). Khi đó $a \perp d \iff a \perp d'$.</li>
+<li><b>Góc giữa đường và mặt:</b> góc giữa đường đó và hình chiếu của nó.</li>
+<li><b>Góc giữa hai mặt:</b> góc giữa hai đường nằm trong mỗi mặt và cùng vuông góc với giao tuyến tại một điểm.</li>
+<li><b>Khoảng cách từ điểm đến mặt:</b> độ dài đoạn vuông góc hạ xuống mặt đó.</li>
+</ul>
+<p class="vd"><i>Ví dụ</i> SA vuông góc đáy, H là hình chiếu của A lên BC, SA = h, AH = m. Khoảng cách từ A đến (SBC) là d với $\frac{1}{d^2} = \frac{1}{h^2} + \frac{1}{m^2}$.</p>
+<div class="bt"><i>Bài tập</i> SA vuông góc đáy, SA = AB = a. Góc giữa SB và đáy?<details><summary>Xem đáp án</summary><p>Góc SBA, tan = 1 nên 45°.</p></details></div>
+</div></details>
+<details class="bai" id="bai-60"><summary><h4>Bài 60. Thể tích khối đa diện và khối tròn xoay</h4></summary><div class="nd">
+<div class="ct"><i>Công thức</i>
+<div class="scroll">Chóp: $V = \frac13 S_{đáy} \cdot h$</div>
+<div class="scroll">Lăng trụ: $V = S_{đáy} \cdot h$</div>
+<div class="scroll">Tỉ số trong chóp tam giác: $\frac{V_{S.A'B'C'}}{V_{S.ABC}} = \frac{SA'}{SA} \cdot \frac{SB'}{SB} \cdot \frac{SC'}{SC}$</div>
+<div class="scroll">Tam giác đều cạnh a: $S = \frac{a^2\sqrt3}{4}$, đường cao $\frac{a\sqrt3}{2}$</div>
+<div class="scroll">Trụ $\pi r^2h$, nón $\frac13\pi r^2h$, cầu $\frac43\pi r^3$</div>
+<div class="scroll">Khoảng cách từ đỉnh đến mặt: $h = \frac{3V}{S}$</div>
+</div>
+<div class="bt"><i>Bài tập</i> Chóp có đáy vuông cạnh a, SA vuông góc đáy, SA = 3a. Tính thể tích.<details><summary>Xem đáp án</summary><p>$\frac13 \cdot a^2 \cdot 3a = a^3$.</p></details></div>
+</div></details>
+<details class="bai" id="bai-61"><summary><h4>Bài 61. Tọa độ trong không gian Oxyz</h4></summary><div class="nd">
+<svg class="h" viewBox="0 0 230 155" style="max-width:310px" role="img" aria-label="Hệ trục tọa độ Oxyz với điểm M"><path class="k" marker-end="url(#m)" d="M90 95H215"/><path class="k" marker-end="url(#m)" d="M90 95V8"/><path class="k" marker-end="url(#m)" d="M90 95L25 148"/><path class="d" d="M90 95L135 125V55M135 125L160 95M135 125H53"/><circle class="p" cx="135" cy="55" r="3"/><text x="142" y="54" class="">M</text><text x="76" y="92" class="">O</text><text x="12" y="145" class="">x</text><text x="216" y="110" class="">y</text><text x="98" y="16" class="">z</text></svg>
+<div class="ct"><i>Công thức</i>
+<div class="scroll">$\vec a \cdot \vec b = x_1x_2 + y_1y_2 + z_1z_2$</div>
+<div class="scroll">Tích có hướng: $[\vec a, \vec b] = (y_1z_2 - z_1y_2;\ z_1x_2 - x_1z_2;\ x_1y_2 - y_1x_2)$</div>
+</div>
+<ul>
+<li>Tích có hướng cho một vectơ vuông góc với cả hai vectơ ban đầu.</li>
+</ul>
+<div class="ct"><i>Công thức</i>
+<div class="scroll">Mặt phẳng: $A(x - x_0) + B(y - y_0) + C(z - z_0) = 0$, pháp tuyến $(A; B; C)$</div>
+<div class="scroll">Đoạn chắn: $\frac xa + \frac yb + \frac zc = 1$</div>
+<div class="scroll">Đường thẳng: $\frac{x - x_0}{u} = \frac{y - y_0}{v} = \frac{z - z_0}{w}$ (u, v, w khác 0)</div>
+<div class="scroll">Mặt cầu: $(x-a)^2 + (y-b)^2 + (z-c)^2 = R^2$</div>
+<div class="scroll">Từ điểm đến mặt: $d = \frac{|Ax_0 + By_0 + Cz_0 + D|}{\sqrt{A^2 + B^2 + C^2}}$</div>
+<div class="scroll">Góc hai mặt: $\cos\varphi = \frac{|\vec n_1 \cdot \vec n_2|}{|\vec n_1||\vec n_2|}$</div>
+<div class="scroll">Góc đường và mặt: $\sin\varphi = \frac{|\vec u \cdot \vec n|}{|\vec u||\vec n|}$</div>
+</div>
+<div class="bt"><i>Bài tập</i> Viết mặt phẳng qua (1; 0; 2), pháp tuyến (2; 1; −1).<details><summary>Xem đáp án</summary><p>$2(x-1) + y - (z-2) = 0$, tức $2x + y - z = 0$.</p></details></div>
+</div></details>
+</details>
+</main>
+<script src="vendor/katex/katex.min.js"></script><script src="vendor/katex/mhchem.min.js"></script><script src="vendor/katex/auto-render.min.js"></script><script src="js/app.js"></script>
+</body></html>

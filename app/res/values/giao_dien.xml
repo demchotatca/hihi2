@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="nen">#1449C4</color>
+    <style name="Chinh" parent="@android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:colorPrimary">#1449C4</item>
+        <item name="android:colorAccent">#1449C4</item>
+        <item name="android:statusBarColor">#0F3A9E</item>
+        <item name="android:windowBackground">@android:color/white</item>
+    </style>
+</resources>

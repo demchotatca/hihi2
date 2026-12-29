@@ -1,0 +1,11 @@
+# Khoa học
+
+> Tài liệu 5 môn từ lớp 1 đến lớp 12 bằng tiếng Việt. Công thức viết bằng LaTeX trong dấu $.
+
+## Nội dung
+
+- [Toán](https://raw.githubusercontent.com/demchotatca/hihi2/main/md/toan.md): Con số, chữ x, hình học, lượng giác, đạo hàm, tích phân (61 bài)
+- [Tiếng Anh](https://raw.githubusercontent.com/demchotatca/hihi2/main/md/anh.md): Từ vựng, 12 thì, câu, phát âm, đọc và viết (46 bài)
+- [Vật lí](https://raw.githubusercontent.com/demchotatca/hihi2/main/md/li.md): Lực, ánh sáng, điện, sóng, khí, hạt nhân (37 bài)
+- [Hóa học](https://raw.githubusercontent.com/demchotatca/hihi2/main/md/hoa.md): Nguyên tử, phương trình, acid, base, hữu cơ (36 bài)
+- [Sinh học](https://raw.githubusercontent.com/demchotatca/hihi2/main/md/sinh.md): Tế bào, cơ thể người, di truyền, tiến hóa, sinh thái (39 bài)
