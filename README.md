@@ -6,6 +6,7 @@ Tài liệu 5 môn từ lớp 1 đến lớp 12 bằng tiếng Việt: Toán, Ti
 - **Mẫu piano và guitar thật:** [am-thanh/README.md](am-thanh/README.md) · [Nghe từng nốt](https://demchotatca.github.io/hihi2/am-thanh/thu.html).
 - **Web:** https://demchotatca.github.io/hihi2/
 - **App Android:** [KhoaHoc.apk](https://github.com/demchotatca/hihi2/raw/main/tai/KhoaHoc.apk) (Android 6 trở lên)
+- **Làm Nhạc:** https://demchotatca.github.io/hihi2/nhac/ — soạn nhạc, đàn piano/guitar, hợp âm ([hướng dẫn](nhac/README.md), [ghi công](nhac/GHI-CONG.md)).
 - **Các lần cập nhật:** [THAYDOI.md](THAYDOI.md)
 
 ## Bản chữ cho AI đọc

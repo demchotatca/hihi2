@@ -10,6 +10,7 @@
 - App 2 = **Anh Hùng Và Quái Vật**.
 - App 3 = **Plants vs. Zombies / PVZ**.
 - **Khoa học là mục riêng**, không đổi tên thành App 2; giữ đủ 219 bài thuộc Toán, Tiếng Anh, Vật lí, Hóa học, Sinh học.
+- **Làm Nhạc là mục riêng** ở `nhac/` (soạn, tập, hợp âm, bài Beethoven/Mozart), không phải App 4. Đọc [nhac/README.md](nhac/README.md) trước khi sửa. Dữ liệu ở localStorage khoá `nhac.v1.*`.
 - Bộ âm thanh piano/guitar ở `am-thanh/`; đây là tài nguyên để tích hợp, không thay thế một trong ba game.
 
 Game gốc đã được tích hợp vào hihi2. Không đọc nhánh main của `demchotatca/12sq` rồi kết luận rằng không có game: nhánh đó đã chuyển sang thông báo ngừng hoạt động. Mốc nguồn cũ để đối chiếu là `b880abc069a996820982970b78067e0fa62ebabc`, thư mục `choi-486255322fccf428/`, lõi `ma-nguon/12sq.js`, PVZ `choi-486255322fccf428/app3/`. Mã đang bảo trì là mã trong **hihi2**, đã có các chỉnh sửa offline sau mốc đó.
@@ -106,6 +107,7 @@ Chạy từ thư mục gốc:
 ```sh
 node tests/save-isolation.cjs
 node tests/offline-resume.cjs
+node tests/nhac.mjs
 ```
 
 Bài Java độc lập (cần JDK):

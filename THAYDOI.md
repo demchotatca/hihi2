@@ -1,5 +1,60 @@
 # Các lần cập nhật
 
+## Bản 5 (2026-12-31)
+
+Tổng: thêm 46, sửa 4, xóa 0 file.
+
+- Thêm: `nhac/GHI-CONG.md`
+- Thêm: `nhac/README.md`
+- Thêm: `nhac/bai/b-2-1-1.json`
+- Thêm: `nhac/bai/b-49-2-1.json`
+- Thêm: `nhac/bai/b-49-2-2.json`
+- Thêm: `nhac/bai/b-79-3.json`
+- Thêm: `nhac/bai/b-appas3.json`
+- Thêm: `nhac/bai/b-elise.json`
+- Thêm: `nhac/bai/b-moon1.json`
+- Thêm: `nhac/bai/b-moon2.json`
+- Thêm: `nhac/bai/b-moon3.json`
+- Thêm: `nhac/bai/b-ode.json`
+- Thêm: `nhac/bai/b-path1.json`
+- Thêm: `nhac/bai/b-path2.json`
+- Thêm: `nhac/bai/b-path3.json`
+- Thêm: `nhac/bai/b-rondo129.json`
+- Thêm: `nhac/bai/b-sym5.json`
+- Thêm: `nhac/bai/b-woo82.json`
+- Thêm: `nhac/bai/g-elise.json`
+- Thêm: `nhac/bai/g-moon.json`
+- Thêm: `nhac/bai/g-path2.json`
+- Thêm: `nhac/bai/g-sym5.json`
+- Thêm: `nhac/bai/g-twinkle-all.json`
+- Thêm: `nhac/bai/g-twinkle.json`
+- Thêm: `nhac/bai/index.json`
+- Thêm: `nhac/bai/m-331-m.json`
+- Thêm: `nhac/bai/m-331-t.json`
+- Thêm: `nhac/bai/m-453a.json`
+- Thêm: `nhac/bai/m-545-1.json`
+- Thêm: `nhac/bai/m-545-2.json`
+- Thêm: `nhac/bai/m-545-3.json`
+- Thêm: `nhac/bai/m-574.json`
+- Thêm: `nhac/bai/m-k2.json`
+- Thêm: `nhac/bai/m-k6.json`
+- Thêm: `nhac/bai/m-turca.json`
+- Thêm: `nhac/bieu-tuong.svg`
+- Thêm: `nhac/font/OFL.txt`
+- Thêm: `nhac/font/ky-hieu.woff2`
+- Thêm: `nhac/index.html`
+- Thêm: `nhac/js/app.js`
+- Thêm: `nhac/js/ban-nhac.js`
+- Thêm: `nhac/js/kho.js`
+- Thêm: `nhac/js/ly-thuyet.js`
+- Thêm: `nhac/js/may-choi.js`
+- Thêm: `nhac/js/tieng.js`
+- Thêm: `nhac/nhac.css`
+- Sửa: `CLAUDE.md`
+- Sửa: `index.html`
+- Sửa: `suite.css`
+- Sửa: `suite.js`
+
 ## Bản 4 (2026-12-30)
 
 Tổng: thêm 73, sửa 0, xóa 0 file.

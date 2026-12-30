@@ -2,9 +2,9 @@
 window.__suiteDeferUpdate=fn=>{if(active)deferredUpdate=fn;else fn()};
 function flush(){try{frame.contentWindow.__sqCheckpoint?.();return frame.contentWindow.__suiteFlush?.()!==false}catch(e){console.error(e);return false}}
 function home(){if(!flush()){alert('Chưa lưu được dữ liệu. Hãy thử lại trước khi đóng app.');return;}frame.src='about:blank';workspace.hidden=true;launch.hidden=false;active=0;document.title='Ứng dụng của tôi';if(deferredUpdate){const fn=deferredUpdate;deferredUpdate=null;fn()}}
-function open(n){active=n;frame.src=n==='khoahoc'?'khoahoc/index.html':'app'+n+'/index.html';launch.hidden=true;workspace.hidden=false;document.title=n==='khoahoc'?'Khoa học':names[n]}
+function open(n){active=n;frame.src=n==='khoahoc'||n==='nhac'?n+'/index.html':'app'+n+'/index.html';launch.hidden=true;workspace.hidden=false;document.title=n==='khoahoc'?'Khoa học':n==='nhac'?'Làm Nhạc':names[n]}
 window.__suiteHome=()=>{if(active){home();return true}return false};document.getElementById('home').onclick=home;
-document.querySelectorAll('[data-open]').forEach(b=>b.onclick=()=>open(b.dataset.open==='khoahoc'?'khoahoc':Number(b.dataset.open)));
+document.querySelectorAll('[data-open]').forEach(b=>b.onclick=()=>open(['khoahoc','nhac'].includes(b.dataset.open)?b.dataset.open:Number(b.dataset.open)));
 addEventListener('message',e=>{if(e.origin===location.origin&&e.source===frame.contentWindow&&e.data?.type==='suite-home')home()});
 addEventListener('pagehide',flush);document.addEventListener('visibilitychange',()=>{if(document.hidden)flush()});
 const rows=document.getElementById('save-rows'),note=document.getElementById('save-note'),input=document.getElementById('import');
