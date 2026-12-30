@@ -2,6 +2,8 @@
 
 Tài liệu 5 môn từ lớp 1 đến lớp 12 bằng tiếng Việt: Toán, Tiếng Anh, Vật lí, Hóa học, Sinh học.
 
+- **Hướng dẫn Claude / GPT:** [CLAUDE.md](CLAUDE.md) — cấu trúc ba game, lưu dữ liệu riêng, cập nhật tải tiếp, cách dựng/phát hành.
+- **Mẫu piano và guitar thật:** [am-thanh/README.md](am-thanh/README.md) · [Nghe từng nốt](https://demchotatca.github.io/hihi2/am-thanh/thu.html).
 - **Web:** https://demchotatca.github.io/hihi2/
 - **App Android:** [KhoaHoc.apk](https://github.com/demchotatca/hihi2/raw/main/tai/KhoaHoc.apk) (Android 6 trở lên)
 - **Các lần cập nhật:** [THAYDOI.md](THAYDOI.md)

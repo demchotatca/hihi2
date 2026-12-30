@@ -1,5 +1,83 @@
 # Các lần cập nhật
 
+## Bản 4 (2026-12-30)
+
+Tổng: thêm 73, sửa 0, xóa 0 file.
+
+- Thêm: `CLAUDE.md`
+- Thêm: `am-thanh/ATTRIBUTION.md`
+- Thêm: `am-thanh/README.md`
+- Thêm: `am-thanh/guitar-acoustic/A2.mp3`
+- Thêm: `am-thanh/guitar-acoustic/A3.mp3`
+- Thêm: `am-thanh/guitar-acoustic/A4.mp3`
+- Thêm: `am-thanh/guitar-acoustic/As2.mp3`
+- Thêm: `am-thanh/guitar-acoustic/As3.mp3`
+- Thêm: `am-thanh/guitar-acoustic/As4.mp3`
+- Thêm: `am-thanh/guitar-acoustic/B2.mp3`
+- Thêm: `am-thanh/guitar-acoustic/B3.mp3`
+- Thêm: `am-thanh/guitar-acoustic/B4.mp3`
+- Thêm: `am-thanh/guitar-acoustic/C3.mp3`
+- Thêm: `am-thanh/guitar-acoustic/C4.mp3`
+- Thêm: `am-thanh/guitar-acoustic/C5.mp3`
+- Thêm: `am-thanh/guitar-acoustic/Cs3.mp3`
+- Thêm: `am-thanh/guitar-acoustic/Cs4.mp3`
+- Thêm: `am-thanh/guitar-acoustic/Cs5.mp3`
+- Thêm: `am-thanh/guitar-acoustic/D2.mp3`
+- Thêm: `am-thanh/guitar-acoustic/D3.mp3`
+- Thêm: `am-thanh/guitar-acoustic/D4.mp3`
+- Thêm: `am-thanh/guitar-acoustic/D5.mp3`
+- Thêm: `am-thanh/guitar-acoustic/Ds2.mp3`
+- Thêm: `am-thanh/guitar-acoustic/Ds3.mp3`
+- Thêm: `am-thanh/guitar-acoustic/Ds4.mp3`
+- Thêm: `am-thanh/guitar-acoustic/E2.mp3`
+- Thêm: `am-thanh/guitar-acoustic/E3.mp3`
+- Thêm: `am-thanh/guitar-acoustic/E4.mp3`
+- Thêm: `am-thanh/guitar-acoustic/F2.mp3`
+- Thêm: `am-thanh/guitar-acoustic/F3.mp3`
+- Thêm: `am-thanh/guitar-acoustic/F4.mp3`
+- Thêm: `am-thanh/guitar-acoustic/Fs2.mp3`
+- Thêm: `am-thanh/guitar-acoustic/Fs3.mp3`
+- Thêm: `am-thanh/guitar-acoustic/Fs4.mp3`
+- Thêm: `am-thanh/guitar-acoustic/G2.mp3`
+- Thêm: `am-thanh/guitar-acoustic/G3.mp3`
+- Thêm: `am-thanh/guitar-acoustic/G4.mp3`
+- Thêm: `am-thanh/guitar-acoustic/Gs2.mp3`
+- Thêm: `am-thanh/guitar-acoustic/Gs3.mp3`
+- Thêm: `am-thanh/guitar-acoustic/Gs4.mp3`
+- Thêm: `am-thanh/piano/A0.mp3`
+- Thêm: `am-thanh/piano/A1.mp3`
+- Thêm: `am-thanh/piano/A2.mp3`
+- Thêm: `am-thanh/piano/A3.mp3`
+- Thêm: `am-thanh/piano/A4.mp3`
+- Thêm: `am-thanh/piano/A5.mp3`
+- Thêm: `am-thanh/piano/A6.mp3`
+- Thêm: `am-thanh/piano/A7.mp3`
+- Thêm: `am-thanh/piano/C1.mp3`
+- Thêm: `am-thanh/piano/C2.mp3`
+- Thêm: `am-thanh/piano/C3.mp3`
+- Thêm: `am-thanh/piano/C4.mp3`
+- Thêm: `am-thanh/piano/C5.mp3`
+- Thêm: `am-thanh/piano/C6.mp3`
+- Thêm: `am-thanh/piano/C7.mp3`
+- Thêm: `am-thanh/piano/C8.mp3`
+- Thêm: `am-thanh/piano/Ds1.mp3`
+- Thêm: `am-thanh/piano/Ds2.mp3`
+- Thêm: `am-thanh/piano/Ds3.mp3`
+- Thêm: `am-thanh/piano/Ds4.mp3`
+- Thêm: `am-thanh/piano/Ds5.mp3`
+- Thêm: `am-thanh/piano/Ds6.mp3`
+- Thêm: `am-thanh/piano/Ds7.mp3`
+- Thêm: `am-thanh/piano/Fs1.mp3`
+- Thêm: `am-thanh/piano/Fs2.mp3`
+- Thêm: `am-thanh/piano/Fs3.mp3`
+- Thêm: `am-thanh/piano/Fs4.mp3`
+- Thêm: `am-thanh/piano/Fs5.mp3`
+- Thêm: `am-thanh/piano/Fs6.mp3`
+- Thêm: `am-thanh/piano/Fs7.mp3`
+- Thêm: `am-thanh/sample-player.js`
+- Thêm: `am-thanh/samples.json`
+- Thêm: `am-thanh/thu.html`
+
 ## Bản 3 (2026-12-30)
 
 Tổng: thêm 0, sửa 3, xóa 0 file.
