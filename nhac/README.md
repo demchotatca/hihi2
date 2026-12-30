@@ -5,7 +5,7 @@ App soạn và tập nhạc trong lưới offline, mở bằng `data-open="nhac"
 | File | Vai trò |
 | --- | --- |
 | `js/ly-thuyet.js` | Hàm thuần: tên nốt, 36 loại hợp âm x 12 nốt gốc, thế bấm guitar, dò hợp âm/giọng, vòng hợp âm, kiểu đệm, MIDI, `pack`/`unpack` |
-| `js/tieng.js` | Web Audio, dùng mẫu thật ở `am-thanh/`; cắt khoảng lặng đầu mẫu để không trễ |
+| `js/tieng.js` | Web Audio, dùng mẫu thật ở `am-thanh/`; cắt khoảng lặng đầu mẫu để không trễ; vang phòng tự sinh, lọc theo lực (giả lập, mẫu chỉ có một lớp lực), trái phải. Cài đặt ở `ui.am` |
 | `js/may-choi.js` | Phát, lặp, gõ phách, đổi tốc độ |
 | `js/ban-nhac.js` | Khắc bản nhạc và TAB từ danh sách nốt |
 | `js/kho.js` | Lưu localStorage, khoá `nhac.v1.*` |

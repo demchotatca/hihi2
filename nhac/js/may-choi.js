@@ -18,7 +18,7 @@ export class MayChoi{
   tick(){const c=this.a.ctx,lim=c.currentTime+.16;let vong=0;
     while(vong++<8){const he=this.lap?this.lap[1]:this.thu?Infinity:this.end;let stop=false;
       while(this.i<this.ev.length){const e=this.ev[this.i];if(e.t>=he)break;const at=this.luc(e.t);if(at>lim){stop=true;break}
-        const d=(this.nhip.sec(e.t+e.d)-this.nhip.sec(e.t))/this.toc;this.a.choi(e.inst,e.p,at,Math.max(.05,d*.98),e.v,e.vol);this.i++}
+        const d=(this.nhip.sec(e.t+e.d)-this.nhip.sec(e.t))/this.toc;const ng=this.a.am.nguoi,le=ng?(Math.random()+Math.random()-1)*.009:0,v=ng?Math.max(8,Math.min(127,e.v*(1+(Math.random()+Math.random()-1)*.09))):e.v;this.a.choi(e.inst,e.p,at+le,Math.max(.05,d*.98),v,e.vol);this.i++}
       if(this.go)this.goPhach(Math.min(he,1e12),lim);else this.xep=Math.max(this.xep,this.tickAt(lim));
       if(he===Infinity)break;const te=this.luc(he);if(te>lim)break;
       if(this.lap){this.segs.push({at:te,t:this.lap[0]});if(this.segs.length>4)this.segs.shift();this.i=this.tim(this.lap[0]);this.xep=this.lap[0]}

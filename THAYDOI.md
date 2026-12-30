@@ -1,5 +1,14 @@
 # Các lần cập nhật
 
+## Bản 6 (2026-12-31)
+
+Tổng: thêm 0, sửa 4, xóa 0 file.
+
+- Sửa: `nhac/README.md`
+- Sửa: `nhac/js/app.js`
+- Sửa: `nhac/js/may-choi.js`
+- Sửa: `nhac/js/tieng.js`
+
 ## Bản 5 (2026-12-31)
 
 Tổng: thêm 46, sửa 4, xóa 0 file.
