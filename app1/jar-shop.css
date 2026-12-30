@@ -1,0 +1,73 @@
+/* Cửa hàng 12jar. --u là một điểm ảnh gốc (màn gốc rộng 240). */
+#jar-shop{--w:#f0fbff;position:fixed;inset:0;z-index:2147483200;display:flex;flex-direction:column;background:var(--w);color:#000;font:calc(10.5*var(--u))/1.25 JAR12,SQPX,system-ui,sans-serif;box-sizing:border-box;padding-bottom:max(env(safe-area-inset-bottom,0px),52px);user-select:none;-webkit-user-select:none}
+#jar-shop *{box-sizing:border-box}
+html body #jar-shop button{font:inherit;color:inherit;margin:0;padding:0;border:0;border-radius:0;background:none;box-shadow:none;min-width:0;min-height:0;cursor:pointer;-webkit-tap-highlight-color:transparent}
+html body #jar-shop button[hidden]{display:block!important;visibility:hidden}
+#jar-shop b{font-weight:bold}
+.js-stage{position:relative;flex:1;min-height:0;display:flex;flex-direction:column;overflow:hidden}
+#jar-shop .js-stage>.jar-divider{flex:none;margin:0!important}
+/* chân dung 50x59 tại (5,5); ô số 45x15, bước 18 */
+.js-stats{flex:none;height:calc(70*var(--u));padding:calc(5*var(--u)) calc(5*var(--u)) 0;display:flex;gap:calc(4*var(--u))}
+.js-face{flex:none;width:calc(51*var(--u));height:calc(60*var(--u));border:calc(2*var(--u)) solid #135797;box-shadow:inset 0 0 0 var(--u) #20a5de;background:#e4f7ff;overflow:hidden;display:flex;align-items:flex-end;justify-content:center}
+.js-face canvas{width:calc(58*var(--u))!important;height:auto!important;flex:none;border:0!important;background:none!important;image-rendering:pixelated}
+.js-grid{flex:1;min-width:0;padding-top:calc(4*var(--u));display:grid;grid-template-columns:auto 1fr auto 1fr;grid-auto-rows:calc(15*var(--u));gap:calc(3*var(--u));align-content:start;align-items:center;white-space:nowrap}
+.js-grid span{text-align:right}
+#jar-shop .js-grid b{font-weight:400;height:100%;line-height:calc(14*var(--u));text-align:center;background:#dde6ef;border:var(--u) solid #105594;box-shadow:inset calc(-1*var(--u)) calc(-1*var(--u)) #fcfcb4}
+#jar-shop .js-grid .up{color:#0012ff}#jar-shop .js-grid .down{color:#fe0000}
+.js-list{flex:1;min-height:0;overflow-y:auto;overscroll-behavior:contain;touch-action:pan-y;padding-bottom:calc(20*var(--u));background:var(--jar-dragon,none) right bottom/calc(107*var(--u)) auto no-repeat;image-rendering:pixelated;scrollbar-width:none}
+.js-list::-webkit-scrollbar{display:none}
+html body #jar-shop .js-cat{display:flex;align-items:center;width:100%;height:calc(22*var(--u));padding-left:calc(5*var(--u));font-weight:bold;text-align:left}
+.js-cat i{flex:none;width:calc(22*var(--u));height:calc(9*var(--u));background:#1f62c9;clip-path:polygon(0 0,28% 50%,0 100%)}
+.js-cat.open i{background:#c2410c;clip-path:polygon(0 15%,41% 15%,20% 85%)}
+html body #jar-shop .js-cat.focus{height:calc(27*var(--u))}
+html body #jar-shop .js-row{display:grid;grid-template-columns:calc(35*var(--u)) minmax(0,1fr);grid-template-rows:calc(15*var(--u)) calc(15*var(--u));align-content:start;width:100%;min-height:calc(40*var(--u));padding:calc(4*var(--u)) calc(2*var(--u)) 0;text-align:left;content-visibility:auto;contain-intrinsic-size:auto 60px}
+.js-pic{grid-row:1/3;width:calc(32*var(--u));height:calc(32*var(--u));display:flex;align-items:center;justify-content:center;overflow:hidden}
+.js-pic>*,.js-big>*,.js-slot>*{max-width:100%;image-rendering:pixelated}
+.js-name{align-self:end;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.js-price{align-self:end;color:#fe0000}
+#jar-shop .gear::before{content:'';display:inline-block;width:calc(14*var(--u));height:calc(14*var(--u));margin-right:var(--u);background:var(--jar-spark,none) 0 0/400% 100% no-repeat;image-rendering:pixelated;vertical-align:middle}
+/* dải chọn: cam, vàng, kem ở mép trên và dưới */
+html body #jar-shop :is(.js-row,.js-cat).focus,html body #jar-shop .js-more:active{background:
+ linear-gradient(#ff7905 0 25%,#f6b100 0 50%,#ffff8b 0) top/100% calc(4*var(--u)) no-repeat,
+ linear-gradient(#ffff8b 0 50%,#f6b100 0 75%,#ff7905 0) bottom/100% calc(4*var(--u)) no-repeat,var(--fill,#fff)}
+html body #jar-shop .js-row.try{--fill:#71fd85;background:#71fd85}
+html body #jar-shop .js-more{display:block;width:100%;height:calc(22*var(--u));padding-left:calc(37*var(--u));text-align:left;color:#0012ff;font-weight:bold}
+.js-empty{margin:0;padding:calc(8*var(--u))}
+.js-ken{position:absolute;right:calc(5*var(--u));bottom:calc(2*var(--u));padding:0 calc(4*var(--u));background:#fff;border:var(--u) solid #000;border-radius:var(--u);line-height:calc(14*var(--u));pointer-events:none}
+/* thanh hai nút */
+.js-bar{flex:none;height:calc(19*var(--u));min-height:30px;display:flex;align-items:stretch;justify-content:space-between;border:3px solid #b8872d;border-image:var(--jar-strip,none) 3 6 3 6 fill/3px 6px;background:linear-gradient(#fff2b1 0 5%,#b5d7ff 8% 15%,#71b0f7 18% 45%,#3978d5 49% 80%,#224eae 84% 94%,#f0cb60 96%)}
+.js-bar span{align-self:center;color:#080808}
+html body #jar-shop .js-bar button{min-width:calc(48*var(--u));padding:0 calc(6*var(--u));color:#fff;text-shadow:1px 1px #123a86}
+html body #jar-shop .js-bar button:first-child{text-align:left}html body #jar-shop .js-bar button:last-child{text-align:right}
+html body #jar-shop .js-bar button.ic{background:var(--ic) center/auto calc(16*var(--u)) no-repeat;image-rendering:pixelated}
+html body #jar-shop .js-bar button:first-child.ic{background-position:calc(8*var(--u)) center}html body #jar-shop .js-bar button:last-child.ic{background-position:right calc(8*var(--u)) center}
+html body #jar-shop .js-bar button:active{filter:brightness(1.4)}
+/* các bảng nổi */
+.js-veil{position:absolute;inset:0;z-index:5;display:flex;align-items:center;justify-content:center;padding:calc(8*var(--u))}
+.js-win{position:relative;width:calc(220*var(--u));max-width:100%;max-height:100%;overflow-y:auto;touch-action:pan-y;padding:calc(10*var(--u));background:var(--w) var(--jar-dragon,none) right calc(3*var(--u)) bottom calc(4*var(--u))/calc(107*var(--u)) auto no-repeat;image-rendering:pixelated}
+.js-big{display:flex;justify-content:center;height:calc(32*var(--u))}
+.js-title{margin-top:calc(4*var(--u));padding-left:calc(2*var(--u))}.js-title.mid{text-align:center}
+#jar-shop .js-win .jar-divider{margin:calc(2*var(--u)) 0 calc(4*var(--u))!important}
+.js-line{position:relative;padding-left:calc(6*var(--u));margin:0 0 calc(2*var(--u)) calc(-2*var(--u));overflow-wrap:anywhere}
+.js-line::before{content:'';position:absolute;left:0;top:calc(3.5*var(--u));width:calc(3*var(--u));height:calc(6*var(--u));background:linear-gradient(#6e6e6e 50%,#000 0);clip-path:polygon(0 0,100% 50%,0 100%)}
+.js-line.blue{color:#0012ff}.js-line.red{color:#fe0000}
+.js-use{width:calc(190*var(--u));display:grid;gap:calc(5*var(--u));padding:calc(7*var(--u))}
+.js-sub{padding:calc(5*var(--u));min-height:calc(44*var(--u));border:var(--u) solid #0385ff;border-radius:calc(2*var(--u));box-shadow:inset 0 0 0 var(--u) #def8ff;background:var(--w)}
+.js-one{display:flex;align-items:center;gap:calc(5*var(--u))}
+.js-slot{flex:none;width:calc(32*var(--u));height:calc(32*var(--u));display:flex;align-items:center;justify-content:center;background:#7fb5ff;border:var(--u) solid #656dff;box-shadow:inset calc(-1*var(--u)) calc(-1*var(--u)) #fff}
+.js-ask{text-align:center}.js-ask p{margin:calc(5*var(--u)) 0 calc(8*var(--u));overflow-wrap:anywhere}.js-yn{display:flex;justify-content:space-around}
+html body #jar-shop .js-yn button{min-width:calc(62*var(--u));min-height:max(calc(20*var(--u)),34px);border:3px solid #d9b638;border-image:var(--jar-strip,none) 3 6 3 6 fill/3px 6px/0 stretch;background:linear-gradient(#b9edff 0 12%,#69baff 13% 43%,#3385ee 44% 78%,#1755dd 79%);text-shadow:1px 1px #cceeff}
+html body #jar-shop .js-yn button:active{filter:brightness(1.2)}
+.js-qty{width:calc(212*var(--u))}.js-count{display:flex;align-items:center;gap:calc(4*var(--u));margin:calc(7*var(--u)) 0;flex-wrap:wrap}
+.js-count output{width:calc(24*var(--u));height:calc(18*var(--u));line-height:calc(16*var(--u));text-align:center;background:#dde6ef;border:var(--u) solid #105594;box-shadow:inset calc(-1*var(--u)) calc(-1*var(--u)) #fcfcb4}
+.js-step{display:grid;gap:calc(2*var(--u))}
+html body #jar-shop .js-step button{width:calc(24*var(--u));height:calc(15*var(--u));background:#2f7fe8;clip-path:polygon(50% 10%,85% 90%,15% 90%)}
+html body #jar-shop .js-step .dn{clip-path:polygon(15% 10%,85% 10%,50% 90%)}html body #jar-shop .js-step button:disabled{opacity:.25}
+.js-have{color:#0012ff}.js-note{margin-top:calc(3*var(--u))}
+.js-pics{display:flex;justify-content:space-evenly}html body #jar-shop .js-pics button{width:calc(36*var(--u));height:calc(36*var(--u));display:flex;align-items:center;justify-content:center;border:var(--u) solid transparent}html body #jar-shop .js-pics .on{border-color:#ff7905}
+.js-total{padding-left:calc(4*var(--u))}
+.js-menu{position:absolute;left:50%;margin-left:calc(-56*var(--u));width:calc(112*var(--u));padding:calc(10*var(--u)) calc(9*var(--u));background:var(--w);image-rendering:pixelated;animation:js-in .16s ease-out}
+.js-menu.low{left:calc(2*var(--u));margin:0}
+@keyframes js-in{from{transform:translateX(70vw)}}
+html body #jar-shop .js-menu button{display:block;width:100%;height:max(calc(20*var(--u)),36px);padding:0 calc(4*var(--u));text-align:center;border:3px solid transparent}
+html body #jar-shop .js-menu:not(:has(button:active)) .on,html body #jar-shop .js-menu button:active{color:#fff;text-shadow:-1px -1px #24364d,1px -1px #24364d,-1px 1px #24364d,1px 1px #24364d;border-color:#e1bc2f;border-image:var(--jar-strip,none) 3 6 3 6 fill/3px 7px/0 stretch;background:linear-gradient(#83c5ff 0 28%,#56a5ef 29% 48%,#397fe8 49% 76%,#2054e0 77%)}
+@media(prefers-reduced-motion:reduce){.js-menu{animation:none}}

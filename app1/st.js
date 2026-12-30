@@ -1,0 +1,84 @@
+/* Bộ hình Sơn Tinh – Thủy Tinh cho Anh Hùng Và Quái Vật. KHÔNG chứa ảnh: chỉ đọc 1 sheet đã mã hoá trên kho riêng (anh/anh12sq1/bo3/st2.png).
+   IDX: tên -> [x,y,w,h,số khung,hướng xếp (v dọc / h ngang)]. Ảnh nào chưa tải được thì game dùng hình cũ. */
+(function(){
+const IDX={"monster/1":[632,703,59,294,6,"v"],"monster/10":[1135,1275,43,164,4,"v"],"monster/10a":[1247,1275,44,160,2,"v"],"monster/10b":[944,1024,64,196,4,"v"],"monster/11":[445,0,74,344,8,"v"],"monster/15":[759,1743,53,93,3,"v"],"monster/15a":[692,703,76,294,7,"v"],"monster/16":[0,0,98,702,9,"v"],"monster/17":[1035,703,50,270,9,"v"],"monster/18":[1066,1466,61,135,5,"v"],"monster/18a":[816,1275,64,168,4,"v"],"monster/18b":[615,1024,49,210,5,"v"],"monster/19":[651,1618,31,108,4,"v"],"monster/19a":[958,1926,31,50,2,"v"],"monster/19b":[1160,703,65,260,4,"v"],"monster/20":[335,1466,39,140,2,"v"],"monster/21":[726,1992,33,44,4,"v"],"monster/21a":[800,1024,50,200,5,"v"],"monster/21b":[416,1275,51,180,5,"v"],"monster/21c":[1292,1275,62,160,4,"v"],"monster/22":[716,1024,41,204,4,"v"],"monster/22a":[496,1618,46,112,2,"v"],"monster/22b":[468,1275,66,180,4,"v"],"monster/23":[317,1275,98,183,3,"v"],"monster/23a":[663,1275,103,174,3,"v"],"monster/25":[1355,1275,44,160,2,"v"],"monster/25a":[252,1275,64,184,4,"v"],"monster/26":[917,703,86,285,5,"v"],"monster/26a":[671,1926,176,56,2,"h"],"monster/27":[818,703,98,292,4,"v"],"monster/27a":[482,703,107,308,4,"v"],"monster/28":[244,1618,44,117,3,"v"],"monster/28a":[375,1466,54,140,2,"v"],"monster/28b":[397,0,47,350,7,"v"],"monster/29":[957,1845,248,72,4,"h"],"monster/29a":[0,1926,264,65,4,"h"],"monster/29b":[0,1845,625,80,5,"h"],"monster/29sd":[624,2078,56,15,8,"h"],"monster/30":[289,1926,268,59,4,"h"],"monster/31":[290,0,21,484,11,"v"],"monster/32":[627,2038,204,33,3,"h"],"monster/4":[758,1024,41,204,4,"v"],"monster/4a":[543,1618,46,112,2,"v"],"monster/4b":[535,1275,66,180,4,"v"],"monster/9":[1179,1275,39,164,2,"v"],"monster/9a":[665,1024,50,205,5,"v"],"monster/blood":[688,2116,150,10,10,"h"],"monster/blood1":[87,2129,146,6,2,"h"],"monster/bong":[343,2129,20,4,10,"h"],"monster/call":[983,2038,23,29,1,"v"],"monster/co":[590,1618,32,112,4,"v"],"monster/d1":[0,1466,176,151,11,"h"],"monster/d2":[761,1845,97,73,1,"h"],"monster/dialog1":[1009,1024,176,194,2,"v"],"monster/dialog2":[859,1845,97,73,1,"h"],"monster/effectwater":[520,0,42,324,4,"v"],"monster/end":[86,2078,62,20,2,"h"],"monster/giap":[742,1845,18,75,5,"v"],"monster/giap1":[1094,1743,30,86,2,"v"],"monster/khieng":[732,1743,26,95,5,"v"],"monster/non":[1206,1845,36,72,2,"v"],"monster/non1":[1243,1845,36,72,2,"v"],"monster/non2":[558,1926,29,58,2,"v"],"monster/non3":[588,1926,29,58,2,"v"],"monster/thang":[1179,2038,14,25,5,"v"],"monster/thang2":[839,2116,25,10,5,"h"],"slime/0":[177,1466,30,150,5,"v"],"slime/1":[1293,1466,47,124,4,"v"],"slime/10":[1166,1466,25,130,5,"v"],"slime/12":[1219,1275,27,161,7,"v"],"slime/12t":[1204,2101,27,12,9,"h"],"slime/13":[159,1024,30,245,7,"v"],"slime/14":[425,1618,40,114,3,"v"],"slime/15":[239,1466,39,148,4,"v"],"slime/16":[924,2038,28,31,1,"v"],"slime/17":[851,1024,43,200,5,"v"],"slime/18":[895,1024,48,200,5,"v"],"slime/19":[466,1618,29,114,3,"v"],"slime/1b":[99,1275,50,185,5,"v"],"slime/2":[626,1845,41,80,2,"v"],"slime/20":[0,1275,47,190,5,"v"],"slime/21":[643,1926,27,57,3,"v"],"slime/22":[623,1618,27,111,3,"v"],"slime/23":[694,1845,25,76,2,"v"],"slime/24":[708,1618,22,104,4,"v"],"slime/25":[241,1743,27,100,4,"v"],"slime/26":[279,1466,24,145,5,"v"],"slime/26c":[681,2078,9,15,5,"v"],"slime/26t":[285,2078,20,18,10,"h"],"slime/27":[990,1926,27,50,2,"v"],"slime/27b":[1018,1926,27,50,2,"v"],"slime/27c":[1046,1926,27,50,2,"v"],"slime/27d":[1074,1926,27,50,2,"v"],"slime/28":[767,1275,48,170,5,"v"],"slime/29":[304,1466,30,145,5,"v"],"slime/3":[618,1926,24,58,2,"v"],"slime/30":[1368,2038,30,23,10,"h"],"slime/31":[234,1024,39,224,7,"v"],"slime/32":[274,1024,39,217,7,"v"],"slime/34":[1226,703,50,259,7,"v"],"slime/35":[265,1926,23,63,9,"v"],"slime/38":[1086,703,36,265,5,"v"],"slime/39":[312,0,49,387,9,"v"],"slime/4":[430,1466,29,140,5,"v"],"slime/40":[1341,1466,39,124,4,"v"],"slime/40b":[48,1275,50,190,5,"v"],"slime/41":[881,1275,30,168,6,"v"],"slime/42":[190,1024,43,235,5,"v"],"slime/43":[1123,703,36,265,5,"v"],"slime/45":[769,703,48,294,6,"v"],"slime/45b":[48,1618,57,123,3,"v"],"slime/5":[208,1466,30,150,5,"v"],"slime/6":[590,703,41,308,7,"v"],"slime/7":[362,0,34,368,8,"v"],"slime/8":[683,1618,24,105,5,"v"],"slime/9":[731,1618,44,104,4,"v"],"slime/9a2":[1029,1466,36,136,4,"v"],"slime/9b":[150,1275,50,185,5,"v"],"slime/9b1":[0,1618,47,124,4,"v"],"slime/9b2":[201,1275,50,185,5,"v"],"slime/gold":[911,1926,15,54,3,"v"],"slime/sleep":[760,1992,11,44,4,"v"],"map/1d":[0,1992,240,45,1,"v"],"map/1l":[563,0,120,320,1,"v"],"map/1r":[684,0,120,320,1,"v"],"map/1u":[776,1618,240,101,1,"v"],"map/2d":[241,1992,240,45,1,"v"],"map/2l":[805,0,120,320,1,"v"],"map/2r":[926,0,120,320,1,"v"],"map/2u":[1017,1618,240,101,1,"v"],"map/3d":[482,1992,243,45,1,"v"],"map/3l":[1047,0,120,320,1,"v"],"map/3r":[1168,0,120,320,1,"v"],"map/3u":[0,1743,240,101,1,"v"],"map/back":[399,2078,20,16,1,"v"],"map/bd1":[222,2038,30,35,1,"v"],"map/buy":[306,2078,18,18,1,"v"],"map/cancel":[420,2078,16,16,1,"v"],"map/cart":[437,2078,21,16,1,"v"],"map/cat1":[253,2038,30,35,1,"v"],"map/cat2":[284,2038,30,35,1,"v"],"map/cat3":[315,2038,30,35,1,"v"],"map/co1":[346,2038,30,35,1,"v"],"map/co2":[377,2038,30,35,1,"v"],"map/d2":[408,2038,30,35,1,"v"],"map/d3":[439,2038,30,35,1,"v"],"map/d5":[470,2038,30,35,1,"v"],"map/d6":[501,2038,30,35,1,"v"],"map/details":[459,2078,9,16,1,"v"],"map/framenuoc":[460,1466,30,140,1,"v"],"map/hand":[691,2078,16,15,1,"v"],"map/hr":[1313,1845,7,69,1,"v"],"map/hr1":[720,2078,240,14,1,"v"],"map/hr2":[0,2116,240,12,1,"v"],"map/map3":[374,1024,240,213,1,"v"],"map/menu":[865,2116,16,10,1,"v"],"map/monkey":[963,1992,17,40,1,"v"],"map/part1":[912,1275,222,165,1,"v"],"map/part2":[684,1466,222,139,1,"v"],"map/part3":[940,1743,153,90,1,"v"],"map/play":[469,2078,10,16,1,"v"],"map/point":[51,2129,7,7,1,"v"],"map/record":[961,2078,18,14,1,"v"],"map/set":[480,2078,18,16,1,"v"],"map/tiledat":[532,2038,30,35,1,"v"],"map/tilexoa":[563,2038,30,35,1,"v"],"map/yes":[980,2078,20,14,1,"v"],"shop/01":[455,2116,184,11,1,"v"],"shop/02":[882,2116,186,10,1,"v"],"shop/a3":[594,2038,32,34,1,"v"],"shop/bd":[772,1992,29,42,1,"v"],"shop/bd2":[802,1992,34,42,1,"v"],"shop/bddl":[20,2129,8,8,1,"v"],"shop/bdsl":[871,1992,29,41,1,"v"],"shop/bg1":[1007,2038,27,29,1,"v"],"shop/bg2":[1035,2038,27,29,1,"v"],"shop/bg3":[1063,2038,27,29,1,"v"],"shop/bg4":[1091,2038,27,29,1,"v"],"shop/bg5":[1119,2038,27,29,1,"v"],"shop/blood":[1069,2116,80,10,1,"v"],"shop/blood1":[234,2129,76,6,1,"v"],"shop/bouder":[844,2038,32,32,1,"v"],"shop/cn":[640,2116,11,11,1,"v"],"shop/corner":[29,2129,8,8,1,"v"],"shop/cq":[1001,2078,69,14,1,"v"],"shop/food":[1314,1992,35,39,1,"v"],"shop/khoa":[1071,2078,20,14,1,"v"],"shop/khoa1":[241,2116,11,12,1,"v"],"shop/money1":[499,2078,65,16,1,"v"],"shop/n2":[901,1992,27,41,1,"v"],"shop/num":[253,2116,100,12,1,"v"],"shop/point":[327,2129,6,5,1,"v"],"shop/shop1":[1125,1743,166,84,1,"v"],"shop/shop2":[269,1743,160,100,1,"v"],"shop/shopbg":[0,703,240,320,1,"v"],"shop/skull":[981,1992,24,40,2,"v"],"shop/sl1":[953,2038,29,31,1,"v"],"shop/sl2a":[1350,1992,27,39,1,"v"],"shop/sldo":[1150,2116,27,10,1,"v"],"shop/slf":[0,2038,27,39,1,"v"],"shop/so":[1250,2116,70,9,1,"v"],"shop/so1":[1321,2116,60,9,1,"v"],"shop/solon":[354,2116,100,12,1,"v"],"shop/st":[1092,2078,25,14,1,"v"],"shop/visible":[848,1926,62,56,1,"v"],"menu/bd":[149,2078,77,20,1,"v"],"menu/bgr":[241,703,240,320,1,"v"],"menu/fail":[227,2078,57,19,1,"v"],"menu/fn":[1203,1926,131,46,1,"v"],"menu/life":[652,2116,11,11,1,"v"],"menu/p":[708,2078,11,15,1,"v"],"menu/pointer":[1147,2038,11,28,1,"v"],"menu/st":[106,1618,137,118,1,"v"],"menu/text":[0,1024,158,250,1,"v"],"menu/title":[491,1466,192,140,1,"v"],"menu/tt":[907,1466,121,139,1,"v"],"effect/14ef":[0,2078,34,22,1,"v"],"effect/20b":[1194,2038,57,24,1,"v"],"effect/36b":[668,1845,25,78,1,"v"],"effect/b":[832,2038,11,33,1,"v"],"effect/confusing":[927,1926,30,52,1,"v"],"effect/e17":[813,1743,126,93,1,"v"],"effect/ef":[602,1275,60,180,1,"v"],"effect/ef15":[99,0,190,670,1,"v"],"effect/efex":[1252,2038,115,24,1,"v"],"effect/eff15":[1006,1992,40,40,1,"v"],"effect/eff2":[28,2038,37,39,1,"v"],"effect/effBuzz":[1128,1466,37,134,1,"v"],"effect/effectNud":[314,1024,59,216,1,"v"],"effect/effsl":[565,2078,16,16,1,"v"],"effect/head6":[1280,1845,32,72,1,"v"],"effect/may":[1004,703,30,280,1,"v"],"effect/smoke26":[1047,1992,140,40,1,"v"],"effect/snow":[664,2116,11,11,1,"v"],"effect/snow1":[676,2116,11,11,1,"v"],"bullet/26bl":[1190,2101,13,13,1,"v"],"bullet/26bla":[35,2078,50,21,1,"v"],"bullet/29b":[334,2129,8,5,1,"v"],"bullet/29c":[59,2129,7,7,1,"v"],"bullet/29d":[67,2129,7,7,1,"v"],"bullet/41a":[75,2129,11,7,1,"v"],"bullet/41b":[1178,2116,8,10,1,"v"],"bullet/41c":[1382,2116,9,9,1,"v"],"bullet/41d":[0,2129,9,9,1,"v"],"bullet/bl":[325,2078,18,18,1,"v"],"bullet/bl0":[1187,2116,10,10,1,"v"],"bullet/bl1":[1198,2116,10,10,1,"v"],"bullet/bl2":[1209,2116,10,10,1,"v"],"bullet/bl3":[1220,2116,10,10,1,"v"],"bullet/bl31":[720,1845,21,76,1,"v"],"bullet/bl34":[363,2078,17,17,1,"v"],"bullet/bl4":[311,2129,15,6,1,"v"],"bullet/bl42":[877,2038,13,32,1,"v"],"bullet/bl45":[381,2078,17,17,1,"v"],"bullet/bl5":[1231,2116,10,10,1,"v"],"bullet/bl7":[1118,2078,14,14,1,"v"],"bullet/bl8":[344,2078,18,18,1,"v"],"bullet/bl9":[38,2129,12,8,1,"v"],"bullet/bld0":[1188,1992,20,40,1,"v"],"bullet/bld1":[1209,1992,20,40,1,"v"],"bullet/bld2":[1230,1992,20,40,1,"v"],"bullet/bld3":[1251,1992,20,40,1,"v"],"bullet/bld5":[1272,1992,20,40,1,"v"],"bullet/bldie2":[1293,1992,20,40,1,"v"],"bullet/bulletLua":[1159,2038,19,28,1,"v"],"vatpham/1":[66,2038,38,38,1,"v"],"vatpham/2":[105,2038,38,38,1,"v"],"vatpham/3":[144,2038,38,38,1,"v"],"vatpham/4":[183,2038,38,38,1,"v"],"vatpham/close":[837,1992,33,42,1,"v"],"vatpham/kc":[582,2078,20,16,1,"v"],"vatpham/kc1":[603,2078,20,16,1,"v"],"vatpham/open":[929,1992,33,41,1,"v"],"root/_arrow":[1242,2116,7,10,1,"v"],"root/_bigblackfont":[1186,1024,180,193,1,"v"],"root/_blackfont":[289,1618,135,116,1,"v"],"root/_corner":[10,2129,9,9,1,"v"],"root/_fontcap":[1192,1466,100,125,1,"v"],"root/_mglogo":[1102,1926,100,47,1,"v"],"root/_partnerLogo":[430,1743,100,100,1,"v"],"root/_sound":[531,1743,200,100,1,"v"],"root/ari_b":[0,2101,1189,14,1,"v"],"root/icon":[891,2038,32,32,1,"v"]};
+const A={im:null,ok:false,p:null};
+function load(){if(A.p)return A.p;A.p=(window.__bucketImg?window.__bucketImg('anh/anh12sq1/bo3/st2.png'):Promise.reject(Error('no'))).then(im=>{A.im=im;A.ok=true;return true}).catch(()=>{A.p=null;return false});return A.p}
+const F=(k,i)=>{const e=IDX[k];if(!e)return null;const n=e[4],o=e[5];i=((i%n)+n)%n;return o==='h'?[e[0]+i*(e[2]/n),e[1],e[2]/n,e[3]]:[e[0],e[1]+i*(e[3]/n),e[2],e[3]/n]};
+/* vẽ 1 khung, neo giữa-đáy. h = chiều cao hiển thị. flip: lật ngang */
+function blit(g,key,i,x,y,k,flip){const r=F(key,i);if(!r||!A.ok)return false;const w=r[2]*k,h=r[3]*k;g.save();g.translate(Math.round(x),Math.round(y));if(flip)g.scale(-1,1);g.imageSmoothingEnabled=false;g.drawImage(A.im,r[0],r[1],r[2],r[3],Math.round(-w/2),Math.round(-h),Math.round(w),Math.round(h));g.restore();return true}
+const fh=key=>{const r=F(key,0);return r?r[3]:50};
+const fwid=key=>{const r=F(key,0);return r?r[2]:40};
+/* ===== QUÁI: mỗi vai trò 1-3 kiểu. w=ảnh đi, a=ảnh đánh, h=cao hiển thị, wr/ar=dải khung, fl=1 nếu hình gốc quay phải ===== */
+const M=k=>'monster/'+k;
+const FR=new Set(['monster/25a','monster/17','monster/18']);/* hình gốc quay phải */
+const ROLE={
+ normal:[{w:M('22'),a:M('22a'),h:92},{w:M('4'),a:M('4a'),h:92},{w:M('10b'),a:M('10b'),h:80,wr:[0,1],ar:[1,4]}],
+ flag:[{w:M('1'),a:M('1'),h:92,wr:[0,3],ar:[3,6]}],
+ cone:[{w:M('23'),a:M('23a'),h:84}],
+ pole:[{w:M('26'),a:M('26a'),h:70}],
+ bucket:[{w:M('21b'),a:M('21c'),h:92}],
+ paper:[{w:M('28'),a:M('28a'),h:78}],
+ door:[{w:M('29'),a:M('29a'),h:100}],
+ football:[{w:M('27'),a:M('27a'),h:104}],
+ dancer:[{w:M('9a'),a:M('9a'),h:92,wr:[0,1],ar:[1,5]}],
+ backup:[{w:M('25a'),a:M('25a'),h:60,wr:[0,1],ar:[1,4]}],
+ swim:[{w:M('11'),a:M('11'),h:88,wr:[0,4],ar:[4,8]}],
+ snorkel:[{w:M('17'),a:M('17'),h:62,wr:[0,6],ar:[6,9]}],
+ vehicle:[{w:M('16'),a:M('16'),h:96}],
+ dolphin:[{w:M('18'),a:M('18a'),h:76}],
+ sled:[{w:M('4'),a:M('4b'),h:108}],
+ jackbox:[{w:M('19'),a:M('19a'),h:58}],
+ balloon:[{w:M('25a'),a:M('25a'),h:76,wr:[0,1],ar:[1,4]}],
+ digger:[{w:M('10'),a:M('10b'),h:84,wr:[1,4],ar:[0,4]}],
+ pogo:[{w:M('26'),a:M('26a'),h:76}],
+ yeti:[{w:M('15a'),a:M('15a'),h:132,wr:[0,4],ar:[4,7]}],
+ bungee:[{w:M('25a'),a:M('25a'),h:76,wr:[0,1],ar:[1,4]}],
+ ladder:[{w:M('28'),a:M('28a'),h:88}],
+ catapult:[{w:M('29'),a:M('29a'),h:112}],
+ giant:[{w:M('27'),a:M('27a'),h:170}],
+ imp:[{w:M('25a'),a:M('25a'),h:52,wr:[0,1],ar:[1,4]}]};
+const BOSS=[{w:M('27'),a:M('27a')},{w:M('16'),a:M('16')},{w:M('29'),a:M('29a')},{w:M('23'),a:M('23a')},{w:M('11'),a:M('11'),wr:[0,4],ar:[4,8]}];
+const cfg=(role,v)=>{const l=ROLE[role]||ROLE.normal;return l[Math.abs(v|0)%l.length]};
+function pick(c,atk,t){const key=atk?c.a:c.w,r=atk?(c.ar||[0,IDX[key][4]]):(c.wr||[0,IDX[key][4]]);const n=Math.max(1,r[1]-r[0]);return [key,r[0]+(Math.floor(t*(atk?9:6))%n)]}
+function drawMon(g,role,v,x,y,sc,t,atk){const c=cfg(role,v);if(!A.ok||!IDX[c.w])return null;const k=c.h/fh(c.w)*sc,[key,f]=pick(c,atk,t);
+ return blit(g,key,f,x,y,k,FR.has(key))}
+function monInfo(role,v){const c=cfg(role,v);return {h:c.h,fw:fwid(c.w)*c.h/fh(c.w)}}
+function drawBoss(g,i,x,y,sc,t,atk){const c=BOSS[i%BOSS.length];if(!A.ok||!IDX[c.w])return null;const k=84*sc/fh(c.w),key=atk?c.a:c.w,r=atk?(c.ar||[0,IDX[key][4]]):(c.wr||[0,IDX[key][4]]),n=Math.max(1,r[1]-r[0]);
+ return blit(g,key,r[0]+(Math.floor(t*(atk?8:5))%n),x,y,k,FR.has(key))}
+/* ===== ĐỒNG MINH (cây hỗ trợ): id cây -> hình ===== */
+const S=k=>'slime/'+k;
+const ALLY={
+ sunflower:{k:S('1'),h:66,i:[0,4],a:[0,4]},twinsunflower:{k:S('1'),h:82,i:[0,4],a:[0,4]},marigold:{k:S('1b'),h:66,i:[0,4],a:[4,5]},
+ sunshroom:{k:S('9'),h:62,i:[0,4],a:[0,4]},
+ wallnut:{k:S('23'),h:62,i:[1,2],a:[1,2]},tallnut:{k:S('23'),h:100,i:[0,1],a:[0,1]},
+ pumpkin:{k:S('30'),h:52,i:[0,1],a:[0,1]},
+ lilypad:{k:S('16'),h:44,i:[0,1],a:[0,1]},
+ spikeweed:{k:S('21'),h:34,i:[1,3],a:[2,3]},spikerock:{k:S('21'),h:44,i:[1,3],a:[2,3]},
+ torchwood:{k:S('22'),h:66,i:[0,3],a:[0,3]},
+ cherrybomb:{k:S('19'),h:62,i:[0,3],a:[0,3]},
+ squash:{k:S('17'),h:76,i:[0,3],a:[3,5]},
+ threepeater:{k:S('28'),h:80,i:[0,4],a:[4,5]},
+ cabbagepult:{k:S('7'),h:76,i:[0,4],a:[3,7]},kernelpult:{k:S('7'),h:76,i:[0,4],a:[3,7]},
+ melonpult:{k:S('39'),h:86,i:[0,3],a:[3,9]},wintermelon:{k:S('43'),h:86,i:[0,3],a:[3,5]}};
+function drawAlly(g,id,x,y,h,atk,t){const c=ALLY[id];if(!c||!A.ok||!IDX[c.k])return null;const r=atk?c.a:c.i,n=Math.max(1,r[1]-r[0]),f=r[0]+(Math.floor(t*(atk?12:4))%n);
+ return blit(g,c.k,f,x,y,h/fh(c.k),true)}
+/* ===== MAP TRẬN: ảnh nền + ô đất ===== */
+const TILES=[
+ {sky:'map/1u',d:'map/1d',t:['map/cat1','map/cat2']},
+ {sky:'map/2u',d:'map/2d',t:['map/co1','map/co2']},
+ {sky:'map/3u',d:'map/3d',t:['map/tiledat','map/co2']},
+ {sky:'map/1u',d:'map/1d',t:['map/d2','map/d3'],flip:1},
+ {sky:'map/2u',d:'map/3d',t:['map/d5','map/d6'],tint:'#ff5a1e'}];
+function drawTile(g,key,x,y,w,h){const r=F(key,0);if(!r||!A.ok)return false;g.drawImage(A.im,r[0],r[1],r[2],r[3],x,y,w,h);return true}
+function drawSky(g,key,W,H0,fl,Y){Y=Y||0;const r=F(key,0);if(!r||!A.ok)return false;const k=H0/r[3],w=r[2]*k;g.imageSmoothingEnabled=false;
+ for(let i=0,x=0;x<W;i++,x+=w){g.save();if((i+(fl?1:0))%2){g.translate(x+w,Y);g.scale(-1,1);g.drawImage(A.im,r[0],r[1],r[2],r[3],0,0,w,H0)}else g.drawImage(A.im,r[0],r[1],r[2],r[3],x,Y,w,H0);g.restore()}return true}
+function water(g,x,y,w,h,t){const r=F('map/framenuoc',0);if(!r||!A.ok)return false;g.drawImage(A.im,r[0],r[1],r[2],r[3],x,y,w,h);return true}
+function bar(g,px,py,pw,ph,prog,hot,t){const a=F('shop/02',0),b=F('shop/01',0);if(!a||!b||!A.ok)return false;g.imageSmoothingEnabled=false;
+ g.drawImage(A.im,a[0],a[1],a[2],a[3],px,py,pw,ph);
+ const fw=Math.max(ph,pw*prog);g.save();g.beginPath();g.rect(px,py-2,fw,ph+4);g.clip();g.drawImage(A.im,b[0],b[1],b[2],b[3],px,py,pw,ph);g.restore();
+ const f=F('shop/skull',hot?1:(Math.floor(t*3)%2?0:0)),h=ph*2.4,w=f[2]/f[3]*h,bob=Math.sin(t*6)*1.5;
+ g.save();g.translate(px+fw,py+ph/2+bob);g.scale(-1,1);g.drawImage(A.im,f[0],f[1],f[2],f[3],-w/2,-h/2,w,h);g.restore();return true}
+function icon(k,w,h){const c=document.createElement('canvas');c.width=w;c.height=h;const g=c.getContext('2d'),e=IDX[k];if(e&&A.ok){g.imageSmoothingEnabled=false;g.drawImage(A.im,e[0]+2,e[1]+2,e[2]-4,e[3]-4,0,0,w,h)}return c}
+window.ST={bar,load,ok:()=>A.ok,drawMon,monInfo,drawBoss,ALLY,drawAlly,TILES,drawTile,drawSky,water,icon,IDX};
+})();

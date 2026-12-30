@@ -1,0 +1,41 @@
+<!doctype html><html lang="vi"><head><script src="../save-store.js" data-app="1"></script><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Thư viện Bộ 2</title>
+<style>
+body{margin:0;background:#0b0f1a;color:#fff;font:14px system-ui,sans-serif;padding:56px 8px 30px}
+#bar{position:fixed;top:0;left:0;right:0;z-index:4;background:#0b0f1a;padding:8px;display:flex;gap:6px;align-items:center;border-bottom:1px solid #2a3350}
+#tabs{display:flex;gap:6px;overflow-x:auto;flex:1;min-width:0}#tabs::-webkit-scrollbar{height:0}
+button{padding:8px 10px;border:1px solid #3a4565;border-radius:10px;background:#252c42;color:#fff;font:inherit;flex:none;margin:0}button.on{background:#4f7fcf}
+#st{font-size:12px;color:#f0b060;margin:2px 2px 8px}
+.g{display:grid;grid-template-columns:repeat(auto-fill,minmax(92px,1fr));gap:6px}
+.o{background:#141b2e;border:1px solid #27304b;border-radius:8px;padding:4px;text-align:center;font-size:11px;word-break:break-all}
+.o .p{height:84px;display:flex;align-items:center;justify-content:center;background:repeating-conic-gradient(#1b2340 0 25%,#151b33 0 50%) 0 0/12px 12px;border-radius:6px;margin-bottom:3px}
+.o canvas{max-width:100%;max-height:84px;image-rendering:pixelated}
+</style></head><body>
+<div id="bar"><button onclick="location.href='index.html'">⬅</button><div id="tabs"></div><button id="sh" onclick="showHid=!showHid;this.className=showHid?'on':'';show()">Xem ẩn</button><button onclick="prompt('Danh sách đã ẩn (chép lại):',Object.keys(HID).join(','))">Chép</button></div>
+<div id="st">Đang tải…</div><div class="g" id="g"></div>
+<script src="crypt.js"></script>
+<script>
+var NAMES={nv_ao:'Nhân vật · Áo',nv_mu:'Nhân vật · Mũ',nv_vk:'Nhân vật · Vũ khí',nv_toc:'Nhân vật · Tóc/phụ kiện',quai:'Quái',npc:'NPC',diahinh:'Địa hình',hieuung:'Hiệu ứng & icon kỹ năng',ui:'Giao diện',khac2:'Khác (2) · ảnh lẻ'};
+var HID={};try{HID=JSON.parse(localStorage.getItem('sq12.bo2.an')||'{}')}catch(e){}var showHid=false;
+var IDX,CAT,SH={},cur='nv_ao',cfg,tok;
+function cut(im,e){var c=document.createElement('canvas');c.width=e[3];c.height=e[4];c.getContext('2d').drawImage(im,e[1],e[2],e[3],e[4],0,0,e[3],e[4]);return c}
+async function get(f){var r=await fetch(cfg.url+'/storage/v1/object/authenticated/game/anh/anh12sq1/bo2/'+f,{headers:{apikey:cfg.key,Authorization:'Bearer '+tok}});if(!r.ok)throw Error(f+' '+r.status);return r}
+async function sheet(f){if(SH[f])return SH[f];var b=await(await get(f)).blob(),im=new Image();im.src=URL.createObjectURL(b);await im.decode();return SH[f]=im}
+function tabs(){var cnt={};for(var k in CAT)cnt[CAT[k].c]=(cnt[CAT[k].c]||0)+1;var t=document.getElementById('tabs');t.innerHTML='';
+ Object.keys(NAMES).forEach(function(c){if(!cnt[c])return;var b=document.createElement('button');b.textContent=NAMES[c]+' ('+cnt[c]+')';b.className=c===cur?'on':'';b.onclick=function(){cur=c;tabs();show()};t.appendChild(b)})}
+var token=0;
+async function show(){var my=++token,g=document.getElementById('g'),st=document.getElementById('st');g.innerHTML='';
+ var names=Object.keys(CAT).filter(function(k){return CAT[k].c===cur&&(showHid||!HID[k])}).sort(function(a,b){return a<b?-1:1});
+ st.textContent='Đang tải sheet…';var n=0;
+ for(var i=0;i<names.length;i++){if(my!==token)return;var k=names[i],e=IDX[k],im;try{im=await sheet(e[0])}catch(x){st.textContent='Lỗi: '+x.message;return}
+  var o=document.createElement('div');o.className='o';var p=document.createElement('div');p.className='p';p.appendChild(cut(im,e));o.appendChild(p);
+  var s=document.createElement('div');s.innerHTML='<b style="color:#9fd0ff">'+CAT[k].n+'</b><br>'+k.replace(/^offline\//,'')+' · '+e[3]+'×'+e[4];o.appendChild(s);
+  var hb=document.createElement('button');hb.textContent=HID[k]?'Hiện':'Ẩn';hb.style.cssText='margin-top:3px;padding:3px 8px;font-size:11px';hb.onclick=(function(k,o,hb){return function(){if(HID[k])delete HID[k];else HID[k]=1;try{localStorage.setItem('sq12.bo2.an',JSON.stringify(HID))}catch(e){}if(!showHid&&HID[k])o.remove();else{hb.textContent=HID[k]?'Hiện':'Ẩn';o.style.opacity=HID[k]?.4:1}}})(k,o,hb);o.appendChild(hb);if(HID[k])o.style.opacity=.4;g.appendChild(o);n++;if(n%60===0)await new Promise(function(r){setTimeout(r,0)})}
+ st.textContent=names.length+' ảnh'}
+(async function(){var st=document.getElementById('st');try{
+ cfg=await(await fetch('du-lieu/online.json?t='+Date.now())).json();window.__authCfg=window.__authCfg||function(){return cfg};
+ var S=JSON.parse(localStorage.getItem('g3d.auth.v1')||'null');if(!S||!S.rt){location.href='map.html';return}
+ var j;if(S.at&&S.exp>Date.now()+60000){j={access_token:S.at,refresh_token:S.rt,user:{id:S.id,email:S.email}}}else{var jr;try{jr=await fetch(cfg.url+'/auth/v1/token?grant_type=refresh_token',{method:'POST',headers:{apikey:cfg.key,'Content-Type':'application/json'},body:JSON.stringify({refresh_token:S.rt})})}catch(e){throw Error('mạng lỗi, tải lại trang')}
+ if(jr.status===400||jr.status===401){location.href='map.html';return}if(!jr.ok)throw Error('đăng nhập lỗi '+jr.status+', tải lại trang');j=await jr.json();localStorage.setItem('g3d.auth.v1',JSON.stringify({at:j.access_token,rt:j.refresh_token,exp:Date.now()+(j.expires_in||3600)*1000-30000,id:j.user.id,email:j.user.email}))}
+ await window.__sqReady(cfg.url,cfg.key,tok);if(window.__isAdmin!==true){location.href='index.html';return}
+ IDX=await(await get('index.json')).json();CAT=await(await get('catalog.json')).json();tabs();show()}catch(e){st.textContent='Lỗi tải: '+e.message}})();
+</script></body></html>

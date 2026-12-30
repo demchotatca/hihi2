@@ -1,0 +1,10 @@
+/* Hiệu ứng chạm: ô sáng lên khi đang chạm, chỉ mở bảng khi nhấc tay đúng ô. */
+html body #sq12-ui .tap-on:is(button,.tk,.cell,.row,[role=button]),
+html body .tap-on:is(#sq12-bar button){
+ background:linear-gradient(#8fd0ff,#2f6fe0)!important;color:#fff!important;
+ outline:2px solid #ffd54a;outline-offset:-2px;filter:none!important;
+ transition:none!important;
+}
+html body #sq12-skp .tk.tap-on,html body #sq12-ui .cell.tap-on{outline:3px solid #ffd54a;outline-offset:-3px;filter:brightness(1.2)!important;background:#cfe8ff!important}
+html body #sq12-ui button.tap-on{transform:translateY(1px)}
+#sq-err{position:fixed;left:4px;right:4px;bottom:4px;z-index:2147483647;background:#300d;color:#ffd0d0;font:11px/1.3 monospace;padding:4px 6px;border-radius:4px;white-space:pre-wrap;max-height:30vh;overflow:auto;pointer-events:auto}

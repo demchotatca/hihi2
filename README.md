@@ -33,3 +33,19 @@ Ký hiệu trong `noidung/`: `#` cấp, `=` nhóm, `##` bài, `-` ý, `f` công 
 ## Thành phần khác
 
 Công thức hiển thị bằng [KaTeX](https://katex.org) (giấy phép MIT), chữ Be Vietnam Pro (SIL OFL). Mã nguồn app ở thư mục `app/`.
+
+## Bộ chọn ứng dụng offline
+
+Trang đầu có lưới 12 Sứ Quân (App 1), Anh Hùng Và Quái Vật (App 2), Plants vs. Zombies (App 3) và Khoa học. Toàn bộ 219 bài học và các link Markdown cũ vẫn giữ. Bản Khoa học riêng ở `khoahoc/index.html`.
+
+Nguồn game: `demchotatca/12sq`, commit `b880abc069a996820982970b78067e0fa62ebabc`, thư mục `choi-486255322fccf428/`; lõi ở `ma-nguon/12sq.js`. Không dùng trang thông báo của nhánh main. Mã game và bảng hoạt ảnh được giữ; lớp khởi động và lưu trữ được chuyển sang offline. Các sheet ảnh đang dùng và dữ liệu map/trang bị đã xuất từ kho riêng của chủ dự án vào `app1/`. Không kèm khóa ký APK, mật khẩu, token hay dữ liệu tài khoản người chơi.
+
+- `app1/`: mã lõi, ảnh chung, bảng dữ liệu và App 1.
+- `app2/index.html`: mở game Anh Hùng Và Quái Vật với cùng thư viện ảnh, nhưng kho lưu riêng.
+- `app3/`: PVZ đúng phiên bản đã chỉ định, dùng ảnh trong gói.
+- `save-store.js`: tách dữ liệu ba game. Bản Android ghi `app1.json`, `app2.json`, `app3.json` bằng AtomicFile; bản web lưu ba JSON riêng trong localStorage.
+- Mục **Dữ liệu của tôi** có Xuất/Nhập cho từng app. Nhập sai số app bị từ chối.
+
+APK chứa sẵn nội dung và ảnh, mở lần đầu cũng không cần mạng. Bản web chạy qua HTTP/HTTPS; không mở trực tiếp bằng file://. Trên web, lần đầu cần tải gói xuống; nút dùng offline sẽ lưu toàn bộ tài nguyên khi hỗ trợ Cache Storage.
+
+Chạy `python3 congcu/cap_nhat.py` sau khi sửa bài học hoặc tài nguyên; lệnh này giữ lưới ứng dụng và cập nhật `manifest.txt`. Lệnh dựng Android ở `app/dong_goi.sh`; dùng khóa riêng đã giữ, không commit khóa hoặc mật khẩu.

@@ -1,7 +1,7 @@
 """Dựng lại web từ noidung/*.txt, tạo bản md và ghi manifest.txt cho app.
 Chạy ở thư mục gốc: python3 congcu/cap_nhat.py
 Thêm ảnh: bỏ vào thư mục anh/ rồi chạy lại. App chỉ tải file có mã khác."""
-import re, html, hashlib, os, sys, datetime
+import re, html, hashlib, os, sys, datetime, shutil
 sys.path.insert(0, os.path.dirname(__file__))
 from hinh import S
 os.chdir(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'))
@@ -92,8 +92,16 @@ ghi('index.html', dau('Khoa học', 'Tài liệu 5 môn từ lớp 1 đến lớ
     + f'</div>\n<h2>Tải app Android</h2>\n<p>App tự tải bài về máy và xem được khi không có mạng. Lần sau chỉ tải phần có thay đổi.</p>\n<p><a class="tai" href="{REPO}/raw/main/tai/KhoaHoc.apk">Tải KhoaHoc.apk</a></p>\n<h2>Bản chữ cho AI đọc</h2>\n<p>' + ', '.join(f'<a href="md/{m}.md">{t}</a>' for m, t, _, _ in ds) + '</p>\n</main></body></html>\n')
 RAW = REPO.replace('github.com', 'raw.githubusercontent.com') + '/main'
 ghi('llms.txt', '# Khoa học\n\n> Tài liệu 5 môn từ lớp 1 đến lớp 12 bằng tiếng Việt. Công thức viết bằng LaTeX trong dấu $.\n\n## Nội dung\n\n' + ''.join(f'- [{t}]({RAW}/md/{m}.md): {d} ({n} bài)\n' for m, t, d, n in ds))
+# Keep the original science pages and their relative links in their own menu entry.
+os.makedirs('khoahoc', exist_ok=True)
+for name in ['index.html','toan.html','anh.html','li.html','hoa.html','sinh.html','icon.png','llms.txt']:
+    shutil.copy2(name, os.path.join('khoahoc', name))
+for name in ['css','js','vendor','md']:
+    shutil.copytree(name, os.path.join('khoahoc', name), dirs_exist_ok=True)
+if os.path.exists('congcu/menu.html'):
+    shutil.copy2('congcu/menu.html', 'index.html')
 # ---- manifest: moi dong la "sha256 kich_thuoc duong_dan" ----
-BO = {'.git', 'app', 'tai', 'noidung', 'congcu', '__pycache__'}; BOF = {'manifest.txt', 'README.md', 'THAYDOI.md', '.gitignore', '.nojekyll'}
+BO = {'.git', '.github', 'app', 'tai', 'noidung', 'congcu', 'tests', '__pycache__'}; BOF = {'manifest.txt', 'README.md', 'THAYDOI.md', '.gitignore', '.nojekyll'}
 def doc():
     cu, v = {}, 0
     if os.path.exists('manifest.txt'):

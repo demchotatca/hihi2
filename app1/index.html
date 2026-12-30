@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="vi"><head><script src="../save-store.js" data-app="1"></script><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<script>/* man hinh lon (may tinh): chuyen sang khung dien thoai */
+(function(){try{if(window.top!==window||/[?&]raw\b/.test(location.search))return;if(!matchMedia('(pointer:fine)').matches||innerWidth<700||innerWidth<innerHeight*1.1)return;location.replace('khung.html'+location.search+location.hash)}catch(e){}})();
+</script>
+<meta name="theme-color" content="#05070d"><meta name="mobile-web-app-capable" content="yes">
+<title>12 Sứ Quân</title>
+<link rel="stylesheet" href="classic-ui.css?v=2.29">
+<link rel="stylesheet" href="jar-list.css?v=2.29"><link rel="stylesheet" href="tap-fx.css?v=2.29"><link rel="stylesheet" href="jar-panels.css?v=2.53"><link rel="stylesheet" href="jar-fix.css?v=2.41"><link rel="stylesheet" href="jar-shop.css?v=2.58">
+<style>html,body{margin:0;height:100%;background:#05070d;overflow:hidden;touch-action:manipulation;-webkit-tap-highlight-color:transparent}#web-end,#web-load{position:fixed;inset:0;z-index:2147482500;background:#05070d;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;font-family:system-ui,sans-serif;color:#fff}#web-end button,#web-load button{width:min(80vw,320px);padding:15px;border:0;border-radius:16px;background:#3a5f9f;color:#fff;font-size:19px;font-weight:700}#web-end button.o,#web-load button.o{background:#2a3350;font-weight:400}</style></head>
+<body><div id="menu-panel" hidden></div>
+<script>
+window.__OWNER='';
+window.__customSkillEffects=false;
+if(/[?&]logout=1/.test(location.search)){try{localStorage.removeItem('g3d.auth.v1')}catch(e){}}
+window.G={runtime:{peopleV3:{paused:false},keys:{}},data:{schema:2},api:{changed(){},duLieuTong(){return G.data}},ui:{$:id=>document.getElementById(id),build(){}}};
+</script>
+
+
+<script src="offline-runtime.js"></script><script src="theme.js?v=2.59"></script>
+<script src="shop.js?v=2.57"></script>
+<script src="classic-ui.js?v=2.29"></script>
+<script src="jar-native.js?v=2.29"></script>
+<script src="tap-fx.js?v=2.33"></script>
+<script src="jar-panels.js?v=2.44"></script>
+<script src="jar-ornaments.js?v=2.58"></script>
+<script src="jar-skill-catalog.js?v=2.29"></script>
+<script src="battle-test.js?v=2.61"></script>
+<script src="effect-preview.js?v=2.44"></script>
+<script src="jar-board.js?v=2.44"></script>
+<script src="library-images.js?v=2.40"></script><script src="ice400600.js?v=2.44"></script><script src="wave-skills.js?v=2.44"></script>
+<script src="jar-shop.js?v=2.59"></script><script src="tool-dock.js?v=2.61"></script><script src="mana-sandbox.js?v=2.44"></script><script src="skill-frames.js?v=2.48"></script><script src="skill-asset-grid.js?v=2.47"></script><script src="skill-studio.js?v=2.47"></script><script src="jar-fx.js?v=2.60"></script>
+<script src="skill-mode.js?v=2.61"></script>
+
+
+
+<script src="art2.js"></script><script src="hvdata.js"></script><script src="st.js"></script><script src="hv.js"></script>
+<script>
+(function(){
+let K=null;const lk=()=>'g3d.local.offline';
+const readLocal=()=>{try{return JSON.parse(localStorage.getItem(lk())||'null')}catch(e){return null}};
+let lastSave='';const backup=()=>{try{const now=JSON.stringify(G.data);if(now===lastSave)return;localStorage.setItem(lk(),JSON.stringify({ts:Date.now(),data:G.data}));lastSave=now}catch(e){console.error(e)}};
+window.__sqCheckpoint=backup;
+function endScreen(){const d=document.createElement('div');d.id='web-end';d.innerHTML='<h2 style="margin:0 0 6px">12 Sứ Quân</h2><button id="we-p">Chơi tiếp</button><button class="o" id="we-g">Chọn game khác</button><button class="o" id="we-o">Đăng xuất / đổi tài khoản</button>';document.body.appendChild(d);
+ d.querySelector('#we-p').onclick=()=>{d.remove();K.openGame()};d.querySelector('#we-g').onclick=()=>{d.remove();window.__launcher(K)};d.querySelector('#we-o').onclick=()=>window.__authLogout()}
+function legacyLauncher(k){let o=document.getElementById('hv-launch');if(o)o.remove();const gx=window.__gx;o=document.createElement('div');o.id='hv-launch';
+ o.style.cssText='position:fixed;inset:0;z-index:2147482400;background:linear-gradient(160deg,#0b1330,#1c2a5e 60%,#2a1f55);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:26px;font-family:system-ui,sans-serif;color:#fff;user-select:none;-webkit-user-select:none';
+ o.innerHTML='<div style="font-size:26px;font-weight:800">Chọn game</div><div id="hl-r" style="display:flex;gap:26px;flex-wrap:wrap;justify-content:center"></div><div style="color:#6f7aa0;font-size:12px">Phiên bản '+(window.__VER||'?')+' · App 3 v3.0</div>';
+ document.body.appendChild(o);const r=o.querySelector('#hl-r');
+ const tile=(ei,name,sub,fn,poster)=>{const t=document.createElement('div');t.style.cssText='width:150px;text-align:center;cursor:pointer';const c=document.createElement('canvas');c.width=150;c.height=150;c.style.cssText='width:150px;height:150px;background:#141c3c;border:3px solid #4a63b0;border-radius:26px;image-rendering:pixelated;box-sizing:border-box';t.appendChild(c);
+  const l=document.createElement('div');l.style.cssText='margin-top:10px;font-size:18px;font-weight:800';l.textContent=name;t.appendChild(l);const s=document.createElement('div');s.style.cssText='font-size:13px;color:#9aa3c0';s.textContent=sub;t.appendChild(s);
+  const g=c.getContext('2d');g.imageSmoothingEnabled=false;if(poster){const im=new Image();im.onload=()=>{g.clearRect(0,0,150,150);g.drawImage(im,0,0,150,150)};im.src=poster;t.onclick=fn;r.appendChild(t);return}let n=0;const E=gx&&gx.EL()[ei];
+  const go=()=>{if(!c.isConnected)return;g.clearRect(0,0,150,150);const im=E&&gx.img(E.ph);if(im){const pw=E.pw||48,fr=Math.max(1,Math.floor(im.width/pw)),f=Math.floor(performance.now()/110)%fr,sc=2.6;g.drawImage(im,f*pw,0,pw,pw,75-pw*sc/2,75-pw*sc/2,pw*sc,pw*sc)}else if(n++<60){}setTimeout(go,im?110:250)};
+  if(gx&&E)gx.preload([E.ph]).catch(()=>{});t.onclick=fn;r.appendChild(t);go()};
+ tile(0,'12 Sứ Quân','Phiêu lưu nhập vai',()=>{o.remove();k.openGame()});
+ tile(2,'Anh Hùng Và Quái Vật','Thủ thành · 50 màn',()=>{o.remove();window.HV.open(()=>launcher(k))});
+ tile(0,'Plants vs. Zombies','App 3 · Cây và zombie gốc',()=>{o.remove();window.PVZ3.open(()=>launcher(k))},'app3/assets/app3-icon.png?v=3.9');
+ if(new URLSearchParams(location.search).get('app')==='3'&&!window.__app3AutoOpened){window.__app3AutoOpened=true;o.remove();window.PVZ3.open(()=>launcher(k))}}
+function launcher(){window.__suiteExit()}
+window.__launcher=launcher;
+
+const SIGN={};let signAt=0,FILES=[];
+const norm=u=>typeof u!=='string'||/^([a-z][a-z0-9+.-]*:|\/\/)/i.test(u)?'':u.split(/[?#]/)[0].replace(/^(\.\/)+/,'');
+const rel=u=>{const p=norm(u);return p&&SIGN[p]||null};
+const F0=window.fetch.bind(window);window.fetch=function(u,o){const s=rel(u);return F0(s||u,o)};
+try{const d=Object.getOwnPropertyDescriptor(HTMLImageElement.prototype,'src');Object.defineProperty(HTMLImageElement.prototype,'src',{get:d.get,set(v){const s=rel(v);d.set.call(this,s||v)},configurable:true,enumerable:d.enumerable})}catch(e){}
+function box(msg,btns){const o=document.getElementById('web-load');if(o)o.remove();const d=document.createElement('div');d.id='web-load';const p=document.createElement('div');p.style.cssText='max-width:86vw;text-align:center;line-height:1.5;font-size:17px';p.textContent=msg;d.appendChild(p);
+ (btns||[]).forEach(b=>{const x=document.createElement('button');x.textContent=b[0];if(b[2])x.className='o';x.onclick=b[1];d.appendChild(x)});document.body.appendChild(d)}
+const unbox=()=>{const o=document.getElementById('web-load');if(o)o.remove()};
+async function sb(path,opt){const cfg=window.__authCfg(),tok=await window.__authFresh();opt=opt||{};return F0(cfg.url+'/storage/v1'+path,Object.assign({},opt,{headers:Object.assign({apikey:cfg.key,Authorization:'Bearer '+tok},opt.headers||{})}))}
+async function signAll(){const cfg=window.__authCfg();const r=await sb('/object/sign/game',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({expiresIn:43200,paths:FILES})});if(!r.ok)throw Error('sign '+r.status);
+ const j=await r.json();for(const x of j){if(x&&x.signedURL&&!x.error){const s=x.signedURL;SIGN[x.path]=s.indexOf('/storage/v1')===0?cfg.url+s:cfg.url+'/storage/v1'+s}}signAt=Date.now()}
+window.__netWhy='';
+async function tryLoad(){
+ box('Đang mở 12SQ trong máy…');
+ try {await window.__offlineReady;await window.__loadMaps();await window.__loadEdits();
+ let code=await (await fetch('12sq.js')).text();window.__SIGNREL=u=>u;
+  code=code.replace("const dirUrl=n=>BU[n]||(K.dir||DIRS[0])+n+'.png';","const dirUrl=n=>BU[n]||window.__SIGNREL((K.dir||DIRS[0])+n+'.png');");
+  if(window.__spiritFix)code=window.__spiritFix(code);
+  const F="function buildArea(id){";if(code.includes(F))code=code.replace(F,F+"const o=buildArea0(id);return window.__mapFix?window.__mapFix(o):o}function buildArea0(id){");
+  const A="const cl=img('cloud');",B="const L=[],q=d.quest;";
+  if(code.includes(A)&&code.includes(B))code=code.replace(A,"if(!(window.__theme&&(()=>{try{return window.__theme(cx,AR,camX,camY,vw,vh)}catch(e){window.__errShow&&window.__errShow('map: '+e.message);return false}})())){"+A).replace(B,"}"+B);
+  if(window.__shopFix)code=window.__shopFix(code);
+  const s=document.createElement('script');s.textContent=code;document.head.appendChild(s)
+ }catch(e){window.__netWhy=e.message;return 'net'}
+ return G.runtime&&G.runtime.sq12?'ok':'net';
+}
+function wait(btns,msg){return new Promise(res=>box(msg,btns(res)))}
+async function ensure(){if(await tryLoad()==='ok'){unbox();return true}box('Chưa mở được 12SQ: '+window.__netWhy,[['Thử lại',()=>location.reload()],['Chọn ứng dụng',()=>window.__suiteExit(),1]]);return false}
+function editBtn(){if(window.__isAdmin!==true||document.getElementById('g3d-map'))return;const a=document.createElement('a');a.id='g3d-map';a.href='map.html';a.target='_top';a.textContent='🗺';a.title='Sửa map';a.style.cssText='position:fixed;left:40px;top:96px;z-index:2147482000;width:32px;height:32px;border-radius:16px;background:rgba(20,26,41,.75);font-size:17px;line-height:32px;text-align:center;text-decoration:none';document.body.appendChild(a)}
+window.__AUTH_BOOT(async function(ap){
+ if(false){
+  const APP='https://editor.game3d.local';
+  const owner=await new Promise(res=>{let done=false;const fin=v=>{if(!done){done=true;removeEventListener('message',h);res(v)}};
+   const h=ev=>{const d=ev.data;if(ev.source===parent&&ev.origin===APP&&d&&d.channel==='G3DShell'&&d.kind==='user-ack')fin(!!d.owner)};
+   addEventListener('message',h);try{parent.postMessage({channel:'G3DWeb',kind:'user',email:window.__authUser()},APP)}catch(e){}setTimeout(()=>fin(false),1500)});
+  if(owner){window.__noSync=true;document.body.insertAdjacentHTML('beforeend','<div id="web-end"><h2>Đang mở thư mục máy…</h2></div>');return}
+ }
+ if(!(await ensure()))return;K=G.runtime.sq12;
+ const loc=readLocal();ap();
+ if(loc&&loc.data&&loc.data.schema===2){const ca=window.__cloudAt?Date.parse(window.__cloudAt):0;if(!ca||loc.ts>ca){G.data=loc.data;window.__forcePush=true}}
+ setInterval(backup,1000);addEventListener('pagehide',backup);document.addEventListener('visibilitychange',()=>{if(document.hidden)backup()});
+ let was=false;setInterval(()=>{if(K.open)was=true;else if(was&&!document.getElementById('web-end')){was=false;if(window.__goLauncher){window.__goLauncher=0;window.__launcher(K)}else endScreen()}},600);
+ try{await window.__art2load();window.__art2warm&&window.__art2warm()}catch(e){}
+ K.openGame()});
+})();
+</script></body></html>
+

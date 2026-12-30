@@ -1,0 +1,132 @@
+/* Hình học theo sprite info/skilltree 82×200 ghép đối xứng. */
+html body #sq12-ui .jar-skills,html body #sq12-ui #sq12-skp .kp.jar-skills{
+ display:flex!important;flex-direction:column!important;gap:7px;padding:10px 12px!important;overflow:hidden!important;min-height:0;
+ background:#effbfc!important;font:15px/1.35 JAR12,SQPX,system-ui!important;
+}
+html body #sq12-ui #sq12-skp.jar-skill-overlay{position:absolute;inset:0;z-index:21;background:#0005}
+html body #sq12-ui #sq12-skp.jar-skill-overlay .kp{inset:3% 4% calc(var(--nbb,24px) + 8px)!important;max-height:none;border-radius:0}
+html body #sq12-ui .jar-skill-header{display:flex;align-items:center;justify-content:space-between;gap:8px;flex:none;padding:0 2px 7px;border-bottom:1px solid #adb9ba}
+html body #sq12-ui .jar-skill-header .sbox{min-width:66px;padding:2px 8px;text-align:center;color:#0012bf;background:#e3e6ed;border:1px solid #28627c;box-shadow:inset -1px -1px #fff9cf}
+html body #sq12-ui .jar-skill-tree{position:relative;flex:none;width:min(95%,280px,42dvh);aspect-ratio:164/200;margin:0 auto;isolation:isolate}
+html body #sq12-ui .jar-skill-tree>.jar-tree-art{position:absolute;inset:0;width:100%!important;height:100%!important;image-rendering:pixelated;pointer-events:none}
+html body #sq12-ui .jar-skills .jar-skill-tree>button.jar-skill-node{position:absolute;width:19.5122%;height:16%;min-width:0;min-height:0;margin:0!important;padding:0!important;transform:translate(-50%,-50%)!important;border:1px solid #b98233!important;border-radius:0!important;background:#c9cdd0!important;box-shadow:inset 0 0 0 1px #fff!important;display:flex;align-items:center;justify-content:center;overflow:visible}
+html body #sq12-ui .jar-skill-node>span{width:100%!important;height:100%!important;transform:none!important;background-size:900% 400%!important;background-position:inherit;image-rendering:pixelated}
+html body #sq12-ui .jar-skill-node.off>span{filter:grayscale(1) brightness(.85)}
+html body #sq12-ui .jar-skill-node small{position:absolute;right:1px;bottom:0;color:#fff;font:12px JAR12,SQPX,system-ui;text-shadow:1px 1px #000;pointer-events:none}
+html body #sq12-ui .jar-skill-node.sel{outline:2px solid #12a7b7!important;outline-offset:2px;box-shadow:inset 0 0 0 1px #fff!important}
+html body #sq12-ui .jar-skill-details{flex:1;min-height:50px;overflow-y:auto;touch-action:pan-y;overscroll-behavior:contain;border-top:1px solid #adb9ba;padding-top:6px}
+html body #sq12-ui .jar-skill-name{font-size:18px;color:#080808;margin-bottom:2px}
+html body #sq12-ui .jar-skill-level{font-size:13px;color:#1e4964;margin-bottom:5px}
+html body #sq12-ui .jar-skill-description{white-space:pre-line;line-height:1.4;color:#111}
+html body #sq12-ui .jar-skill-requirement{color:#d00000;margin-top:5px}
+html body #sq12-ui .jar-skill-actions{display:flex;gap:10px;flex:none;padding-top:3px}
+html body #sq12-ui .jar-skills .jar-skill-actions button:not([data-k]){flex:1;margin:0!important;padding:5px!important;min-height:32px;border-radius:0!important;border:2px solid #d4b54e!important;background:#397fdf!important;border-image:var(--jar-strip) 3 6 3 6 fill / 3px 6px!important;color:white;font:15px JAR12,SQPX,system-ui!important}
+html body #sq12-ui .jar-skill-actions button:disabled{opacity:.45}
+html body #sq12-idlg,html body #g-dl:has(.jar-item-info){background:transparent!important;padding:0;z-index:2147483300}
+html body #sq12-idlg .bx.jar-item-info,html body #g-dl>.jar-item-info{
+ position:relative;width:min(92%,380px)!important;max-height:78dvh;overflow-y:auto;box-sizing:border-box;gap:0;
+ padding:12px 13px 10px!important;background:#effbfc!important;color:#080808!important;
+ border:3px solid #8157d8!important;border-radius:0!important;box-shadow:inset 0 0 0 1px #37a6df,inset 0 0 0 3px #c0e6f2!important;
+ font:16px/1.4 JAR12,SQPX,system-ui!important;isolation:isolate;
+}
+html body .jar-item-info::before{content:'';position:absolute;z-index:-1;right:6px;bottom:20px;width:62%;height:65%;opacity:.18;background:var(--jar-dragon,none) right bottom/contain no-repeat;pointer-events:none;image-rendering:pixelated}
+html body .jar-item-head{display:flex!important;flex-direction:column!important;align-items:stretch!important;gap:5px!important;text-align:left!important;margin:0!important}
+html body .jar-item-icon{align-self:center;display:flex;align-items:center;justify-content:center;width:48px;height:48px;margin:0 auto 2px;image-rendering:pixelated}
+html body .jar-item-icon>*{width:48px!important;height:48px!important;max-width:100%;image-rendering:pixelated}
+html body .jar-item-head b{font:17px JAR12,SQPX,system-ui!important;color:#080808!important}
+html body #g-dl .row.jar-item-head b::before,html body #sq12-idlg .jar-item-head b::before{content:'';display:inline-block;width:18px;height:18px;background:var(--jar-spark,none) 0 0/400% 100% no-repeat;image-rendering:pixelated;vertical-align:middle}
+html body .jar-item-head>div:not(.jar-item-icon)>div{font-size:12px;color:#53646c}
+html body .jar-divider{height:1px;position:relative;background:#b2bcbc;margin:10px 0;flex:none}
+html body .jar-divider::after{content:none}
+html body .jar-item-info .jar-item-lines{border:0!important;margin:0!important;padding:0!important;white-space:normal;font:inherit!important;color:#111!important;line-height:1.45!important}
+html body .jar-item-line{margin:3px 0}
+html body .jar-item-line::before{content:'› ';font-weight:bold;color:#111}
+html body .jar-item-line.bonus{color:#0019db!important}
+html body .jar-item-line.requirement{color:#dc100d!important}
+html body .jar-item-info>.bt{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+html body .jar-item-info>.bt button,html body #g-dl>.jar-item-info>button{font-size:13px!important;min-height:28px;margin-top:7px;border-radius:0!important}
+html body #g-ov.jar-shop{background:#effbfc!important;padding:0!important;display:flex;flex-direction:column;font:16px JAR12,SQPX,system-ui!important}
+html body #g-ov.jar-shop .frame{background:transparent!important;border:0!important;box-shadow:none!important;flex:1;min-height:0}
+html body #g-ov .jar-shop-stats{display:grid;grid-template-columns:70px 1fr;gap:8px;flex:none;padding:8px 8px 12px;border-bottom:1px solid #a8b8ba;background:#effbfc;color:#111}
+html body #g-ov .jar-shop-portrait{height:80px;border:2px solid #197998;background:#e5f8ff;display:flex;align-items:center;justify-content:center;overflow:hidden}
+html body #g-ov .jar-shop-portrait canvas{width:76px!important;height:80px!important;border:0!important;border-radius:0!important;background:none!important}
+html body #g-ov .jar-shop-stats-grid{display:grid;grid-template-columns:auto minmax(30px,1fr) auto minmax(30px,1fr);gap:4px 5px;align-content:center;font-size:14px}
+html body #g-ov .jar-shop-stats-grid b{font-weight:400;text-align:center;background:#e2e6eb;border:1px solid #216282;box-shadow:inset -1px -1px #fffee2;color:#111}
+html body #g-ov.jar-shop .body{padding:5px 0!important;overflow-y:auto;flex:1;min-height:0;background:#effbfc var(--jar-dragon,none) right bottom/55% auto no-repeat!important}
+html body #g-ov .jar-shop-category{display:block;width:100%;text-align:left;margin:0;padding:7px 8px!important;background:transparent!important;box-shadow:none!important;border:0!important;color:#111!important;border-radius:0;font:17px JAR12,SQPX,system-ui!important}
+html body #g-ov .jar-shop-category::before{content:'▹';display:inline-block;margin-right:12px;color:#4c8b24}
+html body #g-ov .jar-shop-category[aria-expanded=true]::before{content:'▿';color:#bb6d00}
+html body #g-ov .jar-shop-rows[hidden]{display:none!important}
+html body #g-ov.jar-shop .cell{grid-template-columns:48px 1fr;column-gap:7px;font-size:16px!important;min-height:58px;padding:3px 5px!important;content-visibility:visible}
+html body #g-ov.jar-shop .cell>:first-child{width:44px!important;height:44px!important}
+html body #g-ov.jar-shop .cell>span:nth-child(2){font-weight:400;color:#111}
+html body #g-ov.jar-shop .cell.selected{border-top-color:#f6a119!important;border-bottom-color:#f6a119!important;background:#fff9c8!important}
+html body #g-ov .jar-shop-wallet{align-self:flex-end;padding:2px 8px;background:#fff;color:#111;border:1px solid #222;font-size:16px;flex:none}
+html body #g-ov .jar-shop-bar{display:flex;justify-content:space-between;min-height:26px;flex:none;background:#397fdf;border:2px solid #d4b54e;border-image:var(--jar-strip) 3 6 3 6 fill / 3px 6px;color:#fff}
+html body #g-ov .jar-shop-bar button{background:transparent!important;border:0!important;color:white!important;font:15px JAR12,SQPX,system-ui!important;padding:3px 10px;min-width:65px}
+html body #g-ov.jar-shop .jar-divider{margin:0}
+@media(max-height:500px){html body #sq12-ui .jar-skill-tree{width:min(35%,140px,32dvh)}html body #sq12-ui .jar-skills{gap:3px!important}html body #sq12-ui .jar-skill-header{padding-bottom:2px}}
+/* Bảng trong trận: chỉ hàng chiêu đã học, không dùng cây học chiêu. */
+html body #sq12-ui #sq12-skp.jar-battle-skills{position:absolute;inset:0;z-index:21;background:transparent;display:flex;align-items:center;justify-content:center;padding:16px 12px 60px;box-sizing:border-box}
+html body #sq12-ui #sq12-skp.jar-battle-skills>.kp{position:relative!important;inset:auto!important;width:min(100%,360px);height:auto;min-height:200px;max-height:64dvh;padding:12px 14px 18px!important;display:flex;flex-direction:column;background:#effbfc!important;font:16px/1.4 JAR12,SQPX,system-ui!important}
+html body #sq12-ui .jar-battle-icons{display:flex;justify-content:center;gap:24px;overflow-x:auto;padding:2px 4px 7px;flex:none}
+html body #sq12-ui #sq12-skp .jar-battle-icon{position:relative;width:42px;height:42px;min-width:42px;padding:0!important;margin:0!important;border:1px solid #999!important;border-radius:0!important;box-shadow:none!important;background:none!important;display:grid;place-items:center;overflow:visible}
+html body #sq12-ui #sq12-skp .jar-battle-icon>span{width:100%!important;height:100%!important;transform:none!important;background-size:900% 400%!important}
+html body #sq12-ui #sq12-skp .jar-battle-icon.off>span{filter:grayscale(1) brightness(.85)}
+html body #sq12-ui #sq12-skp .jar-battle-icon.sel::after{content:'';position:absolute;inset:-4px;background:var(--jar-focus,none) center/100% 100% no-repeat;pointer-events:none;image-rendering:pixelated}
+html body #sq12-ui .jar-battle-name{font-size:18px;color:#080808;margin-bottom:4px}
+html body #sq12-ui .jar-battle-description{color:#080808;white-space:pre-line;overflow-y:auto;min-height:80px;line-height:1.4;touch-action:pan-y}
+html body #sq12-ui #sq12-skp .jar-battle-bar{position:absolute;left:0;right:0;bottom:0;min-height:26px;display:flex;justify-content:space-between;background:#397fdf;border:2px solid #d4b54e;border-image:var(--jar-strip) 3 6 3 6 fill / 3px 6px}
+html body #sq12-ui #sq12-skp .jar-battle-bar button{border:0!important;border-radius:0!important;background:transparent!important;box-shadow:none!important;padding:3px 10px!important;margin:0!important;color:#fff;font:15px JAR12,SQPX,system-ui!important}
+html body #sq12-ui #sq12-skp .jar-battle-bar button[hidden]{display:none!important}
+html body #sq12-ui #sq12-skp .jar-battle-bar button:last-child{margin-left:auto!important}
+/* Mỗi bảng chỉ một lớp viền, vẽ bằng a_45 và ảnh corner/2 nguyên bản. */
+html body #sq12-ui #sq12-idlg .bx.jar-original-panel,html body #sq12-ui .jar-original-panel,html body #sq12-ui #sq12-skp .jar-original-panel,html body #g-dl>.jar-original-panel{border:0!important;border-image:none!important;border-radius:0!important;box-shadow:none!important;outline:0!important;background-color:#effbfc!important}
+html body .jar-original-frame{position:absolute!important;inset:0!important;width:100%!important;height:100%!important;pointer-events:none!important;image-rendering:pixelated;z-index:4}
+html body .jar-original-divider{position:relative;height:12px!important;min-height:12px;flex:none;background:none!important;border:0!important;box-shadow:none!important;margin:5px 0!important;padding:0!important}
+html body .jar-original-divider::after{content:none!important}
+html body .jar-original-divider>canvas{display:block!important;width:100%!important;height:12px!important;image-rendering:pixelated;pointer-events:none}
+html body #g-ov .cell>span:nth-child(2)::before{content:'';display:inline-block;width:18px;height:18px;background:var(--jar-spark,none) 0 0/400% 100% no-repeat;vertical-align:middle;image-rendering:pixelated}
+html body .jar-item-line::before{content:'+ ';font-weight:bold}
+
+/* v2.19: chỉ canvas vẽ viền; vô hiệu hoá cả các selector ID cũ. */
+html body #sq12-ui #sq12-sm.jar-original-panel,
+html body #sq12-ui #sq12-dlgx.jar-original-panel{
+ border:0!important;border-image:none!important;border-radius:0!important;
+ box-shadow:none!important;outline:0!important;background-color:#effbfc!important;
+}
+html body #sq12-ui #sq12-dlgx{
+ left:4%!important;right:4%!important;top:34%!important;padding:12px 14px 14px!important;
+ box-sizing:border-box;text-align:center;color:#080808!important;
+ font:16px/1.4 JAR12,SQPX,system-ui!important;isolation:isolate;
+ background:#effbfc var(--jar-dragon,none) right center/auto 100% no-repeat!important;
+}
+html body #sq12-ui #sq12-dlgx b{font-size:19px!important;font-weight:700!important}
+html body #sq12-ui #sq12-dlgx p{font-size:16px!important;margin:8px 0 12px!important}
+html body #sq12-ui #sq12-dlgx>div{display:flex;justify-content:space-around;gap:18px;margin-top:8px!important}
+html body #sq12-ui #sq12-dlgx button.yn,
+html body #sq12-ui #sq12-skp .jar-battle-bar button.jar-action{
+ position:relative;box-sizing:border-box;min-width:88px;min-height:30px;
+ margin:0!important;padding:3px 16px!important;border:3px solid #d9b638!important;
+ border-image:var(--jar-strip,none) 3 6 3 6 fill / 3px 6px / 0 stretch!important;
+ border-radius:0!important;background:linear-gradient(#b9edff 0 12%,#69baff 13% 43%,#3385ee 44% 78%,#1755dd 79%)!important;
+ box-shadow:inset 0 0 0 1px #fff2a4!important;outline:0!important;
+ color:#080808!important;text-shadow:1px 1px #cceeff!important;
+ font:16px/1.2 JAR12,SQPX,system-ui!important;transform:none!important;
+}
+html body #sq12-ui #sq12-dlgx button.yn:is(.tap-on,:focus-visible):not(:disabled),
+html body #sq12-ui #sq12-skp .jar-battle-bar button.jar-action:is(.tap-on,:focus-visible):not(:disabled){
+ box-shadow:0 0 0 2px #ffe5a0,0 0 8px 4px #e9b15c,inset 0 0 0 1px #fff!important;
+ filter:brightness(1.16)!important;font-weight:700!important;
+}
+html body #sq12-ui #sq12-skp .jar-battle-bar{
+ border:0!important;border-image:none!important;background:none!important;
+ padding:5px 12px 8px;gap:12px;box-sizing:border-box;
+}
+html body #sq12-ui #sq12-skp .jar-battle-bar button.jar-action:disabled{
+ opacity:.42!important;filter:grayscale(1)!important;box-shadow:none!important;cursor:default;
+}
+html body #sq12-ui .jar-battle-name,html body #sq12-ui .jar-skill-name{font-weight:700!important}
+html body #sq12-ui .jar-battle-mana{font-size:14px;color:#204ca0;margin-bottom:8px}
+html body #g-ov.jar-shop{padding-bottom:max(env(safe-area-inset-bottom,0px),52px)!important;box-sizing:border-box}
+html body #g-ov.jar-shop .jar-shop-bar{margin:0 6px 4px;border-radius:2px}

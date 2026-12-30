@@ -1,17 +1,11 @@
-<!DOCTYPE html>
-<html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Khoa học</title><meta name="description" content="Tài liệu 5 môn từ lớp 1 đến lớp 12: Toán, Tiếng Anh, Vật lí, Hóa học, Sinh học">
-<link rel="icon" href="icon.png"><link rel="stylesheet" href="vendor/katex/katex.min.css"><link rel="stylesheet" href="css/style.css">
-</head><body class="nha"><main>
-<header><img src="icon.png" alt="" width="72" height="72"><div><h1>Khoa học</h1><p>219 bài của 5 môn, từ lớp 1 đến lớp 12.</p></div></header>
-<div class="ds"><a class="toan" href="toan.html"><strong>Toán</strong><span>Con số, chữ x, hình học, lượng giác, đạo hàm, tích phân</span><small>61 bài</small></a>
-<a class="anh" href="anh.html"><strong>Tiếng Anh</strong><span>Từ vựng, 12 thì, câu, phát âm, đọc và viết</span><small>46 bài</small></a>
-<a class="li" href="li.html"><strong>Vật lí</strong><span>Lực, ánh sáng, điện, sóng, khí, hạt nhân</span><small>37 bài</small></a>
-<a class="hoa" href="hoa.html"><strong>Hóa học</strong><span>Nguyên tử, phương trình, acid, base, hữu cơ</span><small>36 bài</small></a>
-<a class="sinh" href="sinh.html"><strong>Sinh học</strong><span>Tế bào, cơ thể người, di truyền, tiến hóa, sinh thái</span><small>39 bài</small></a></div>
-<h2>Tải app Android</h2>
-<p>App tự tải bài về máy và xem được khi không có mạng. Lần sau chỉ tải phần có thay đổi.</p>
-<p><a class="tai" href="https://github.com/demchotatca/hihi2/raw/main/tai/KhoaHoc.apk">Tải KhoaHoc.apk</a></p>
-<h2>Bản chữ cho AI đọc</h2>
-<p><a href="md/toan.md">Toán</a>, <a href="md/anh.md">Tiếng Anh</a>, <a href="md/li.md">Vật lí</a>, <a href="md/hoa.md">Hóa học</a>, <a href="md/sinh.md">Sinh học</a></p>
-</main></body></html>
+<!doctype html><html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Ứng dụng của tôi</title><link rel="stylesheet" href="suite.css"></head><body>
+<main id="launcher"><header><span class="eyebrow">GÓC CỦA MÌNH</span><h1>Học một chút.<br>Chơi một chút.</h1><p>Mở ứng dụng bạn thích, kể cả khi không có mạng.</p></header>
+<section class="grid" aria-label="Chọn ứng dụng">
+<button class="app sq" data-open="1"><span class="art"><img src="app1/anh/anh12sq1/createcs/bk.png" alt="" loading="eager"><b>12</b></span><span class="app-number">APP 1</span><strong>12 Sứ Quân</strong><span>Phiêu lưu · Đánh cờ</span><span class="open">Vào chơi</span></button>
+<button class="app learn" data-open="khoahoc"><span class="art"><img src="khoahoc/icon.png" alt="" loading="eager"></span><span class="app-number">GÓC HỌC TẬP</span><strong>Khoa học</strong><span>5 môn · Lớp 1–12</span><span class="open">Vào học</span></button>
+<button class="app heroes" data-open="2"><span class="art"><img src="app1/anh/anh12sq1/bo3/st2.png" alt=""><b>AH</b></span><span class="app-number">APP 2</span><strong>Anh Hùng Và Quái Vật</strong><span>Thủ thành · 50 màn</span><span class="open">Vào chơi</span></button>
+<button class="app pvz" data-open="3"><span class="art"><img src="app3/assets/app3-icon.png" alt="" loading="eager"></span><span class="app-number">APP 3</span><strong>Plants vs. Zombies</strong><span>Cây và zombie · 50 màn</span><span class="open">Vào chơi</span></button>
+</section><footer><span id="offline-state">Sẵn sàng dùng offline</span><button id="offline-download">Tải để dùng offline</button><button id="data">Dữ liệu của tôi</button></footer></main>
+<div id="workspace" hidden><iframe id="app-frame" title="Ứng dụng" allow="fullscreen"></iframe><button id="home" aria-label="Về lưới ứng dụng">▦ <span>Ứng dụng</span></button></div>
+<dialog id="saves"><form method="dialog"><button class="close" aria-label="Đóng">×</button></form><h2>Dữ liệu của tôi</h2><p>Mỗi ứng dụng lưu riêng. Bạn có thể xuất bản sao hoặc nhập lại.</p><div id="save-rows"></div><p id="save-note" role="status"></p></dialog><input id="import" type="file" accept=".json,application/json" hidden>
+<script src="suite.js"></script><script src="offline-ui.js"></script></body></html>

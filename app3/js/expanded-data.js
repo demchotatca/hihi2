@@ -1,0 +1,52 @@
+/* A_008 — 49 plant definitions and 27 zombie definitions; editable balance. */
+'use strict';
+(()=>{
+const names={sun:['Hướng dương','Sunflower'],pea:['Đậu bắn','Peashooter'],wall:['Óc chó','Wall-nut'],bomb:['Bom anh đào','Cherry Bomb'],ice:['Đậu băng','Snow Pea'],mine:['Mìn khoai tây','Potato Mine'],double:['Đậu hai nòng','Repeater'],eater:['Cây ăn thịt','Chomper'],puff:['Nấm nhỏ','Puff-shroom'],moon:['Nấm mặt trời','Sun-shroom'],fume:['Nấm khói','Fume-shroom'],freeze:['Nấm băng','Ice-shroom'],lily:['Lá sen','Lily Pad'],water:['Rong kéo','Tangle Kelp'],triple:['Đậu ba hàng','Threepeater'],spike:['Cỏ gai','Spikeweed'],torch:['Gốc đuốc','Torchwood'],cactus:['Xương rồng','Cactus'],fan:['Cỏ quạt','Blover'],lantern:['Đèn lồng','Plantern'],pot:['Chậu hoa','Flower Pot'],cabbage:['Bắp cải','Cabbage-pult'],melon:['Dưa hấu','Melon-pult'],coffee:['Cà phê','Coffee Bean']};
+for(const p of GD.PLANTS){p.name=names[p.id][0];p.en=names[p.id][1]}
+const add=(id,name,en,cost,hp,cool,unlock,role,extra,desc)=>GD.PLANTS.push({id,name,en,cost,hp,cool,unlock,role,color:'#75aa53',...extra,desc});
+add('grave','Cây ăn mộ','Grave Buster',75,300,7,12,'grave',{},'Đặt lên bia mộ để ăn và dọn ô sau 3 giây.');
+add('hypno','Nấm thôi miên','Hypno-shroom',75,300,20,14,'hypno',{nocturnal:true},'Zombie cắn nấm sẽ quay lại đánh đồng đội. Không thôi miên xe và khổng lồ.');
+add('scared','Nấm nhát','Scaredy-shroom',25,300,7,16,'shooter',{nocturnal:true,rate:1.6,damage:20,scared:true},'Bắn xa; ngừng bắn và co lại khi có zombie đến gần.');
+add('doom','Nấm hủy diệt','Doom-shroom',125,300,35,18,'doom',{nocturnal:true,damage:1800},'Nổ vùng rộng, để lại hố tạm thời không trồng được.');
+add('squash','Bí đè','Squash',50,300,20,22,'squash',{damage:1800},'Đợi zombie đến gần rồi nhảy đè mục tiêu.');
+add('jalapeno','Ớt nổ','Jalapeno',125,300,35,24,'laneBomb',{damage:1800},'Thiêu toàn bộ zombie trên một hàng và dọn băng trên hàng.');
+add('tall','Óc chó cao','Tall-nut',125,8000,25,26,'wall',{},'Chắn được zombie nhảy sào, pogo và cưỡi cá heo.');
+add('sea','Nấm biển','Sea-shroom',0,300,20,31,'shooter',{waterOnly:true,nocturnal:true,rate:1.7,damage:20,range:300},'Trồng trực tiếp trên nước; bắn gần, ngủ ban ngày.');
+add('split','Đậu hai phía','Split Pea',125,300,7,32,'split',{rate:1.5,damage:20},'Bắn một hạt phía trước và hai hạt phía sau.');
+add('star','Khế sao','Starfruit',125,300,7,34,'star',{rate:1.6,damage:20},'Bắn sao theo năm hướng, kể cả zombie ở phía sau.');
+add('pumpkin','Bí ngô giáp','Pumpkin',125,4000,25,36,'armor',{},'Bọc bảo vệ cây cùng ô. Xẻng dọn lớp bí trước.');
+add('magnet','Nấm nam châm','Magnet-shroom',100,300,15,38,'magnet',{nocturnal:true,rate:15},'Hút mũ/xô/khiên/thang và đồ kim loại ở gần.');
+add('corn','Ngô ném','Kernel-pult',100,300,7,42,'lobber',{rate:2,damage:20,butter:true},'Ném hạt ngô; 25% lượt ném bơ làm zombie đứng lại.');
+add('garlic','Tỏi','Garlic',50,400,7,43,'garlic',{},'Zombie cắn tỏi sẽ đổi sang hàng đất bên cạnh.');
+add('umbrella','Lá dù','Umbrella Leaf',100,300,7,45,'umbrella',{},'Bảo vệ vùng 3 × 3 trước bungee và đạn máy ném.');
+add('marigold','Hoa vạn thọ','Marigold',50,300,20,46,'coin',{rate:24},'Tạo tiền xu trong trận; tiền được giữ khi kết thúc trận.');
+add('gatling','Đậu súng máy','Gatling Pea',250,300,25,47,'shooter',{rate:1.4,damage:20,shots:4,upgradeOf:'double'},'Nâng cấp Đậu hai nòng; bắn bốn hạt mỗi lượt.');
+add('twinsun','Hướng dương đôi','Twin Sunflower',150,300,25,47,'sun',{rate:18,sunValue:50,upgradeOf:'sun'},'Nâng cấp Hướng dương, tạo 50 nắng mỗi chu kỳ.');
+add('gloom','Nấm u sầu','Gloom-shroom',150,300,25,48,'gloom',{nocturnal:true,rate:1.2,damage:40,upgradeOf:'fume'},'Nâng cấp Nấm khói; phun quanh tám hướng ở gần.');
+add('cattail','Cỏ đuôi mèo','Cattail',225,300,25,48,'homing',{rate:1.4,damage:20,antiAir:true,waterOnly:true},'Đặt lên Lá sen; bắn gai đuổi mục tiêu ở mọi hàng, kể cả bóng bay.');
+add('winter','Dưa băng','Winter Melon',200,400,25,49,'lobber',{rate:2.6,damage:90,slow:5,splash:true,upgradeOf:'melon'},'Nâng cấp Dưa hấu; sát thương vùng và làm chậm.');
+add('goldmagnet','Nam châm vàng','Gold Magnet',50,300,25,49,'gold',{rate:3,upgradeOf:'magnet'},'Nâng cấp Nấm nam châm; tự hút xu đang rơi.');
+add('rock','Gai đá','Spikerock',125,1400,25,49,'spike',{rate:.8,damage:40,upgradeOf:'spike'},'Nâng cấp Cỏ gai; chịu được nhiều lần nghiền, đâm mạnh hơn.');
+add('cob','Pháo ngô','Cob Cannon',500,300,35,50,'cannon',{rate:35,damage:1800,upgradeOf:'corn'},'Cần hai cây Ngô ném cạnh nhau. Chạm pháo đã hồi rồi chạm vùng mục tiêu.');
+add('imitator','Cây bắt chước','Imitater',100,300,7,50,'imitator',{},'Biến thành cây được chọn trước trận sau 3 giây. Bản thử có thể chọn cây sao chép.');
+const zn={walker:'Zombie thường',cone:'Zombie đội nón',runner:'Zombie cầm cờ',bucket:'Zombie đội xô',jumper:'Zombie nhảy sào',shield:'Zombie cửa lưới',swimmer:'Zombie phao vịt',diver:'Zombie thợ lặn',balloon:'Zombie bóng bay',dancer:'Zombie vũ công',cart:'Xe Zomboni',giant:'Gargantuar'};
+for(const z of GD.ZOMBIES)z.name=zn[z.id];
+const zz=(id,name,hp,speed,bite,unlock,extra,desc)=>GD.ZOMBIES.push({id,name,hp,speed,bite,unlock,color:'#9fa98a',...extra,desc});
+zz('flag','Zombie cờ',180,8,65,2,{},'Zombie thường cầm cờ dẫn đầu đợt lớn.');
+zz('paper','Zombie đọc báo',420,13,65,11,{},'Mất báo sẽ nổi giận và chạy nhanh.');
+zz('football','Zombie bóng bầu dục',1400,30,90,17,{},'Mũ giáp nặng, chạy nhanh; nam châm hút được mũ.');
+zz('backup','Zombie nhảy phụ',180,17,65,19,{},'Quân phụ của vũ công.');
+zz('bobsled','Đội xe trượt',900,31,100,23,{},'Lao nhanh; gặp gai sẽ mất xe.');
+zz('dolphin','Zombie cá heo',450,34,75,27,{water:true},'Nhảy qua cây đầu tiên trong hồ, trừ Óc chó cao.');
+zz('jack','Zombie hộp nhạc',340,24,65,32,{},'Hộp nổ sau một thời gian, phá cây quanh nó.');
+zz('digger','Zombie đào đất',350,32,65,35,{},'Đào xuống phía trái rồi trồi lên và quay lại ăn cây.');
+zz('pogo','Zombie pogo',500,26,65,37,{},'Nhảy qua nhiều cây; Óc chó cao chặn được.');
+zz('yeti','Zombie Yeti',1600,19,85,40,{},'Chịu đòn tốt, quay đầu bỏ đi sau 20 giây.');
+zz('bungee','Zombie dây dù',350,0,0,41,{flying:true},'Hạ xuống lấy một cây rồi rời đi; Lá dù bảo vệ được.');
+zz('ladder','Zombie cầm thang',750,22,65,44,{},'Dùng thang vượt cây chắn. Nam châm hút được thang.');
+zz('catapult','Xe máy ném',1700,4,999,46,{},'Ném đạn vào cây xa; Lá dù đỡ được đạn.');
+zz('imp','Zombie tí hon',90,28,55,46,{},'Quái nhỏ được Gargantuar ném qua phòng tuyến.');
+zz('boss','Tiến sĩ Zomboss',20000,0,0,50,{boss:true},'Trùm cuối: gọi quân, tấn công hàng và cản nhiều đường đạn.');
+GD.imitate='pea';
+})();
+
