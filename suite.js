@@ -1,6 +1,7 @@
-(()=>{'use strict';const frame=document.getElementById('app-frame'),launch=document.getElementById('launcher'),workspace=document.getElementById('workspace'),names=['','12 Sứ Quân','Anh Hùng Và Quái Vật','Plants vs. Zombies'];let active=0,importApp=0;
+(()=>{'use strict';const frame=document.getElementById('app-frame'),launch=document.getElementById('launcher'),workspace=document.getElementById('workspace'),names=['','12 Sứ Quân','Anh Hùng Và Quái Vật','Plants vs. Zombies'];let active=0,importApp=0,deferredUpdate=null;
+window.__suiteDeferUpdate=fn=>{if(active)deferredUpdate=fn;else fn()};
 function flush(){try{frame.contentWindow.__sqCheckpoint?.();return frame.contentWindow.__suiteFlush?.()!==false}catch(e){console.error(e);return false}}
-function home(){if(!flush()){alert('Chưa lưu được dữ liệu. Hãy thử lại trước khi đóng app.');return;}frame.src='about:blank';workspace.hidden=true;launch.hidden=false;active=0;document.title='Ứng dụng của tôi'}
+function home(){if(!flush()){alert('Chưa lưu được dữ liệu. Hãy thử lại trước khi đóng app.');return;}frame.src='about:blank';workspace.hidden=true;launch.hidden=false;active=0;document.title='Ứng dụng của tôi';if(deferredUpdate){const fn=deferredUpdate;deferredUpdate=null;fn()}}
 function open(n){active=n;frame.src=n==='khoahoc'?'khoahoc/index.html':'app'+n+'/index.html';launch.hidden=true;workspace.hidden=false;document.title=n==='khoahoc'?'Khoa học':names[n]}
 window.__suiteHome=()=>{if(active){home();return true}return false};document.getElementById('home').onclick=home;
 document.querySelectorAll('[data-open]').forEach(b=>b.onclick=()=>open(b.dataset.open==='khoahoc'?'khoahoc':Number(b.dataset.open)));

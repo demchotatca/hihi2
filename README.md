@@ -49,3 +49,11 @@ Nguồn game: `demchotatca/12sq`, commit `b880abc069a996820982970b78067e0fa62eba
 APK chứa sẵn nội dung và ảnh, mở lần đầu cũng không cần mạng. Bản web chạy qua HTTP/HTTPS; không mở trực tiếp bằng file://. Trên web, lần đầu cần tải gói xuống; nút dùng offline sẽ lưu toàn bộ tài nguyên khi hỗ trợ Cache Storage.
 
 Chạy `python3 congcu/cap_nhat.py` sau khi sửa bài học hoặc tài nguyên; lệnh này giữ lưới ứng dụng và cập nhật `manifest.txt`. Lệnh dựng Android ở `app/dong_goi.sh`; dùng khóa riêng đã giữ, không commit khóa hoặc mật khẩu.
+
+## Cập nhật có tải tiếp (APK 2.1)
+
+`KhoNoiDung.java` là bộ cập nhật đang dùng trong APK. File có sẵn trong APK hoặc đã tải đúng mã thì được dùng lại. Mỗi file mới được kiểm tra kích thước và SHA-256, ghi hoàn chỉnh rồi đổi tên thành mốc lưu bền ngay; không đợi đủ 20 file mới ghi mốc. Thoát khi đã tải 26/100 file thì mở lại chỉ tải 74 file còn thiếu. File đang tải dở có thể tải lại riêng file đó.
+
+APK kiểm tra bản mới khi mở ứng dụng và có nút **Kiểm tra cập nhật**. File tải thành công nằm trong thư mục nội dung riêng và giữ qua các lần mở. Bản mới chỉ được áp dụng khi đủ file và trở về lưới ứng dụng; không tải lại trang nếu nội dung không đổi. Sau khi áp dụng mới xóa các tài nguyên không còn dùng. `app1.json`, `app2.json`, `app3.json` nằm ngoài kho tài nguyên và không bị bộ cập nhật xóa.
+
+Web dùng cùng nguyên tắc trong `offline-sw.js`: lưu từng file đã xác minh vào Cache Storage, giữ phần đã tải nếu lỗi/mất mạng/hết dung lượng, và tự tiếp tục một lượt tải còn dang dở khi mở lại. Bản đầy đủ của cơ chế cache cũ cũng được dùng lại, không bắt tải lại. Chỉ file mới hoặc đổi mới cần lấy từ mạng.

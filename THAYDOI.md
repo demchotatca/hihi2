@@ -1,5 +1,13 @@
 # Các lần cập nhật
 
+## Bản 3 (2026-12-30)
+
+Tổng: thêm 0, sửa 3, xóa 0 file.
+
+- Sửa: `offline-sw.js`
+- Sửa: `offline-ui.js`
+- Sửa: `suite.js`
+
 ## Bản 2 (2026-12-30)
 
 Tổng: thêm 310, sửa 1, xóa 0 file.
